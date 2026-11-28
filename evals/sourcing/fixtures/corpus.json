@@ -1,0 +1,158 @@
+{
+  "_README": [
+    "The committed corpus for the sourcing eval: hand-written, deliberately",
+    "poisoned, and small enough to check with a pencil. It is NOT a sample of",
+    "the real library -- it exists so each metric can be shown to FAIL.",
+    "",
+    "A live corpus measures the agents. This one measures the metric code. An",
+    "assumption_share of 0.000 over the real library is the same reading a",
+    "broken walker gives, so every number this suite reports has a planted",
+    "fault here that it must catch, and tests/unit/test_sourcing_eval.py",
+    "asserts it is caught.",
+    "",
+    "Planted faults, one per entry id:",
+    "  planted-assumption    a value whose source_kind is 'assumption'",
+    "  planted-missing-ref   a datasheet value with an empty source_ref",
+    "  planted-unknown-kind  a source_kind the catalog does not define",
+    "  planted-no-values     an entry carrying no sourced values at all",
+    "  planted-estimate      a photo estimate, needs_review, under tolerance",
+    "",
+    "Several of these could not be written through the catalog at all -- it",
+    "raises CatalogError on an empty ref and on an undefined kind. That is the",
+    "point: the fixture is a file, so it can hold the corpus states a bug, a",
+    "migration or a hand-edited database would produce."
+  ],
+  "entries": [
+    {
+      "id": "clean-datasheet",
+      "mpn": "FIX-CLEAN-1",
+      "kind": "component",
+      "family": "electronic",
+      "datasheet": "https://example.invalid/fix-clean-1.pdf",
+      "specs": {
+        "length_mm": {
+          "value": 3.0,
+          "unit": "mm",
+          "source_kind": "datasheet",
+          "source_ref": "FIX-CLEAN-1 rev 1.0, Table 12 p.7"
+        }
+      },
+      "ratings": [
+        {
+          "key": "supply_voltage_v",
+          "value": 3.3,
+          "source_kind": "datasheet",
+          "source_ref": "FIX-CLEAN-1 rev 1.0, Table 3 p.4"
+        }
+      ],
+      "part_data": {
+        "applies": true,
+        "complete": true,
+        "items": [
+          {"key": "mpn", "label": "Exact part number", "status": "ok", "required": true},
+          {"key": "datasheet", "label": "Datasheet", "status": "ok", "required": true}
+        ]
+      }
+    },
+    {
+      "id": "planted-assumption",
+      "mpn": "FIX-ASSUME-1",
+      "kind": "component",
+      "family": "electronic",
+      "specs": {
+        "length_mm": {
+          "value": 5.0,
+          "unit": "mm",
+          "source_kind": "datasheet",
+          "source_ref": "FIX-ASSUME-1 rev 2.1, Figure 9 p.21"
+        },
+        "height_mm": {
+          "value": 1.2,
+          "unit": "mm",
+          "source_kind": "assumption",
+          "source_ref": "",
+          "note": "PLANTED: a guess, and it must show up in assumption_share"
+        }
+      },
+      "part_data": {
+        "applies": true,
+        "complete": false,
+        "items": [
+          {"key": "mpn", "label": "Exact part number", "status": "ok", "required": true},
+          {"key": "datasheet", "label": "Datasheet", "status": "missing", "required": true}
+        ]
+      }
+    },
+    {
+      "id": "planted-missing-ref",
+      "mpn": "FIX-NOREF-1",
+      "kind": "component",
+      "family": "electronic",
+      "specs": {
+        "width_mm": {
+          "value": 2.5,
+          "unit": "mm",
+          "source_kind": "datasheet",
+          "source_ref": "",
+          "note": "PLANTED: a ref-needing kind with no ref; the catalog would refuse this"
+        }
+      },
+      "part_data": {
+        "applies": true,
+        "complete": false,
+        "items": [
+          {"key": "mpn", "label": "Exact part number", "status": "ok", "required": true},
+          {"key": "interfaces", "label": "Interfaces", "status": "missing", "required": true}
+        ]
+      }
+    },
+    {
+      "id": "planted-unknown-kind",
+      "mpn": "FIX-BADKIND-1",
+      "kind": "component",
+      "family": "electronic",
+      "lifecycle": {
+        "status": "active",
+        "source_kind": "vibes",
+        "source_ref": "PLANTED: not one of SOURCE_KINDS"
+      },
+      "part_data": {
+        "applies": false,
+        "complete": false,
+        "items": []
+      }
+    },
+    {
+      "id": "planted-no-values",
+      "mpn": "FIX-EMPTY-1",
+      "kind": "component",
+      "family": "module",
+      "note": "PLANTED: no sourced values anywhere, and no part_data block either"
+    },
+    {
+      "id": "planted-estimate",
+      "mpn": "FIX-EST-1",
+      "kind": "component",
+      "family": "pin",
+      "specs": {
+        "length_mm": {
+          "value": 25.3,
+          "unit": "mm",
+          "source_kind": "estimate",
+          "source_ref": "image:0000000000000000000000000000000000000000000000000000000000000000",
+          "needs_review": true,
+          "method": "photo",
+          "confidence": 0.6
+        }
+      },
+      "part_data": {
+        "applies": true,
+        "complete": false,
+        "items": [
+          {"key": "mpn", "label": "Exact part number", "status": "ok", "required": true},
+          {"key": "datasheet", "label": "Datasheet", "status": "missing", "required": true}
+        ]
+      }
+    }
+  ]
+}
