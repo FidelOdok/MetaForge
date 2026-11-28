@@ -52,7 +52,7 @@ Persistent stores (Neo4j, Postgres) are optional — without them the twin is in
 
 ## Skills
 
-53 engineering skills are bundled.
+54 engineering skills are bundled.
 
 ## Writes wait for a human
 
