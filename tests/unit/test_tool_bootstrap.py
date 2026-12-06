@@ -273,7 +273,8 @@ class TestBootstrapToolRegistry:
         # +1: web.fetch, registered without a search key.
         # +1: image.fetch is registered without a key (FORGE-923).
         # +1: geometry.build_from_estimate (FORGE-928).
-        assert len(tools) == 134  # + photo.rectify, build_from_estimate
+        # +1: files.fetch_url.
+        assert len(tools) == 135
 
     async def test_bootstrap_capability_discovery(self):
         """Bootstrapped tools can be discovered by capability."""
