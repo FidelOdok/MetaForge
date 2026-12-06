@@ -75,6 +75,12 @@ dependencies = [
     "pydantic-ai-slim[openai,anthropic]==1.68.0",
     "pydantic-graph==1.68.0",
     "structlog>=24.0",
+    # The photo tools (photo.measure, photo.rectify) and image.fetch read and
+    # measure images: Pillow decodes them, numpy does the arithmetic. Both
+    # were only arriving transitively (numpy not at all in CI), so a clean
+    # install failed to import the photo adapter.
+    "numpy>=1.26",
+    "pillow>=10.0",
     # Cap below FastAPI 0.137 / Starlette 1.0: Starlette 1.x wraps
     # ``include_router`` results in ``_IncludedRouter`` objects without a
     # ``.path``, breaking ``app.routes`` introspection that the route tests
