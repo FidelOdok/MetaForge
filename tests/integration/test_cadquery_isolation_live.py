@@ -294,6 +294,7 @@ def test_a_board_sized_step_validates_as_one_compound_body() -> None:
         # About 0.8 KB of base64 per box (CI measured 900 boxes at 0.7 MB).
         "result = cq.Workplane('XY').rarray(3, 3, 70, 70).box(2, 2, 1.6, combine=False)",
         timeout=240,
+        include_step_base64=True,  # the test needs the big STEP inline
     )
     assert not error, error
     step_b64 = data["step_base64"]
