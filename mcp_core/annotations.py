@@ -156,6 +156,9 @@ READ_ONLY: frozenset[str] = frozenset(
         "power.check_budget",
         # FORGE-926: arithmetic over a photo reading; reads and writes nothing.
         "scale.resolve",
+        "photo.rectify",
+        # FORGE-925: measures a stored image; writes nothing.
+        "photo.measure",
         # FORGE-681: the same, for battery runtime.
         "power.runtime",
         # FORGE-628: renders and a staged .blend are returned inline and the
@@ -571,6 +574,7 @@ PRODUCING: frozenset[str] = frozenset(
         # inside the work folder, never over an existing file. An auto policy
         # may approve it, up to METAFORGE_AUTO_APPROVE_SCRIPT_PER_HOUR.
         # freecad.execute_code below has no such runner and stays destructive.
+        "geometry.build_from_estimate",
         "cadquery.execute_script",
         "freecad.create_parametric",
         # FORGE-492: returns the STEP bytes in the response and writes

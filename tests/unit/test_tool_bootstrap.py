@@ -272,7 +272,9 @@ class TestBootstrapToolRegistry:
         # + render.model_views (the browser render adapter).
         # +1: web.fetch, registered without a search key.
         # +1: image.fetch is registered without a key (FORGE-923).
-        assert len(tools) == 132  # + files.fetch_url (scale.resolve: 131)
+        # +1: geometry.build_from_estimate (FORGE-928).
+        # +1: files.fetch_url.
+        assert len(tools) == 135
 
     async def test_bootstrap_capability_discovery(self):
         """Bootstrapped tools can be discovered by capability."""
@@ -287,7 +289,7 @@ class TestBootstrapToolRegistry:
 
         health = await registry.check_health("cadquery")
         assert health.status == "healthy"
-        assert health.tools_available == 20  # + cadquery.check_interference (DFA)
+        assert health.tools_available == 21  # + check_interference, build_from_estimate
 
     async def test_bootstrap_forwards_every_twin_injection_kwarg_without_raising(self):
         """Regression test for the exact class of bug FORGE-405's own fix

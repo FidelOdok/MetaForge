@@ -99,7 +99,11 @@ def test_the_root_file_system_is_read_only() -> None:
 
 
 def test_a_normal_script_returns_a_step() -> None:
-    data, error = _script("import cadquery as cq\nresult = cq.Workplane('XY').box(10, 20, 5)")
+    # The STEP is inline only on request; by default the reply names the file.
+    data, error = _script(
+        "import cadquery as cq\nresult = cq.Workplane('XY').box(10, 20, 5)",
+        include_step_base64=True,
+    )
     assert not error, error
     assert data["volume_mm3"] == pytest.approx(1000.0)
     assert base64.b64decode(data["step_base64"]).startswith(b"ISO-10303-21")
@@ -185,7 +189,7 @@ def test_a_heavy_part_on_a_16_thread_pool_returns_a_step() -> None:
         "        .rarray(5, 1, 12, 1).rect(1.5, 50).extrude(15))\n"
         "result = base.union(loft.translate((0, 0, 60))).union(head.translate((0, 0, 140)))\n"
     )
-    data, error = _script(script, timeout=120)
+    data, error = _script(script, timeout=120, include_step_base64=True)
     assert not error, error
     assert base64.b64decode(data["step_base64"]).startswith(b"ISO-10303-21")
     bb = data["bounding_box"]
@@ -290,6 +294,7 @@ def test_a_board_sized_step_validates_as_one_compound_body() -> None:
         # About 0.8 KB of base64 per box (CI measured 900 boxes at 0.7 MB).
         "result = cq.Workplane('XY').rarray(3, 3, 70, 70).box(2, 2, 1.6, combine=False)",
         timeout=240,
+        include_step_base64=True,  # the test needs the big STEP inline
     )
     assert not error, error
     step_b64 = data["step_base64"]
