@@ -136,6 +136,8 @@ READ_ONLY: frozenset[str] = frozenset(
         "knowledge.search",
         "memory.list_insights",
         "memory.retrieve_similar_experience",
+        "image.fetch",
+        "files.fetch_url",
         "web.extract",
         "web.fetch",
         "web.search",
@@ -152,6 +154,11 @@ READ_ONLY: frozenset[str] = frozenset(
         "slant3d.list_filaments",
         # FORGE-544: arithmetic over the arguments; reads and writes nothing.
         "power.check_budget",
+        # FORGE-926: arithmetic over a photo reading; reads and writes nothing.
+        "scale.resolve",
+        "photo.rectify",
+        # FORGE-925: measures a stored image; writes nothing.
+        "photo.measure",
         # FORGE-681: the same, for battery runtime.
         "power.runtime",
         # FORGE-628: renders and a staged .blend are returned inline and the
@@ -454,6 +461,8 @@ ADDITIVE: frozenset[str] = frozenset(
         # FORGE-761: adds an illustrative render node linked to its layout
         # sketch; the sketch is never touched.
         "twin.render_concept_image",
+        # FORGE-924: adds a component photo record; nothing existing is touched.
+        "twin.record_component_photo",
         # FORGE-772: stores a vision model's advisory check of a concept image
         # on it, in a new revision; nothing a person decided is touched.
         "twin.critique_concept_image",
@@ -565,6 +574,7 @@ PRODUCING: frozenset[str] = frozenset(
         # inside the work folder, never over an existing file. An auto policy
         # may approve it, up to METAFORGE_AUTO_APPROVE_SCRIPT_PER_HOUR.
         # freecad.execute_code below has no such runner and stays destructive.
+        "geometry.build_from_estimate",
         "cadquery.execute_script",
         "freecad.create_parametric",
         # FORGE-492: returns the STEP bytes in the response and writes
@@ -814,6 +824,8 @@ OPEN_WORLD: frozenset[str] = frozenset(
         "nexar.get_pricing",
         "nexar.get_availability",
         "knowledge.ingest",
+        "image.fetch",
+        "files.fetch_url",
         "web.extract",
         "web.fetch",
         "web.search",
