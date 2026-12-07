@@ -136,6 +136,8 @@ READ_ONLY: frozenset[str] = frozenset(
         "knowledge.search",
         "memory.list_insights",
         "memory.retrieve_similar_experience",
+        "image.fetch",
+        "files.fetch_url",
         "web.extract",
         "web.fetch",
         "web.search",
@@ -152,6 +154,11 @@ READ_ONLY: frozenset[str] = frozenset(
         "slant3d.list_filaments",
         # FORGE-544: arithmetic over the arguments; reads and writes nothing.
         "power.check_budget",
+        # FORGE-926: arithmetic over a photo reading; reads and writes nothing.
+        "scale.resolve",
+        "photo.rectify",
+        # FORGE-925: measures a stored image; writes nothing.
+        "photo.measure",
         # FORGE-681: the same, for battery runtime.
         "power.runtime",
         # FORGE-628: renders and a staged .blend are returned inline and the
@@ -208,6 +215,7 @@ READ_ONLY: frozenset[str] = frozenset(
         # FORGE-895: one search across every library kind.
         "library.search",
         # FORGE-899: the library first, then the distributors; reads only.
+        "component.find_similar",
         "component.find",
         # FORGE-450: organisation reads (any recorded spelling finds one).
         "library.list_organisations",
@@ -454,6 +462,8 @@ ADDITIVE: frozenset[str] = frozenset(
         # FORGE-761: adds an illustrative render node linked to its layout
         # sketch; the sketch is never touched.
         "twin.render_concept_image",
+        # FORGE-924: adds a component photo record; nothing existing is touched.
+        "twin.record_component_photo",
         # FORGE-772: stores a vision model's advisory check of a concept image
         # on it, in a new revision; nothing a person decided is touched.
         "twin.critique_concept_image",
@@ -565,6 +575,7 @@ PRODUCING: frozenset[str] = frozenset(
         # inside the work folder, never over an existing file. An auto policy
         # may approve it, up to METAFORGE_AUTO_APPROVE_SCRIPT_PER_HOUR.
         # freecad.execute_code below has no such runner and stays destructive.
+        "geometry.build_from_estimate",
         "cadquery.execute_script",
         "freecad.create_parametric",
         # FORGE-492: returns the STEP bytes in the response and writes
@@ -739,6 +750,8 @@ DESTRUCTIVE: frozenset[str] = frozenset(
         # FORGE-762: a person's confirm or reject of a sketch reading moves it
         # forward into concept input, the same family as the approvals above.
         "twin.confirm_sketch_reading",
+        # R8: accepting estimates moves a part past proposed, the same family.
+        "twin.confirm_estimate",
         # FORGE-824: the Imagine handover freezes the studio and seeds the
         # twin; the rework reopens it and marks dependent evidence stale. Both
         # are a person's decisions an agent may make only under delegation.
@@ -789,6 +802,7 @@ OPEN_WORLD: frozenset[str] = frozenset(
         "component.search_parametric",
         "distributors.resolve_offers",
         # FORGE-899: the need, or the order code, goes to each distributor's API.
+        "component.find_similar",
         "component.find",
         "component.adopt",
         # Same tools, also open-world: they reach a third-party API whose
@@ -814,6 +828,8 @@ OPEN_WORLD: frozenset[str] = frozenset(
         "nexar.get_pricing",
         "nexar.get_availability",
         "knowledge.ingest",
+        "image.fetch",
+        "files.fetch_url",
         "web.extract",
         "web.fetch",
         "web.search",

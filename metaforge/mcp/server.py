@@ -23,6 +23,7 @@ from __future__ import annotations
 
 import asyncio
 import difflib
+import hashlib
 import inspect
 import json
 import os
@@ -362,7 +363,42 @@ class ApprovalRecord:
         )
 
 
-def _tool_error_text(exc: ToolHandlerError) -> str:
+_TOOL_TOKEN = re.compile(r"`?\b([a-z][a-z0-9_]*(?:\.[a-z][a-z0-9_]*)+)\b`?")
+
+
+def _absent_tool_notes(
+    text: str, registered: set[str], served: set[str] | None, profile: str | None
+) -> list[str]:
+    """Say so when a refusal names a tool this connection cannot call (R10).
+
+    A refusal that says "use twin.commit_geometry" to a client whose profile
+    leaves that tool out sends it looking for a tool it will never find. Only
+    tokens under a registered tool's namespace count, so ``image.png`` or
+    ``a.b`` in a message is never taken for a tool.
+    """
+    namespaces = {t.split(".", 1)[0] for t in registered}
+    notes: list[str] = []
+    seen: set[str] = set()
+    for name in _TOOL_TOKEN.findall(text):
+        if name in seen or name.split(".", 1)[0] not in namespaces:
+            continue
+        seen.add(name)
+        if name not in registered:
+            notes.append(f"{name} is not a tool on this server.")
+        elif served is not None and name not in served:
+            notes.append(
+                f"{name} is not on this connection (profile {profile!r} leaves it out): "
+                "connect with a profile that has it, or ask the person to run that step."
+            )
+    return notes
+
+
+def _tool_error_text(
+    exc: ToolHandlerError,
+    registered: set[str] | None = None,
+    served: set[str] | None = None,
+    profile: str | None = None,
+) -> str:
     """What the model should read when a tool refuses (FORGE-419).
 
     The details are the actionable part and often the whole fix, so they lead.
@@ -378,7 +414,12 @@ def _tool_error_text(exc: ToolHandlerError) -> str:
             "This is a server-side gap, not something to fix by changing the "
             "arguments -- retrying the same call will fail the same way."
         )
-    return f"{exc.tool_id} failed: {details}"
+    text = f"{exc.tool_id} failed: {details}"
+    if registered:
+        notes = _absent_tool_notes(details, registered, served, profile)
+        if notes:
+            text += "\n\n" + " ".join(notes)
+    return text
 
 
 class UnifiedMcpServer:
@@ -511,6 +552,9 @@ class UnifiedMcpServer:
         self._client_info: dict[str, Any] | None = None
         self._client_protocol: str | None = None
         self._client_capabilities: dict[str, Any] = {}
+        # FORGE-930: the digest of the tool set every call result carries.
+        self._tool_set_digest: str | None = None
+        self._tool_set_task: asyncio.Task[None] | None = None
         self._negotiated_protocol = self._DEFAULT_PROTOCOL_VERSION
         self._start_time = datetime.now(UTC)
         # Held only so the process shutdown path can call close_all() and
@@ -544,6 +588,8 @@ class UnifiedMcpServer:
         # tool_id → adapter (built once at construction; tool sets are
         # static after each adapter's ``__init__``).
         self._tool_index: dict[str, McpToolServer] = {}
+        #: Compiled output-schema validators, one per tool, built on first use.
+        self._output_validators: dict[str, Any] = {}
         for adapter in self._adapters:
             for tool_id in adapter.tool_ids:
                 if tool_id in self._tool_index:
@@ -1467,7 +1513,7 @@ class UnifiedMcpServer:
                     # `data.details`.
                     call_id = str(getattr(exc, "call_id", "") or "")
                     error_content: list[dict[str, Any]] = [
-                        {"type": "text", "text": _tool_error_text(exc)}
+                        {"type": "text", "text": self._tool_error_text(exc)}
                     ]
                     error_meta: dict[str, Any] = {
                         "callId": call_id,
@@ -1980,7 +2026,7 @@ class UnifiedMcpServer:
         # Whatever the client cannot see, it should at least be able to ask
         # about. `_meta` is the spec's own extension point and clients that
         # do not read it are no worse off than before.
-        meta: dict[str, Any] = {}
+        meta: dict[str, Any] = {"metaforge/toolSet": self._remember_tool_set(legacy)}
         if unavailable := legacy.get("unavailable_adapters"):
             meta["unavailableAdapters"] = unavailable
         if allowed is not None:
@@ -2036,6 +2082,16 @@ class UnifiedMcpServer:
                 "reach them."
             ),
         }
+
+    def _tool_error_text(self, exc: ToolHandlerError) -> str:
+        """The refusal text, with a note on any tool it names that this connection lacks."""
+        registered = set(self._tool_index)
+        try:
+            profile = self._requested_profile()
+            served = set(tools_for_profile(profile)) & registered if profile else None
+        except Exception:  # noqa: BLE001 -- a profile fault must not hide the refusal
+            profile, served = None, None
+        return _tool_error_text(exc, registered, served, profile)
 
     def _requested_profile(self) -> str | None:
         """Which profile to serve this call, per connection (FORGE-410).
@@ -2153,28 +2209,42 @@ class UnifiedMcpServer:
         # text, which a model would have to read as tokens.
         result, images = split_image_content(result)
         content: list[dict[str, Any]] = [{"type": "text", "text": json.dumps(result)}, *images]
+        # FORGE-930 (R10): notices are the server's, not the tool's. Each goes into
+        # `_meta["metaforge/notices"]` as {kind, text}; the text blocks below stay for a
+        # client whose model reads only content, unless the client declared it reads
+        # the structured list (capabilities.experimental["metaforge/notices"]).
+        notices: list[dict[str, Any]] = []
+        quiet = self._reads_structured_notices()
         if held is not None:
             # A second block rather than text merged into the first: the first
             # is the tool's own output and belongs to its schema. But `_meta`
             # alone was not enough -- a model reads content, and information
             # that is technically present and never looked at is how this
             # stayed invisible in the first place.
-            content.append({"type": "text", "text": held.as_sentence()})
+            notices.append({"kind": "held", "text": held.as_sentence()})
         # FORGE-780: a held call of this session that has since been approved.
         decided = await self._approval_decided_notice()
         if decided is not None:
-            content.append({"type": "text", "text": decided})
+            notices.append({"kind": "approval_decided", "text": decided})
         # FORGE-783: this session's background jobs that have finished since.
         jobs = self._job_notice(str(tool_name))
         if jobs is not None:
-            content.append({"type": "text", "text": jobs[0]})
+            notices.append({"kind": "jobs_finished", "text": jobs[0]})
             meta["finishedJobs"] = jobs[1]
         # FORGE-724: approvals the person has not heard of, said once.
         notice = await self._approval_notice(str(tool_name))
         if notice is not None:
-            content.append({"type": "text", "text": notice[0]})
+            notices.append({"kind": "approvals_waiting", "text": notice[0]})
             meta["pendingApprovals"] = notice[1]
-        return {
+        if self._tool_set_digest:
+            meta["metaforge/toolSet"] = self._tool_set_digest
+        else:
+            self._start_tool_set_digest()
+        if notices:
+            meta["metaforge/notices"] = notices
+            if not quiet:
+                content.extend({"type": "text", "text": n["text"]} for n in notices)
+        out: dict[str, Any] = {
             "content": content,
             "isError": False,
             # The reference lives in `_meta` rather than inside the text
@@ -2184,6 +2254,59 @@ class UnifiedMcpServer:
             # reason (FORGE-371).
             "_meta": meta,
         }
+        if isinstance(result, dict):
+            # FORGE-930 (R10): the tool's own output as structured content (MCP
+            # 2025-06-18), so a client parses this rather than text that other
+            # blocks may be joined to.
+            out["structuredContent"] = result
+        return out
+
+    def _remember_tool_set(self, legacy: dict[str, Any]) -> str:
+        """A digest of every tool this server has (ids and input schemas), for call results.
+
+        FORGE-930 (R10): a client lists tools once and keeps the list, so a tool added
+        by a deploy (web.extract) stayed invisible to it. Every call result now carries
+        the digest of the current set; a client whose cached list has another digest
+        lists again. It is taken over all tools, before a profile filters them, so
+        every connection of one server sees the same digest.
+        """
+        rows = [
+            (
+                str(t.get("tool_id") or t.get("name") or ""),
+                t.get("input_schema") or t.get("inputSchema") or {},
+            )
+            for t in legacy.get("tools", [])
+        ]
+        canonical = json.dumps(sorted(rows, key=lambda r: r[0]), sort_keys=True, default=str)
+        digest = hashlib.sha256(canonical.encode()).hexdigest()[:16]
+        self._tool_set_digest = digest
+        return digest
+
+    def _start_tool_set_digest(self) -> None:
+        """Work the digest out once in the background, so calls carry it from then on."""
+        if self._tool_set_task is not None:
+            return
+
+        async def work() -> None:
+            try:
+                self._remember_tool_set(await self._tool_list({}))
+            except Exception as exc:  # noqa: BLE001 - a digest must never fail a call
+                logger.debug("tool_set_digest_unavailable", error=str(exc))
+
+        self._tool_set_task = asyncio.create_task(work())
+
+    def _reads_structured_notices(self) -> bool:
+        """Whether the client said it reads notices from ``_meta`` (no text blocks then).
+
+        A 2026-07-28 request carries its client's capabilities itself; an older
+        session's are the ones its ``initialize`` gave.
+        """
+        from mcp_core.protocol_versions import current_modern_request
+
+        modern = current_modern_request()
+        caps = modern.client_capabilities if modern is not None else self._client_capabilities
+        experimental = (caps or {}).get("experimental")
+        return isinstance(experimental, dict) and bool(experimental.get("metaforge/notices"))
 
     # ------------------------------------------------------------------
     # Method handlers — legacy MetaForge dialect
@@ -2286,6 +2409,7 @@ class UnifiedMcpServer:
             raise
         elapsed = time.monotonic() - t0
         self._record_call(tool_id, "ok", elapsed)
+        self._check_output_schema(tool_id, result)
         if self._capture is not None:
             await self._capture.on_tool_call(
                 tool_id,
@@ -2313,6 +2437,41 @@ class UnifiedMcpServer:
             span.set_attribute("mcp.error_class", error_class(exc))
         except Exception:  # noqa: BLE001 — tracing must not fail the call
             pass
+
+    def _check_output_schema(self, tool_id: str, result: Any) -> None:
+        """Log and count a result that its tool's output_schema does not describe (R10).
+
+        ``tools/list`` does not publish ``outputSchema`` yet, and a schema
+        nobody validates against drifts from the code without anyone noticing.
+        A client that does validate rejects a non-conforming result, so the
+        schemas have to be shown true on real traffic before they are
+        published. This only observes: it never changes or fails the call.
+        """
+        try:
+            adapter = self._tool_index.get(tool_id)
+            registration = getattr(adapter, "_tools", {}).get(tool_id) if adapter else None
+            schema = getattr(getattr(registration, "manifest", None), "output_schema", None)
+            if not schema or not isinstance(result, dict) or "data" not in result:
+                return
+            validator = self._output_validators.get(tool_id)
+            if validator is None:
+                from jsonschema import Draft202012Validator
+
+                validator = self._output_validators[tool_id] = Draft202012Validator(schema)
+            error = next(iter(validator.iter_errors(result["data"])), None)
+            if error is None:
+                return
+            where = "/".join(str(p) for p in error.absolute_path) or "(top level)"
+            logger.warning(
+                "mcp_output_schema_mismatch",
+                tool_id=tool_id,
+                path=where,
+                problem=error.message[:300],
+            )
+            if self._metrics is not None:
+                self._metrics.record_mcp_output_schema_mismatch(tool_id)
+        except Exception as check_exc:  # noqa: BLE001 -- an observer never fails a call
+            logger.debug("mcp_output_schema_check_failed", tool_id=tool_id, error=str(check_exc))
 
     def _record_call(
         self, tool_id: str, status: str, duration: float, exc: BaseException | None = None

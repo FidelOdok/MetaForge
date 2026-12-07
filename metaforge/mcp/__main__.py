@@ -2436,6 +2436,14 @@ def _build_evidence_bindings(twin: Any, project_backend: Any) -> tuple[dict[str,
 
     _try("concept_image_renderer", _concept_image)
 
+    # FORGE-924: twin.record_component_photo, photos kept as evidence.
+    def _component_photo() -> Any:
+        from api_gateway.twin.component_photo import make_component_photo_recorder
+
+        return make_component_photo_recorder(twin, project_backend)
+
+    _try("component_photo_recorder", _component_photo)
+
     # FORGE-772: twin.critique_concept_image. Registered whether or not a
     # vision model is configured; without one the verdict is "unchecked".
     def _concept_image_critic() -> Any:
@@ -2492,6 +2500,11 @@ def _build_evidence_bindings(twin: Any, project_backend: Any) -> tuple[dict[str,
             seed_machine_library(get_machine_library())
         except Exception as exc:  # noqa: BLE001 - a seed failure must not stop the sidecar
             logger.warning("mcp_machine_seed_failed", error=str(exc))
+        # R8: the release checklist reads library estimate gaps from here.
+        from api_gateway.library.estimate_gaps import project_estimate_gaps
+        from twin_core.dfm.release_checklist import set_estimate_gap_source
+
+        set_estimate_gap_source(project_estimate_gaps)
         return make_dfm_service(twin)
 
     _try("dfm_service", _dfm_service)

@@ -50,7 +50,8 @@ manufacturer, part number, description, package text, datasheet URL and image UR
 ## Step 1: try the better sources first, in this order (stop at the first that works)
 
 1. **Library model:** `library.search` → `library.get_component`. Look at
-   `geometry.step_work_product_id`, `geometry.step_url` and `ecad.footprint`. If present,
+   the entry's `entry.geometry.step_work_product_id`, `entry.geometry.step_url` and
+   `entry.ecad.footprint`. If present,
    read its usage with `library.resolve_component_model` before loading it into a tool.
    Fidelity: whatever the entry records.
 
