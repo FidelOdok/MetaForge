@@ -215,6 +215,7 @@ READ_ONLY: frozenset[str] = frozenset(
         # FORGE-895: one search across every library kind.
         "library.search",
         # FORGE-899: the library first, then the distributors; reads only.
+        "component.find_similar",
         "component.find",
         # FORGE-450: organisation reads (any recorded spelling finds one).
         "library.list_organisations",
@@ -749,6 +750,8 @@ DESTRUCTIVE: frozenset[str] = frozenset(
         # FORGE-762: a person's confirm or reject of a sketch reading moves it
         # forward into concept input, the same family as the approvals above.
         "twin.confirm_sketch_reading",
+        # R8: accepting estimates moves a part past proposed, the same family.
+        "twin.confirm_estimate",
         # FORGE-824: the Imagine handover freezes the studio and seeds the
         # twin; the rework reopens it and marks dependent evidence stale. Both
         # are a person's decisions an agent may make only under delegation.
@@ -799,6 +802,7 @@ OPEN_WORLD: frozenset[str] = frozenset(
         "component.search_parametric",
         "distributors.resolve_offers",
         # FORGE-899: the need, or the order code, goes to each distributor's API.
+        "component.find_similar",
         "component.find",
         "component.adopt",
         # Same tools, also open-world: they reach a third-party API whose
