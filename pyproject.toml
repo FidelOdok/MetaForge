@@ -75,6 +75,12 @@ dependencies = [
     "pydantic-ai-slim[openai,anthropic]==1.68.0",
     "pydantic-graph==1.68.0",
     "structlog>=24.0",
+    # The photo tools (photo.measure, photo.rectify) and image.fetch read and
+    # measure images: Pillow decodes them, numpy does the arithmetic. Both
+    # were only arriving transitively (numpy not at all in CI), so a clean
+    # install failed to import the photo adapter.
+    "numpy>=1.26",
+    "pillow>=10.0",
     # Cap below FastAPI 0.137 / Starlette 1.0: Starlette 1.x wraps
     # ``include_router`` results in ``_IncludedRouter`` objects without a
     # ``.path``, breaking ``app.routes`` introspection that the route tests
@@ -102,10 +108,15 @@ dependencies = [
     # ``orchestrator.harness.validation`` still degrades to its own structural
     # checks if the import fails, so a stripped environment stays usable.
     "jsonschema>=4.0",
-    "opentelemetry-api>=1.20",
-    "opentelemetry-sdk>=1.20",
-    "opentelemetry-exporter-otlp-proto-grpc>=1.20",
-    "opentelemetry-instrumentation-fastapi>=0.43b0",
+    # Capped below 1.46 / 0.67b: 1.46 removed ``LoggingHandler`` from
+    # ``opentelemetry.sdk._logs`` (and the new ``opentelemetry.sdk.logs`` does
+    # not export it), which observability/bootstrap.py and api_gateway/server.py
+    # import to bridge stdlib logging. A fresh install (CI) then failed to import
+    # the app at all. The four move together; lift the cap with the bridge.
+    "opentelemetry-api>=1.20,<1.46",
+    "opentelemetry-sdk>=1.20,<1.46",
+    "opentelemetry-exporter-otlp-proto-grpc>=1.20,<1.46",
+    "opentelemetry-instrumentation-fastapi>=0.43b0,<0.67b0",
     # Quantity (twin_core/models/quantity.py, FORGE-311): real dimensional
     # consistency for physical values (mass/length/etc.), not just an
     # informal unit-suffix-in-key-name convention. Pure Python, no C
