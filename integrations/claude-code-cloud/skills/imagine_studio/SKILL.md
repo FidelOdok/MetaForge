@@ -171,7 +171,7 @@ write:
   decision to `kicad.generate_schematic` and report its ERC result.
 - **Parts** in `context.components` need `schemaVersion: 1`, and each part
   `id`, `role` (`fn:<function>`, `board` or `battery`), `mpn`, `manufacturer`,
-  `datasheet`, `retrieved`, `interfaces` and `geometry.envelope` with a
+  `datasheet`, `retrieved`, `interfaces` and `part.geometry.envelope` with a
   `source`. A part linked to a library entry (`"library": "<entry name>"`)
   needs only `id`, `role`, `library` and its `interfaces`: the write fills its
   maker, order code, datasheet, title, retrieved date, size, model and price
@@ -200,7 +200,7 @@ write:
   a `use` the part is left out of the estimate and the write says so, rather
   than counting a whole roll per unit.
 - **A linked part's size is the library's.** On every write a part with a
-  `"library"` link takes `geometry.envelope` from its entry's `length_mm`,
+  `"library"` link takes `part.geometry.envelope` from its entry's `length_mm`,
   `width_mm` and `height_mm` (`derived_from: "library"`, `size_basis: read`),
   as its price comes from the entry's offers. Leave `geometry` out of a linked
   part, and do not research a size the entry already holds. A size you type on
@@ -224,7 +224,7 @@ write:
 - **Every part gets a 3D body, and says how it was made.** For each part you
   record, call `twin.imagine_resolve_part` with it. Pass the KiCad symbol
   (for example `{"kicad": {"symbol": "Sensor_Pressure:BMP280"}}`) when you know it, and a
-  size you actually read in `geometry.envelope` with its `source` (the
+  size you actually read in `part.geometry.envelope` with its `source` (the
   datasheet and page). When you have read the datasheet's package outline, pass
   its text as `package_text`: for a standard IC outline the size is read from it,
   and you should check the result against the drawing. Copy the `geometry` it
@@ -270,8 +270,8 @@ costs a write, so use exactly these:
 | `decisions.btnbusy` | `queue` or `ignore` |
 | `decisions.nosignal` | `store` or `forever` |
 | `requirements[].values` | numbers must be positive (`drop` is metres, not 0); `cov` is `good`, `fair` or `poor`; `ip` is `none`, `ip54` or `ip67`; `chgt` takes no value |
-| `geometry.fidelity` | `exact`, `generated`, `approximation`, `placeholder` (each needs `fidelity_basis`, in words) |
-| `geometry.size_basis` | `read`, `typical`, `generic` |
+| `part.geometry.fidelity` | `exact`, `generated`, `approximation`, `placeholder` (each needs `fidelity_basis`, in words) |
+| `part.geometry.size_basis` | `read`, `typical`, `generic` |
 | `interfaces[].bus` | `analog`, `can`, `gpio`, `i2c`, `pwm`, `pwr`, `rf`, `spi`, `uart`, `usb` |
 | `interfaces[].dir` | `in`, `out`, `bi` |
 | `interfaces[]` of bus `pwr` | also `v`, the voltage window `[min, max]` in volts, read from the datasheet; with no `v` the write is refused, so leave that interface out and say you did not read it |
