@@ -49,6 +49,14 @@ python3 "$ROOT/run_scenarios.py" --gateway "$GATEWAY" \
 python3 "$ROOT/run_chat_scenarios.py" --gateway "$GATEWAY" --strict \
   --out "$OUT/report_chat.json" || status=1
 
+# Sourcing suite (M0 + M1): the completeness profile and source-kind mix of
+# the gateway's component library. --strict fails only on an integrity
+# finding (a ref-needing value with no ref, an undefined source_kind) --
+# those are corpus corruption, not drift. assumption_share is trended by
+# eye until trend.py learns this suite's shape.
+python3 "$ROOT/sourcing/run_sourcing_eval.py" --gateway "$GATEWAY" --strict \
+  --out "$OUT/report_sourcing.json" || status=1
+
 # Judge is advisory and best-effort — never fails the nightly.
 for report in "$OUT/report_runs.json" "$OUT/report_chat.json"; do
   [ -f "$report" ] && python3 "$ROOT/judge.py" --report "$report" --gateway "$GATEWAY" \

@@ -1,0 +1,142 @@
+{
+  "suite": "sourcing",
+  "metrics": [
+    "M0",
+    "M1"
+  ],
+  "source": "fixture:evals/sourcing/fixtures/corpus.json",
+  "what_this_measures": "M0: the completeness profile the gateway's check_part_data already computed, read back per entry. M1: the share of the corpus's values by source_kind, with assumption_share as the headline. Neither checks whether a reference is real -- that is M2.",
+  "summary": {
+    "entries": 6,
+    "values": 7,
+    "assumption_share": 0.1429,
+    "complete_share": 0.25,
+    "missing_ref_count": 1,
+    "unknown_kind_count": 1
+  },
+  "m0_completeness": {
+    "entries": 6,
+    "families": {
+      "electronic": 4,
+      "module": 1,
+      "pin": 1
+    },
+    "part_data_applies": 4,
+    "part_data_complete": 1,
+    "complete_share": 0.25,
+    "without_part_data": 1,
+    "item_statuses": {
+      "missing": 3,
+      "ok": 5
+    },
+    "missing_by_key": {
+      "datasheet": 2,
+      "interfaces": 1
+    }
+  },
+  "m1_source_mix": {
+    "values": 7,
+    "kinds": {
+      "datasheet": 4,
+      "assumption": 1,
+      "estimate": 1,
+      "vibes": 1
+    },
+    "shares": {
+      "assumption": 0.1429,
+      "datasheet": 0.5714,
+      "estimate": 0.1429,
+      "vibes": 0.1429
+    },
+    "assumption_share": 0.1429,
+    "estimate_share": 0.1429,
+    "estimate_methods": {
+      "photo": 1
+    },
+    "needs_review": 1,
+    "by_family": {
+      "electronic": {
+        "assumption": 1,
+        "datasheet": 4,
+        "vibes": 1
+      },
+      "pin": {
+        "estimate": 1
+      }
+    },
+    "integrity": {
+      "entries_without_values": 1,
+      "missing_ref_count": 1,
+      "missing_ref": [
+        {
+          "id": "planted-missing-ref",
+          "path": "specs.width_mm",
+          "kind": "datasheet"
+        }
+      ],
+      "unknown_kind_count": 1,
+      "unknown_kind": [
+        {
+          "id": "planted-unknown-kind",
+          "path": "lifecycle",
+          "kind": "vibes"
+        }
+      ]
+    },
+    "per_part": [
+      {
+        "id": "clean-datasheet",
+        "family": "electronic",
+        "values": 2,
+        "kinds": {
+          "datasheet": 2
+        },
+        "assumption_share": 0.0
+      },
+      {
+        "id": "planted-assumption",
+        "family": "electronic",
+        "values": 2,
+        "kinds": {
+          "assumption": 1,
+          "datasheet": 1
+        },
+        "assumption_share": 0.5
+      },
+      {
+        "id": "planted-estimate",
+        "family": "pin",
+        "values": 1,
+        "kinds": {
+          "estimate": 1
+        },
+        "assumption_share": 0.0
+      },
+      {
+        "id": "planted-missing-ref",
+        "family": "electronic",
+        "values": 1,
+        "kinds": {
+          "datasheet": 1
+        },
+        "assumption_share": 0.0
+      },
+      {
+        "id": "planted-no-values",
+        "family": "module",
+        "values": 0,
+        "kinds": {},
+        "assumption_share": 0.0
+      },
+      {
+        "id": "planted-unknown-kind",
+        "family": "electronic",
+        "values": 1,
+        "kinds": {
+          "vibes": 1
+        },
+        "assumption_share": 0.0
+      }
+    ]
+  }
+}

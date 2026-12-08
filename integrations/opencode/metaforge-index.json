@@ -323,6 +323,12 @@
       "file": "skills/metaforge/move-files/SKILL.md"
     },
     {
+      "id": "partscope",
+      "name": "partscope",
+      "description": "Get a sourced 3D model for an electronic component, module or board using MetaForge tools. Tries the best source first (library model, maker or KiCad CAD, datasheet drawing) and only then builds an estimated model from a photo plus metadata or a similar part. Use when a part has no 3D model, the user asks to \"model this part\", \"build the package from the datasheet\", \"make a 3D model from this photo\", \"estimate its size\", or a design needs geometry for a chosen part. The agent does the reading (datasheet and photo); MetaForge tools fetch, build, check and record.",
+      "file": "skills/metaforge/partscope/SKILL.md"
+    },
+    {
       "id": "quote-and-order",
       "name": "quote-and-order",
       "description": "Get real prices from manufacturing vendors (PCB houses, 3D-print and CNC services, distributors) connected to MetaForge, record each quote in the twin, and place an order only when the person approves it. Use when the user asks what a board or part would cost to have made, wants a quote from a vendor, wants to compare vendors, or asks to order. Do not use for parts on the person's own machines; that is the manage-machines skill.",

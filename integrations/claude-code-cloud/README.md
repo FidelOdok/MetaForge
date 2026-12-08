@@ -48,7 +48,7 @@ Install **one**. The manifest has no way to switch a server entry off, so two pa
 
 ## Skills
 
-53 skills are bundled.
+54 skills are bundled.
 
 ## Agents
 

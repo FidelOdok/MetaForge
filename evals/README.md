@@ -318,3 +318,42 @@ regression, `level="info"` otherwise. The version-controlled
 The push is best-effort and env-gated: without `LOKI_PUSH_URL` (or with the
 observability stack down) the nightly behaves exactly as before, and the
 cron log stays the fallback signal.
+
+## Sourcing suite (M0 + M1 built) — `evals/sourcing/`
+
+A fourth suite, scoring **the part record** rather than a run: whether a
+value has a real source kind, whether the reference it cites still says
+what we claim, how far each rung of the fidelity ladder is off, and
+whether the agent refuses when nothing reaches the part.
+
+It is the second suite after `design_loop_rubric.py` to escape the
+keyword-grading gap of FORGE-292, and for the same reason: the catalogue
+already refuses a value with no source kind
+(`twin_core/library/catalog.py:102`), so every metric is a count over
+typed fields — no judge, no API key, no variance across repeats.
+
+**Built and running: M0 (completeness profile) and M1 (source-kind mix).**
+`run_sourcing_eval.py` reads a gateway or the committed fixture, writes
+`reports/sourcing_latest.json`, and runs in `nightly.sh` with `--strict`.
+M2–M5 are scoped, not built.
+
+```bash
+python3 evals/sourcing/run_sourcing_eval.py --gateway http://localhost:8000
+python3 evals/sourcing/run_sourcing_eval.py --fixture   # deterministic, no network
+pytest tests/unit/test_sourcing_eval.py
+```
+
+Two results worth carrying here. Over the gateway's 46 components, all 385
+sourced values carry no assumptions at all, so the source-kind mix is a
+regression guard rather than a discriminator — the information is in
+whether those 295 datasheet references still say what the records claim,
+which is M2. And **38 of 46 components carry no SPICE model**, which is
+68% of every missing `check_part_data` item in one row; that is the kind of
+hole the completeness profile exists to make visible rather than arguable.
+
+Because a clean reading and a broken detector look identical, the fixture
+corpus is hand-poisoned and every metric ships with the fault it must
+catch: `--strict` passes on the live library and fails on the fixture.
+
+See [`sourcing/README.md`](sourcing/README.md) for the six metrics, what
+each costs, the build order, how it is tested, and the open questions.
