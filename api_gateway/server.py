@@ -1808,6 +1808,15 @@ async def _init_orchestrator(app: FastAPI) -> None:
             seed_catalog(_seed_catalog_of())
         except Exception as exc:  # noqa: BLE001 - a seed failure must not stop the gateway
             logger.warning("material_seed_failed", error=str(exc))
+        # FORGE-932: real boards and modules with their makers' pinned 3D models.
+        # Idempotent; never overwrites, and a person's own entry for a part wins.
+        try:
+            from api_gateway.library.catalog_routes import get_catalog as _component_catalog_of
+            from twin_core.library.component_seed import seed_component_models
+
+            seed_component_models(_component_catalog_of())
+        except Exception as exc:  # noqa: BLE001 - a seed failure must not stop the gateway
+            logger.warning("component_seed_failed", error=str(exc))
         # FORGE-446: this process resolves material names against its own catalog.
         from api_gateway.library.catalog_routes import get_catalog
         from twin_core.library.material_resolver import catalog_source, install_material_source
