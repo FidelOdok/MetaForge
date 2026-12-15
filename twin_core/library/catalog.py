@@ -40,6 +40,14 @@ it describes, and its source (a public-domain standard or survey, cited to
 the section or table). The industrial design phase passes them to that
 skill; none is built in.
 
+FORGE-934 adds a sixth, a **protocol**: a wire or message protocol parts talk
+over (MAVLink, CRSF, DShot, SBUS, DroneCAN, NMEA, RTCM...), with its layer
+(telemetry and command, RC link, motor/ESC, peripheral bus, GNSS, ...), what
+it carries, its transport, who owns the specification, a public https link to
+it (the entry's source), how open it is, and the lower-case words a
+component's interface ``bus`` may use for it. :func:`protocol_for_bus` reads a
+component's interface bus as one of them.
+
 Layer: stdlib and structlog (twin_core may import nothing above it).
 """
 
@@ -85,6 +93,12 @@ __all__ = [
     "ERGONOMIC_KINDS",
     "ErgonomicLimitEntry",
     "summarize_ergonomic_limit",
+    "PROTOCOL_LAYERS",
+    "PROTOCOL_OPENNESS",
+    "ProtocolEntry",
+    "parse_protocol",
+    "protocol_for_bus",
+    "summarize_protocol",
     "APPEARANCE_FINISHES",
     "APPEARANCE_PROPERTIES",
     "COLOUR_SYSTEMS",
@@ -311,6 +325,31 @@ ERGONOMIC_KINDS: dict[str, str] = {
     "reach_distance": "mm",
     "product_mass": "kg",
 }
+
+#: FORGE-934: the layer a protocol works at; ``family`` filters by it.
+PROTOCOL_LAYERS: tuple[str, ...] = (
+    "telemetry_command",
+    "rc_link",
+    "motor_esc",
+    "bus_peripheral",
+    "gnss",
+    "video_osd",
+    "companion_middleware",
+    "logging",
+    "regulatory",
+    "other",
+)
+#: FORGE-934: how open a protocol's specification is.
+PROTOCOL_OPENNESS: tuple[str, ...] = (
+    "open-spec",
+    "open-source-defined",
+    "vendor-published",
+    "standard-paid",
+    "closed",
+)
+#: Longest used_by / alias word, and how many of each.
+_MAX_PROTOCOL_WORD = 80
+_MAX_PROTOCOL_LIST = 40
 
 #: Rule kinds, the same vocabulary as check_manufacturability, plus tolerance.
 #: Each has one unit; a rule in another unit is refused.
@@ -1123,6 +1162,97 @@ def parse_ergonomic_limit(data: dict[str, Any]) -> dict[str, Any]:
 
 
 @dataclass
+class ProtocolEntry:
+    id: str
+    name: str
+    title: str
+    layer: str
+    carries: str
+    transport: str
+    spec_owner: str
+    spec_url: str
+    openness: str
+    used_by: list[str] = field(default_factory=list)
+    aliases: list[str] = field(default_factory=list)
+    versions: str = ""
+    notes: str = ""
+    version: int = 1
+    updated_at: float = 0.0
+    kind: str = field(default="protocol")
+
+    @property
+    def family(self) -> str:
+        """The layer, so ``list(kind, family=...)`` filters protocols by it."""
+        return self.layer
+
+    def as_dict(self) -> dict[str, Any]:
+        return asdict(self)
+
+
+def _spec_url(raw: Any) -> str:
+    """A protocol's source: a public https link, no credentials or query tokens."""
+    from urllib.parse import urlsplit
+
+    text = str(raw or "").strip()
+    if not text:
+        raise CatalogError("spec_url is required: the public https link to the specification")
+    parsed = urlsplit(text)
+    if (
+        parsed.scheme.lower() != "https"
+        or not parsed.hostname
+        or parsed.username
+        or parsed.password
+        or parsed.query
+    ):
+        raise CatalogError(
+            "spec_url must be a public https link without credentials or query tokens"
+        )
+    return text
+
+
+def _short_words(where: str, raw: Any, *, lower: bool) -> list[str]:
+    if raw in (None, ""):
+        return []
+    if not isinstance(raw, list):
+        raise CatalogError(f"{where} must be a list of short strings")
+    if len(raw) > _MAX_PROTOCOL_LIST:
+        raise CatalogError(f"at most {_MAX_PROTOCOL_LIST} {where}")
+    out: list[str] = []
+    for item in raw:
+        if not isinstance(item, str):
+            raise CatalogError(f"{where} must be a list of short strings")
+        word = item.strip().lower() if lower else item.strip()
+        if not word:
+            continue
+        if len(word) > _MAX_PROTOCOL_WORD:
+            raise CatalogError(f"each of {where} is at most {_MAX_PROTOCOL_WORD} characters")
+        if word not in out:
+            out.append(word)
+    return out
+
+
+def parse_protocol(data: dict[str, Any]) -> dict[str, Any]:
+    """Validate a protocol's fields (all but id, name and bookkeeping)."""
+    layer = str(data.get("layer") or "")
+    if layer not in PROTOCOL_LAYERS:
+        raise CatalogError(f"layer must be one of {', '.join(PROTOCOL_LAYERS)}")
+    openness = str(data.get("openness") or "")
+    if openness not in PROTOCOL_OPENNESS:
+        raise CatalogError(f"openness must be one of {', '.join(PROTOCOL_OPENNESS)}")
+    out: dict[str, Any] = {"layer": layer, "openness": openness}
+    for key in ("title", "carries", "transport", "spec_owner"):
+        value = data.get(key)
+        if not isinstance(value, str) or not value.strip():
+            raise CatalogError(f"{key} is required")
+        out[key] = value.strip()
+    out["spec_url"] = _spec_url(data.get("spec_url"))
+    out["used_by"] = _short_words("used_by", data.get("used_by"), lower=False)
+    out["aliases"] = _short_words("aliases", data.get("aliases"), lower=True)
+    out["versions"] = str(data.get("versions") or "").strip()
+    return out
+
+
+@dataclass
 class AppearanceEntry:
     id: str
     name: str
@@ -1250,6 +1380,8 @@ class SqliteCatalog:
             return ComponentEntry(specs=specs, **body)
         if body.get("kind") == "ergonomic_limit":
             return ErgonomicLimitEntry(**body)
+        if body.get("kind") == "protocol":
+            return ProtocolEntry(**body)
         if body.get("kind") == "organisation":
             return OrganisationEntry(**body)
         if body.get("kind") == "appearance":
@@ -1447,6 +1579,7 @@ class SqliteCatalog:
             | ComponentEntry
             | AppearanceEntry
             | ErgonomicLimitEntry
+            | ProtocolEntry
             | OrganisationEntry
         )
         if kind == "process":
@@ -1546,6 +1679,14 @@ class SqliteCatalog:
                 updated_at=now,
                 **parse_ergonomic_limit(data),
             )
+        elif kind == "protocol":
+            entry = ProtocolEntry(
+                id=f"pc_{uuid.uuid4().hex[:12]}",
+                name=_name(data.get("name")),
+                notes=str(data.get("notes") or ""),
+                updated_at=now,
+                **parse_protocol(data),
+            )
         elif kind == "organisation":
             title = str(data.get("title") or data.get("name") or "").strip()
             if not title:
@@ -1566,8 +1707,8 @@ class SqliteCatalog:
             self._check_org_keys(entry, owner)
         else:
             raise CatalogError(
-                "kind must be process, material, component, appearance, ergonomic_limit "
-                "or organisation"
+                "kind must be process, material, component, appearance, ergonomic_limit, "
+                "protocol or organisation"
             )
         if isinstance(entry, ComponentEntry):
             self._link_component(entry, data.get("manufacturer_org"), owner)
@@ -1680,6 +1821,20 @@ class SqliteCatalog:
                 "source_ref",
                 "notes",
             }
+        elif isinstance(entry, ProtocolEntry):
+            allowed = {
+                "title",
+                "layer",
+                "carries",
+                "transport",
+                "spec_owner",
+                "spec_url",
+                "openness",
+                "used_by",
+                "aliases",
+                "versions",
+                "notes",
+            }
         elif isinstance(entry, AppearanceEntry):
             allowed = {
                 "title",
@@ -1717,6 +1872,11 @@ class SqliteCatalog:
             entry.needs_review = parsed["needs_review"]
             if "applies_to" in changes:
                 entry.applies_to = str(changes["applies_to"] or "").strip()
+        elif isinstance(entry, ProtocolEntry):
+            current = entry.as_dict()
+            parsed = parse_protocol({**current, **changes})
+            for key, value in parsed.items():
+                setattr(entry, key, value)
         elif isinstance(entry, OrganisationEntry):
             if "status" in changes and "status_reason" not in changes:
                 changes = {**changes, "status_reason": entry.status_reason}
@@ -2064,3 +2224,30 @@ def summarize_ergonomic_limit(entry: ErgonomicLimitEntry) -> str:
         f"{f' ({entry.applies_to})' if entry.applies_to else ''}, for {entry.population}; "
         f"source: {entry.source_ref or entry.source_kind}{review}"
     )
+
+
+def summarize_protocol(entry: ProtocolEntry) -> str:
+    """One line: the protocol, its layer, what it carries over what, and its source."""
+    aliases = f"; also written {', '.join(entry.aliases)}" if entry.aliases else ""
+    return (
+        f"{entry.title or entry.name} [{entry.id}] {entry.layer}: {entry.carries} over "
+        f"{entry.transport} ({entry.openness}, {entry.spec_owner}){aliases}; "
+        f"source: {entry.spec_url}"
+    )
+
+
+def protocol_for_bus(
+    catalog: SqliteCatalog, bus: str, *, viewer: Any = FROM_CONTEXT
+) -> ProtocolEntry | None:
+    """The protocol a component interface's ``bus`` names, or ``None``.
+
+    The bus matches, ignoring case and surrounding space, a protocol's name or one of
+    its aliases. Nothing is guessed: a bus no protocol names gives ``None``.
+    """
+    word = str(bus or "").strip().lower()
+    if not word:
+        return None
+    for entry in catalog.list("protocol", viewer=viewer):
+        if isinstance(entry, ProtocolEntry) and (word == entry.name or word in entry.aliases):
+            return entry
+    return None

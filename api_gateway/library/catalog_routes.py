@@ -161,6 +161,7 @@ _PUBLISHABLE = {
     "components": "component",
     "appearances": "appearance",
     "ergonomic-limits": "ergonomic_limit",
+    "protocols": "protocol",
     "organisations": "organisation",
 }
 
@@ -364,6 +365,27 @@ async def update_ergonomic_limit(
     return _update("ergonomic_limit", ref, body, request)
 
 
+@router.get("/protocols")
+async def list_protocols(family: str | None = None, *, request: Request) -> dict[str, Any]:
+    """Wire and message protocols (FORGE-934); family is the layer they work at."""
+    return _list("protocol", family, request)
+
+
+@router.get("/protocols/{ref}")
+async def get_protocol(ref: str, request: Request) -> dict[str, Any]:
+    return _get("protocol", ref, request)
+
+
+@router.post("/protocols", status_code=201)
+async def register_protocol(body: dict[str, Any], request: Request) -> dict[str, Any]:
+    return _register("protocol", body, request)
+
+
+@router.patch("/protocols/{ref}")
+async def update_protocol(ref: str, body: UpdateEntryRequest, request: Request) -> dict[str, Any]:
+    return _update("protocol", ref, body, request)
+
+
 # -- the whole library as one file (2026-11-12) ------------------------------------------
 
 
@@ -380,9 +402,10 @@ async def search_library(
     """Every library entry matching every word of ``q``, best first (FORGE-895).
 
     Searches components (name, MPN, title, maker and its aliases, suppliers, SKUs),
-    organisations, materials, processes, machines (and their operators), appearances and
-    ergonomic limits. ``kind`` (repeatable) narrows the kinds; ``role``, ``region`` and
-    ``status`` filter organisations and the components and machines linked to one. Each
+    organisations, materials, processes, machines (and their operators), appearances,
+    ergonomic limits and protocols (name, aliases, what they carry, who uses them).
+    ``kind`` (repeatable) narrows the kinds; ``role``, ``region`` and ``status`` filter
+    organisations and the components and machines linked to one. Each
     result names the fields that matched; a component made or sold only by a blocked
     organisation carries ``blocked``.
     """

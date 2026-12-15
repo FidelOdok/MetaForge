@@ -901,6 +901,19 @@ applying it silently. Paywalled standards (ISO 7250, EN 894) are not
 seeded; ANSUR II body measurements are measurements, not limits, and are
 not seeded either.
 
+**Protocols.** A sixth kind (FORGE-934) gives a component interface's
+free-text `bus` a vocabulary: the wire and message protocols parts talk
+over (MAVLink, CRSF, DShot, SBUS, DroneCAN, NMEA, RTCM, SmartAudio, Remote
+ID...). Each entry names its layer (telemetry and command, RC link,
+motor/ESC, peripheral bus, GNSS, video/OSD, companion middleware, logging,
+regulatory), what it carries, its transport, who owns the specification,
+how open it is, and a public https link to the specification, which is
+its source. Its `aliases` are the lower-case words an interface bus may
+use for it (`elrs` for CRSF). `protocol_for_bus` in
+`twin_core/library/catalog.py` matches a bus to one, and `library.get_component`
+reports `interface_protocols` (each interface's protocol, or null) next to
+the entry, which itself is unchanged. None is seeded.
+
 **Material figures come only from the library.** The
 hard-coded material tables are gone (they held sixteen generic names with no
 sources, and an unknown material silently got the density of water). Every

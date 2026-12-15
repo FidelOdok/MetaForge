@@ -199,6 +199,7 @@ EXPLICIT: dict[tuple[str, str], RouteTenancy] = {
             ("components", "ref"),
             ("appearances", "ref"),
             ("ergonomic-limits", "ref"),
+            ("protocols", "ref"),
             ("machines", "machine_id"),
         )
         for method, suffix in (("POST", ""), ("PATCH", f"/{{{ref}}}"))
