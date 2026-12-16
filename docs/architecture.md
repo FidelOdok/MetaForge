@@ -901,7 +901,7 @@ applying it silently. Paywalled standards (ISO 7250, EN 894) are not
 seeded; ANSUR II body measurements are measurements, not limits, and are
 not seeded either.
 
-**Protocols.** A sixth kind (FORGE-934) gives a component interface's
+**Protocols.** A sixth kind gives a component interface's
 free-text `bus` a vocabulary: the wire and message protocols parts talk
 over (MAVLink, CRSF, DShot, SBUS, DroneCAN, NMEA, RTCM, SmartAudio, Remote
 ID...). Each entry names its layer (telemetry and command, RC link,
