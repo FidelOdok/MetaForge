@@ -912,7 +912,7 @@ its source. Its `aliases` are the lower-case words an interface bus may
 use for it (`elrs` for CRSF). `protocol_for_bus` in
 `twin_core/library/catalog.py` matches a bus to one, and `library.get_component`
 reports `interface_protocols` (each interface's protocol, or null) next to
-the entry, which itself is unchanged. None is seeded.
+the entry, which itself is unchanged. A new install is seeded with 149 protocols from `twin_core/library/data/protocols/` (`protocol_seed.py`), each citing its specification; the seed adds only what is missing and never overwrites.
 
 **Material figures come only from the library.** The
 hard-coded material tables are gone (they held sixteen generic names with no
