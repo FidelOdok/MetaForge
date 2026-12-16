@@ -37145,9 +37145,200 @@
         ]
       }
     },
+    "/v1/library/protocols": {
+      "get": {
+        "description": "Wire and message protocols; family is the layer they work at.",
+        "operationId": "list_protocols_v1_library_protocols_get",
+        "parameters": [
+          {
+            "in": "query",
+            "name": "family",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Family"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": true,
+                  "title": "Response List Protocols V1 Library Protocols Get",
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "List Protocols",
+        "tags": [
+          "library"
+        ]
+      },
+      "post": {
+        "operationId": "register_protocol_v1_library_protocols_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "additionalProperties": true,
+                "title": "Body",
+                "type": "object"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": true,
+                  "title": "Response Register Protocol V1 Library Protocols Post",
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Register Protocol",
+        "tags": [
+          "library"
+        ]
+      }
+    },
+    "/v1/library/protocols/{ref}": {
+      "get": {
+        "operationId": "get_protocol_v1_library_protocols__ref__get",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "ref",
+            "required": true,
+            "schema": {
+              "title": "Ref",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": true,
+                  "title": "Response Get Protocol V1 Library Protocols  Ref  Get",
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Get Protocol",
+        "tags": [
+          "library"
+        ]
+      },
+      "patch": {
+        "operationId": "update_protocol_v1_library_protocols__ref__patch",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "ref",
+            "required": true,
+            "schema": {
+              "title": "Ref",
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdateEntryRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": true,
+                  "title": "Response Update Protocol V1 Library Protocols  Ref  Patch",
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Update Protocol",
+        "tags": [
+          "library"
+        ]
+      }
+    },
     "/v1/library/search": {
       "get": {
-        "description": "Every library entry matching every word of ``q``, best first.\n\nSearches components (name, MPN, title, maker and its aliases, suppliers, SKUs),\norganisations, materials, processes, machines (and their operators), appearances and\nergonomic limits. ``kind`` (repeatable) narrows the kinds; ``role``, ``region`` and\n``status`` filter organisations and the components and machines linked to one. Each\nresult names the fields that matched; a component made or sold only by a blocked\norganisation carries ``blocked``.",
+        "description": "Every library entry matching every word of ``q``, best first.\n\nSearches components (name, MPN, title, maker and its aliases, suppliers, SKUs),\norganisations, materials, processes, machines (and their operators), appearances,\nergonomic limits and protocols (name, aliases, what they carry, who uses them).\n``kind`` (repeatable) narrows the kinds; ``role``, ``region`` and ``status`` filter\norganisations and the components and machines linked to one. Each\nresult names the fields that matched; a component made or sold only by a blocked\norganisation carries ``blocked``.",
         "operationId": "search_library_v1_library_search_get",
         "parameters": [
           {

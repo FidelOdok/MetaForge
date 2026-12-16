@@ -1808,6 +1808,15 @@ async def _init_orchestrator(app: FastAPI) -> None:
             seed_catalog(_seed_catalog_of())
         except Exception as exc:  # noqa: BLE001 - a seed failure must not stop the gateway
             logger.warning("material_seed_failed", error=str(exc))
+        # FORGE-934: the protocols parts talk over, each citing its specification.
+        # Idempotent by name; never overwrites.
+        try:
+            from api_gateway.library.catalog_routes import get_catalog as _protocol_catalog_of
+            from twin_core.library.protocol_seed import seed_protocols
+
+            seed_protocols(_protocol_catalog_of())
+        except Exception as exc:  # noqa: BLE001 - a seed failure must not stop the gateway
+            logger.warning("protocol_seed_failed", error=str(exc))
         # FORGE-446: this process resolves material names against its own catalog.
         from api_gateway.library.catalog_routes import get_catalog
         from twin_core.library.material_resolver import catalog_source, install_material_source

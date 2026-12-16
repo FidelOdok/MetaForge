@@ -35,6 +35,7 @@ SEARCH_KINDS: tuple[str, ...] = (
     "machine",
     "appearance",
     "ergonomic_limit",
+    "protocol",
 )
 MAX_LIMIT = 200
 
@@ -254,6 +255,21 @@ def _match(
         if not score:
             return None
         return Hit(kind, row["id"], row.get("name") or title, title, score, matched, detail)
+    elif kind == "protocol":
+        if filtering:
+            return None
+        fields = [
+            ("name", _W_ID, entry.name),
+            ("alias", _W_ID, " ".join(entry.aliases)),
+            ("title", _W_TITLE, entry.title),
+            ("carries", _W_TEXT, entry.carries),
+            ("transport", _W_TEXT, entry.transport),
+            ("spec owner", _W_TEXT, entry.spec_owner),
+            ("used by", _W_TEXT, " ".join(entry.used_by)),
+            ("layer", _W_TEXT, entry.layer.replace("_", " ")),
+            ("notes", _W_TEXT, entry.notes),
+        ]
+        detail = {"layer": entry.layer, "openness": entry.openness, "aliases": entry.aliases}
     else:
         if filtering:
             return None

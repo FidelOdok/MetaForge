@@ -1,6 +1,7 @@
 """The whole library as one file, and back (2026-11-12).
 
-The catalog (processes, materials, components, appearances, ergonomic limits) and the
+The catalog (processes, materials, components, appearances, ergonomic limits, protocols) and
+the
 machine library live in one SQLite file on the gateway's machine. ``export_library`` writes
 every current entry, and, when asked, each entry's version history, as one JSON document;
 ``import_library`` loads such a document into another library.
@@ -29,7 +30,15 @@ logger = structlog.get_logger(__name__)
 FORMAT = "metaforge-library"
 VERSION = 1
 #: Organisations come first so components and machines can point at them as they arrive.
-KINDS = ("organisation", "process", "material", "component", "appearance", "ergonomic_limit")
+KINDS = (
+    "organisation",
+    "process",
+    "material",
+    "component",
+    "appearance",
+    "ergonomic_limit",
+    "protocol",
+)
 #: Fields an entry's register call sets itself, dropped before an import registers it.
 _OWN = ("id", "version", "updated_at", "kind")
 
