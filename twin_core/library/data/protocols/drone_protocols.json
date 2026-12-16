@@ -1,0 +1,3150 @@
+{
+ "checked": "2026-12-15",
+ "source": "Each protocol's own specification page, linked from its spec_url; compiled for FORGE-934 from the MetaForge drone protocol survey.",
+ "entries": [
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "mavlink-1",
+    "title": "MAVLink 1",
+    "layer": "telemetry_command",
+    "carries": "Telemetry, commands, parameters, missions between vehicle, GCS, peripherals",
+    "transport": "Any byte stream: UART, UDP, TCP, radio modems",
+    "spec_owner": "MAVLink project (Dronecode)",
+    "spec_url": "https://mavlink.io/en/guide/mavlink_version.html",
+    "openness": "open-spec",
+    "used_by": [
+     "ArduPilot",
+     "PX4",
+     "QGroundControl",
+     "Mission Planner",
+     "legacy peripherals"
+    ],
+    "aliases": [
+     "mavlink v1",
+     "mavlink1"
+    ],
+    "notes": "Legacy; 0xFE start marker; no signing support"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "mavlink-2",
+    "title": "MAVLink 2",
+    "layer": "telemetry_command",
+    "carries": "Telemetry, commands, parameters, missions; extensible message set",
+    "transport": "Any byte stream: UART, UDP, TCP, radio modems",
+    "spec_owner": "MAVLink project (Dronecode)",
+    "spec_url": "https://mavlink.io/en/guide/serialization.html",
+    "openness": "open-spec",
+    "used_by": [
+     "ArduPilot",
+     "PX4",
+     "QGroundControl",
+     "MAVSDK",
+     "MAVROS",
+     "companion computers"
+    ],
+    "aliases": [
+     "mavlink",
+     "mavlink v2",
+     "mavlink2"
+    ],
+    "notes": "0xFD start marker; 24-bit message IDs; payload truncation; recommended version"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "mavlink-2-message-signing",
+    "title": "MAVLink 2 message signing",
+    "layer": "telemetry_command",
+    "carries": "Packet authentication (signature, link ID, timestamp)",
+    "transport": "13-byte block appended to MAVLink 2 frames",
+    "spec_owner": "MAVLink project (Dronecode)",
+    "spec_url": "https://mavlink.io/en/guide/message_signing.html",
+    "openness": "open-spec",
+    "used_by": [
+     "ArduPilot",
+     "PX4",
+     "QGroundControl",
+     "Mission Planner"
+    ],
+    "aliases": [],
+    "notes": "First 48 bits of SHA-256; 32-byte secret key; 48-bit timestamp"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "mavlink-routing",
+    "title": "MAVLink routing",
+    "layer": "telemetry_command",
+    "carries": "Rules for forwarding messages between system/component IDs and links",
+    "transport": "Multi-link MAVLink networks",
+    "spec_owner": "MAVLink project (Dronecode)",
+    "spec_url": "https://mavlink.io/en/guide/routing.html",
+    "openness": "open-spec",
+    "used_by": [
+     "ArduPilot",
+     "PX4",
+     "mavlink-router",
+     "MAVSDK"
+    ],
+    "aliases": [],
+    "notes": "Systems forward packets by target system/component IDs"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "mavlink-common-message-set",
+    "title": "MAVLink common message set",
+    "layer": "telemetry_command",
+    "carries": "Standard message/command/enum definitions (XML dialect)",
+    "transport": "MAVLink 1/2 framing",
+    "spec_owner": "MAVLink project (Dronecode)",
+    "spec_url": "https://mavlink.io/en/messages/common.html",
+    "openness": "open-spec",
+    "used_by": [
+     "ArduPilot",
+     "PX4",
+     "QGroundControl",
+     "MAVSDK"
+    ],
+    "aliases": [],
+    "notes": "Dialects (e.g. ardupilotmega) extend common.xml"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "msp-v1-multiwii-serial-protocol",
+    "title": "MSP v1 (MultiWii Serial Protocol)",
+    "layer": "telemetry_command",
+    "carries": "FC config, status, RC, OSD data, sensor queries",
+    "transport": "UART/USB VCP request-response",
+    "spec_owner": "MultiWii project; maintained in Betaflight/INAV",
+    "spec_url": "https://github.com/betaflight/betaflight/blob/master/src/main/msp/msp_protocol.h",
+    "openness": "open-source-defined",
+    "used_by": [
+     "Betaflight",
+     "INAV",
+     "ArduPilot (MSP)",
+     "configurators",
+     "OSDs"
+    ],
+    "aliases": [
+     "msp",
+     "msp v1"
+    ],
+    "notes": "$M header; 8-bit command and length; XOR checksum Linked to Betaflight's MSP header: the original MultiWii wiki page is http with a query string."
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "msp-v2",
+    "title": "MSP v2",
+    "layer": "telemetry_command",
+    "carries": "FC config/telemetry with extended command space",
+    "transport": "UART/USB VCP; also tunnelled over CRSF/S.Port",
+    "spec_owner": "INAV / Betaflight",
+    "spec_url": "https://github.com/iNavFlight/inav/wiki/MSP-V2",
+    "openness": "open-source-defined",
+    "used_by": [
+     "INAV",
+     "Betaflight",
+     "ArduPilot",
+     "MSP sensors",
+     "DJI/HDZero OSD"
+    ],
+    "aliases": [
+     "msp v2",
+     "mspv2"
+    ],
+    "notes": "$X header; 16-bit command and length; CRC-8 DVB-S2"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "msp-message-definitions-betaflight",
+    "title": "MSP message definitions (Betaflight)",
+    "layer": "telemetry_command",
+    "carries": "MSP command IDs and payload layouts",
+    "transport": "MSP v1/v2",
+    "spec_owner": "Betaflight",
+    "spec_url": "https://github.com/betaflight/betaflight/blob/master/src/main/msp/msp_protocol.h",
+    "openness": "open-source-defined",
+    "used_by": [
+     "Betaflight",
+     "Betaflight Configurator",
+     "ESC Configurator"
+    ],
+    "aliases": [],
+    "notes": "Header is the de facto MSP command registry"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "ltm-lightweight-telemetry",
+    "title": "LTM (Lightweight Telemetry)",
+    "layer": "telemetry_command",
+    "carries": "GPS, attitude, status, origin, nav frames",
+    "transport": "One-way UART, from 1200 baud",
+    "spec_owner": "INAV (originally Ghettostation)",
+    "spec_url": "https://github.com/iNavFlight/inav/wiki/Lightweight-Telemetry-(LTM)",
+    "openness": "open-source-defined",
+    "used_by": [
+     "INAV",
+     "Betaflight",
+     "ArduPilot",
+     "antenna trackers"
+    ],
+    "aliases": [],
+    "notes": "$T header; G/A/S/O/N/X frames; XOR checksum; no length field"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "frsky-s-port-smartport-telemetry",
+    "title": "FrSky S.Port (SmartPort) telemetry",
+    "layer": "telemetry_command",
+    "carries": "Polled sensor values (voltage, GPS, altitude, etc.)",
+    "transport": "Single-wire half-duplex inverted UART, 57600 baud",
+    "spec_owner": "FrSky",
+    "spec_url": "https://github.com/betaflight/betaflight/blob/master/src/main/telemetry/smartport.c",
+    "openness": "closed",
+    "used_by": [
+     "Betaflight",
+     "INAV",
+     "ArduPilot",
+     "PX4",
+     "EdgeTX",
+     "FrSky X/R9 receivers"
+    ],
+    "aliases": [
+     "s.port",
+     "sport",
+     "smartport"
+    ],
+    "notes": "Receiver polls sensor IDs; data IDs from OpenTX sources"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "frsky-s-port-passthrough-ardupilot",
+    "title": "FrSky S.Port passthrough (ArduPilot)",
+    "layer": "telemetry_command",
+    "carries": "ArduPilot-specific packed telemetry (status, messages, params)",
+    "transport": "S.Port / F.Port",
+    "spec_owner": "ArduPilot",
+    "spec_url": "https://ardupilot.org/copter/docs/common-frsky-passthrough.html",
+    "openness": "open-source-defined",
+    "used_by": [
+     "ArduPilot",
+     "Yaapu telemetry script",
+     "EdgeTX"
+    ],
+    "aliases": [],
+    "notes": "Custom DIY sensor IDs carry rich ArduPilot data"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "mavlite-over-s-port-ardupilot",
+    "title": "MAVlite over S.Port (ArduPilot)",
+    "layer": "telemetry_command",
+    "carries": "Parameter get/set and commands from transmitter",
+    "transport": "S.Port / F.Port passthrough",
+    "spec_owner": "ArduPilot",
+    "spec_url": "https://github.com/ArduPilot/ardupilot/blob/master/libraries/AP_Frsky_Telem/AP_Frsky_MAVlite.h",
+    "openness": "open-source-defined",
+    "used_by": [
+     "ArduPilot",
+     "Yaapu scripts"
+    ],
+    "aliases": [],
+    "notes": "Minimal MAVLink-like messages segmented into S.Port frames"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "frsky-d-telemetry-hub",
+    "title": "FrSky D telemetry (Hub)",
+    "layer": "telemetry_command",
+    "carries": "Legacy hub sensor telemetry",
+    "transport": "One-way inverted UART, 9600 baud",
+    "spec_owner": "FrSky",
+    "spec_url": "https://github.com/betaflight/betaflight/blob/master/src/main/telemetry/frsky_hub.c",
+    "openness": "closed",
+    "used_by": [
+     "Betaflight",
+     "INAV",
+     "ArduPilot (AP_Frsky_D)",
+     "D-series receivers"
+    ],
+    "aliases": [],
+    "notes": "For D8 receivers; transmit-only from FC"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "crsf-telemetry",
+    "title": "CRSF telemetry",
+    "layer": "telemetry_command",
+    "carries": "Battery, GPS, attitude, flight mode, link statistics, device info",
+    "transport": "CRSF serial (half or full duplex UART)",
+    "spec_owner": "Team BlackSheep (TBS)",
+    "spec_url": "https://github.com/tbs-fpv/tbs-crsf-spec/blob/main/crsf.md",
+    "openness": "vendor-published",
+    "used_by": [
+     "TBS Crossfire/Tracer",
+     "ExpressLRS",
+     "Betaflight",
+     "INAV",
+     "ArduPilot",
+     "PX4",
+     "EdgeTX"
+    ],
+    "aliases": [],
+    "notes": "Sync 0xC8; max 64-byte frame; CRC-8 poly 0xD5"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "crsf-unofficial-working-group-docs",
+    "title": "CRSF (unofficial working-group docs)",
+    "layer": "telemetry_command",
+    "carries": "Same as CRSF; ELRS-specific frames (e.g. ELRS status)",
+    "transport": "CRSF serial",
+    "spec_owner": "crsf-wg (CapnBry), ExpressLRS",
+    "spec_url": "https://github.com/crsf-wg/crsf/wiki",
+    "openness": "open-source-defined",
+    "used_by": [
+     "ExpressLRS"
+    ],
+    "aliases": [],
+    "notes": "Pre-dates official TBS spec; basis of ELRS implementation"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "mavlink-over-crsf-mavlink-envelope",
+    "title": "MAVLink over CRSF (MAVLink envelope)",
+    "layer": "telemetry_command",
+    "carries": "MAVLink 1/2 messages chunked into CRSF frames",
+    "transport": "CRSF frame type 0xAA; ELRS MAVLink link mode",
+    "spec_owner": "TBS / ExpressLRS",
+    "spec_url": "https://www.expresslrs.org/software/mavlink/",
+    "openness": "vendor-published",
+    "used_by": [
+     "ExpressLRS 3.5+",
+     "ArduPilot",
+     "PX4",
+     "Betaflight 2025.12+",
+     "INAV 8+"
+    ],
+    "aliases": [],
+    "notes": "ESP-based ELRS hardware only; forces 1:2 telemetry ratio"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "msp-over-crsf",
+    "title": "MSP over CRSF",
+    "layer": "telemetry_command",
+    "carries": "MSP requests/responses tunnelled to FC",
+    "transport": "CRSF frame types 0x7A (req) / 0x7B (resp)",
+    "spec_owner": "Team BlackSheep (TBS)",
+    "spec_url": "https://github.com/tbs-fpv/tbs-crsf-spec/blob/main/crsf.md",
+    "openness": "vendor-published",
+    "used_by": [
+     "Betaflight",
+     "INAV",
+     "ExpressLRS",
+     "TBS Crossfire",
+     "EdgeTX Lua"
+    ],
+    "aliases": [],
+    "notes": "Lets transmitter Lua scripts configure FC over RC link"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "ghst-telemetry-immersionrc-ghost",
+    "title": "GHST telemetry (ImmersionRC Ghost)",
+    "layer": "telemetry_command",
+    "carries": "Battery, GPS, link stats, menu data",
+    "transport": "UART: 400k symmetric or 115.2k asymmetric telemetry",
+    "spec_owner": "ImmersionRC",
+    "spec_url": "https://github.com/betaflight/betaflight/blob/master/src/main/rx/ghst_protocol.h",
+    "openness": "closed",
+    "used_by": [
+     "Betaflight",
+     "INAV",
+     "ArduPilot (AP_GHST_Telem)",
+     "EdgeTX"
+    ],
+    "aliases": [
+     "ghst"
+    ],
+    "notes": "Device addresses 0x80-0x89 (radio, TX, FC, goggles, RX)"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "graupner-hott-telemetry",
+    "title": "Graupner HoTT telemetry",
+    "layer": "telemetry_command",
+    "carries": "Sensor/GPS/ESC telemetry emulating HoTT sensors",
+    "transport": "Single-wire bidirectional UART",
+    "spec_owner": "Graupner",
+    "spec_url": "https://github.com/betaflight/betaflight/blob/master/src/main/telemetry/hott.c",
+    "openness": "closed",
+    "used_by": [
+     "Betaflight",
+     "INAV",
+     "ArduPilot (AP_Hott_Telem)",
+     "EdgeTX"
+    ],
+    "aliases": [],
+    "notes": "Decoded by community; source cites reverse-engineering threads"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "jeti-ex-telemetry",
+    "title": "Jeti EX telemetry",
+    "layer": "telemetry_command",
+    "carries": "Sensor telemetry values and text",
+    "transport": "Within Jeti EX Bus (or EX serial)",
+    "spec_owner": "Jeti model",
+    "spec_url": "https://github.com/betaflight/betaflight/blob/master/src/main/telemetry/jetiexbus.c",
+    "openness": "vendor-published",
+    "used_by": [
+     "Betaflight",
+     "INAV",
+     "Jeti receivers/transmitters"
+    ],
+    "aliases": [],
+    "notes": "Source cites Jeti Telemetry Communication Protocol document"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "spektrum-telemetry-x-bus-srxl2",
+    "title": "Spektrum telemetry (X-Bus / SRXL2)",
+    "layer": "telemetry_command",
+    "carries": "Sensor telemetry (battery, GPS, ESC, flight pack)",
+    "transport": "I2C X-Bus or SRXL2 serial",
+    "spec_owner": "Horizon Hobby / Spektrum",
+    "spec_url": "https://github.com/SpektrumRC/SpektrumDocumentation",
+    "openness": "vendor-published",
+    "used_by": [
+     "ArduPilot (AP_Spektrum_Telem)",
+     "Betaflight",
+     "INAV",
+     "Spektrum receivers"
+    ],
+    "aliases": [],
+    "notes": "Docs: X-Bus Telemetry PDF and spektrumTelemetrySensors.h"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "flysky-ibus-telemetry",
+    "title": "FlySky iBUS telemetry",
+    "layer": "telemetry_command",
+    "carries": "Sensor telemetry to FlySky transmitter",
+    "transport": "Half-duplex UART (receiver SENS port), 115200",
+    "spec_owner": "FlySky",
+    "spec_url": "https://github.com/betaflight/betaflight/blob/master/src/main/telemetry/ibus.c",
+    "openness": "closed",
+    "used_by": [
+     "Betaflight",
+     "INAV",
+     "ArduPilot (AP_IBus_Telem)",
+     "EdgeTX"
+    ],
+    "aliases": [],
+    "notes": "FC emulates iBUS sensors polled by receiver"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "flysky-ibus2",
+    "title": "FlySky IBUS2",
+    "layer": "telemetry_command",
+    "carries": "RC channels and bidirectional sensor telemetry",
+    "transport": "Receiver serial port (AFHDS 3 receivers)",
+    "spec_owner": "FlySky",
+    "spec_url": "https://github.com/EdgeTX/edgetx/blob/main/radio/src/telemetry/flysky_ibus2.cpp",
+    "openness": "closed",
+    "used_by": [
+     "FlySky AFHDS 3 receivers",
+     "EdgeTX"
+    ],
+    "aliases": [],
+    "notes": "Successor to iBUS; configured as port type by AFHDS 3"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "multiplex-m-link-telemetry",
+    "title": "Multiplex M-Link telemetry",
+    "layer": "telemetry_command",
+    "carries": "Receiver/sensor telemetry",
+    "transport": "Multiplex M-Link RC system",
+    "spec_owner": "Multiplex",
+    "spec_url": "https://github.com/EdgeTX/edgetx/blob/main/radio/src/telemetry/mlink.cpp",
+    "openness": "closed",
+    "used_by": [
+     "EdgeTX",
+     "DIY-Multiprotocol module"
+    ],
+    "aliases": [],
+    "notes": "Decoded via Multiprotocol module"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "crsf-receiver-to-fc-rc-link",
+    "title": "CRSF (receiver-to-FC RC link)",
+    "layer": "rc_link",
+    "carries": "RC channels (16 x 11-bit), link statistics, telemetry",
+    "transport": "UART 416666/420000 baud; full or half duplex",
+    "spec_owner": "Team BlackSheep (TBS)",
+    "spec_url": "https://github.com/tbs-fpv/tbs-crsf-spec/blob/main/crsf.md",
+    "openness": "vendor-published",
+    "used_by": [
+     "TBS Crossfire/Tracer",
+     "ExpressLRS",
+     "Betaflight",
+     "INAV",
+     "ArduPilot",
+     "PX4"
+    ],
+    "aliases": [
+     "crsf",
+     "crossfire",
+     "elrs",
+     "expresslrs"
+    ],
+    "notes": "Baud negotiable higher; also used radio-to-module"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "expresslrs-over-the-air-protocol",
+    "title": "ExpressLRS over-the-air protocol",
+    "layer": "rc_link",
+    "carries": "RC channels, sync, link stats, telemetry/MAVLink data",
+    "transport": "LoRa/FLRC on 2.4 GHz, 900 MHz, dual band (LR1121)",
+    "spec_owner": "ExpressLRS project",
+    "spec_url": "https://github.com/ExpressLRS/ExpressLRS/blob/master/src/lib/OTA/OTA.h",
+    "openness": "open-source-defined",
+    "used_by": [
+     "ExpressLRS TX/RX hardware",
+     "Betaflight SPI ELRS receivers"
+    ],
+    "aliases": [],
+    "notes": "OTA4 8-byte (14-bit CRC) and OTA8 13-byte (CRC-16) packets"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "expresslrs-backpack",
+    "title": "ExpressLRS Backpack",
+    "layer": "rc_link",
+    "carries": "VRx channel control, head tracking, MAVLink/WiFi bridging",
+    "transport": "ESP-NOW / WiFi between TX module, goggles, accessories",
+    "spec_owner": "ExpressLRS project",
+    "spec_url": "https://github.com/ExpressLRS/Backpack",
+    "openness": "open-source-defined",
+    "used_by": [
+     "ExpressLRS",
+     "HDZero/analog VRx modules",
+     "Mission Planner/QGC via WiFi"
+    ],
+    "aliases": [],
+    "notes": "Companion ESP firmware alongside ELRS links"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "mlrs",
+    "title": "mLRS",
+    "layer": "rc_link",
+    "carries": "RC channels plus full-duplex MAVLink serial link",
+    "transport": "LoRa/FLRC on 2.4 GHz, 868/915 MHz, 433 MHz",
+    "spec_owner": "olliw42 / mLRS project",
+    "spec_url": "https://github.com/olliw42/mLRS",
+    "openness": "open-source-defined",
+    "used_by": [
+     "ArduPilot",
+     "PX4",
+     "INAV"
+    ],
+    "aliases": [],
+    "notes": "GPL-3.0; \"m\" alludes to MAVLink"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "sbus",
+    "title": "SBUS",
+    "layer": "rc_link",
+    "carries": "16 proportional + 2 digital RC channels",
+    "transport": "Inverted UART 100000 baud 8E2; Fast SBUS 200k",
+    "spec_owner": "Futaba",
+    "spec_url": "https://github.com/betaflight/betaflight/blob/master/src/main/rx/sbus.c",
+    "openness": "closed",
+    "used_by": [
+     "Betaflight",
+     "INAV",
+     "ArduPilot",
+     "PX4",
+     "FrSky/Futaba/many receivers"
+    ],
+    "aliases": [
+     "sbus",
+     "s.bus",
+     "s-bus"
+    ],
+    "notes": "25-byte frame starting 0x0F; 7-14 ms frame interval"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "sbus2",
+    "title": "SBUS2",
+    "layer": "rc_link",
+    "carries": "SBUS channels plus Futaba telemetry slots",
+    "transport": "Inverted bidirectional SBUS line",
+    "spec_owner": "Futaba",
+    "spec_url": "https://github.com/iNavFlight/inav/blob/master/docs/SBUS2_Telemetry.md",
+    "openness": "closed",
+    "used_by": [
+     "INAV 8+ (F7/H7 only)",
+     "Futaba receivers"
+    ],
+    "aliases": [],
+    "notes": "Experimental in INAV; fixed sensor-to-slot mapping"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "flysky-ibus-rc",
+    "title": "FlySky iBUS (RC)",
+    "layer": "rc_link",
+    "carries": "Up to 18 RC channels",
+    "transport": "UART 115200 from receiver",
+    "spec_owner": "FlySky",
+    "spec_url": "https://github.com/betaflight/betaflight/blob/master/src/main/rx/ibus.c",
+    "openness": "closed",
+    "used_by": [
+     "Betaflight",
+     "INAV",
+     "ArduPilot",
+     "PX4",
+     "FlySky receivers"
+    ],
+    "aliases": [
+     "ibus",
+     "i-bus"
+    ],
+    "notes": "18 channels encoded in 14 two-byte slots"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "ppm-cppm-ppm-sum",
+    "title": "PPM (CPPM / PPM-Sum)",
+    "layer": "rc_link",
+    "carries": "Up to ~8-12 RC channels as pulse train",
+    "transport": "Single wire, pulse-position modulation",
+    "spec_owner": "None (de facto RC industry convention)",
+    "spec_url": "https://ardupilot.org/copter/docs/common-rc-systems.html",
+    "openness": "open-source-defined",
+    "used_by": [
+     "ArduPilot",
+     "PX4",
+     "Betaflight",
+     "INAV",
+     "most legacy receivers"
+    ],
+    "aliases": [
+     "ppm",
+     "cppm"
+    ],
+    "notes": "Auto-detected by ArduPilot; largely superseded by serial protocols"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "pwm-servo-receiver",
+    "title": "PWM (servo/receiver)",
+    "layer": "rc_link",
+    "carries": "One channel per wire as pulse width",
+    "transport": "One wire per channel, ~1000-2000 us pulses",
+    "spec_owner": "None (de facto RC convention)",
+    "spec_url": "https://docs.px4.io/main/en/peripherals/pwm_escs_and_servo.html",
+    "openness": "open-source-defined",
+    "used_by": [
+     "PX4",
+     "ArduPilot",
+     "all servos and legacy receivers"
+    ],
+    "aliases": [
+     "pwm"
+    ],
+    "notes": "Parallel PWM receivers need external PPM encoder on many FCs"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "spektrum-dsm-serial-remote-receiver",
+    "title": "Spektrum DSM serial (Remote Receiver)",
+    "layer": "rc_link",
+    "carries": "DSM2/DSMX channel data from satellite receivers",
+    "transport": "UART 115200 from remote/satellite receiver",
+    "spec_owner": "Horizon Hobby / Spektrum",
+    "spec_url": "https://github.com/SpektrumRC/SpektrumDocumentation",
+    "openness": "vendor-published",
+    "used_by": [
+     "ArduPilot",
+     "PX4",
+     "Betaflight",
+     "INAV",
+     "Spektrum satellites"
+    ],
+    "aliases": [],
+    "notes": "Documented in Remote Receiver Interfacing PDF"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "spektrum-srxl2",
+    "title": "Spektrum SRXL2",
+    "layer": "rc_link",
+    "carries": "Bidirectional RC channels, telemetry, VTX control, binding",
+    "transport": "Single-wire half-duplex UART",
+    "spec_owner": "Horizon Hobby / Spektrum",
+    "spec_url": "https://github.com/SpektrumRC/SpektrumDocumentation",
+    "openness": "vendor-published",
+    "used_by": [
+     "ArduPilot",
+     "Betaflight",
+     "INAV",
+     "Spektrum SRXL2 receivers/ESCs"
+    ],
+    "aliases": [
+     "srxl2"
+    ],
+    "notes": "Spec: Bi-Directional SRXL PDF; reference code spm_srxl"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "dsm2-dsmx-over-the-air",
+    "title": "DSM2 / DSMX over-the-air",
+    "layer": "rc_link",
+    "carries": "RC channels and telemetry over 2.4 GHz",
+    "transport": "2.4 GHz CYRF6936 DSSS; DSMX frequency agile",
+    "spec_owner": "Horizon Hobby / Spektrum",
+    "spec_url": "https://github.com/pascallanger/DIY-Multiprotocol-TX-Module/blob/master/Multiprotocol/DSM_cyrf6936.ino",
+    "openness": "closed",
+    "used_by": [
+     "Spektrum radios",
+     "DIY-Multiprotocol module",
+     "Betaflight SPI RX"
+    ],
+    "aliases": [],
+    "notes": "1024/2048 resolution, 11 or 22 ms frames"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "multiplex-srxl-v1-v2",
+    "title": "Multiplex SRXL (v1/v2)",
+    "layer": "rc_link",
+    "carries": "RC channels",
+    "transport": "UART from receiver",
+    "spec_owner": "Multiplex",
+    "spec_url": "https://github.com/ArduPilot/ardupilot/blob/master/libraries/AP_RCProtocol/AP_RCProtocol_SRXL.cpp",
+    "openness": "closed",
+    "used_by": [
+     "ArduPilot",
+     "Multiplex receivers"
+    ],
+    "aliases": [],
+    "notes": "Distinct from Spektrum SRXL2"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "immersionrc-ghost-ghst-rc-link",
+    "title": "ImmersionRC Ghost (GHST) RC link",
+    "layer": "rc_link",
+    "carries": "RC channels plus telemetry",
+    "transport": "UART 420000 baud (RX to FC)",
+    "spec_owner": "ImmersionRC",
+    "spec_url": "https://github.com/betaflight/betaflight/blob/master/src/main/rx/ghst_protocol.h",
+    "openness": "closed",
+    "used_by": [
+     "Betaflight",
+     "INAV",
+     "ArduPilot",
+     "EdgeTX",
+     "Ghost receivers"
+    ],
+    "aliases": [],
+    "notes": "Over-the-air Ghost protocol itself unpublished"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "frsky-accst-d8-d16",
+    "title": "FrSky ACCST (D8/D16)",
+    "layer": "rc_link",
+    "carries": "RC channels plus S.Port telemetry",
+    "transport": "2.4 GHz CC2500 FHSS",
+    "spec_owner": "FrSky",
+    "spec_url": "https://github.com/pascallanger/DIY-Multiprotocol-TX-Module/blob/master/Multiprotocol/FrSkyX_cc2500.ino",
+    "openness": "closed",
+    "used_by": [
+     "FrSky radios/receivers",
+     "DIY-Multiprotocol",
+     "Betaflight SPI RX"
+    ],
+    "aliases": [],
+    "notes": "Betaflight has cc2500_frsky_d/x SPI receivers"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "frsky-access",
+    "title": "FrSky ACCESS",
+    "layer": "rc_link",
+    "carries": "RC channels, telemetry, receiver config",
+    "transport": "2.4 GHz CC2500",
+    "spec_owner": "FrSky",
+    "spec_url": "https://github.com/pascallanger/DIY-Multiprotocol-TX-Module/blob/master/Multiprotocol/FrSky_ACCESS_cc2500.ino",
+    "openness": "closed",
+    "used_by": [
+     "FrSky ACCESS receivers",
+     "DIY-Multiprotocol (protocol FRSKYA)"
+    ],
+    "aliases": [],
+    "notes": "Tested with RX6R and Archer Plus SR10+"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "frsky-pxx1-pxx2-module-protocol",
+    "title": "FrSky PXX1 / PXX2 (module protocol)",
+    "layer": "rc_link",
+    "carries": "Radio-to-RF-module channel and config data",
+    "transport": "Serial link radio to internal/external module",
+    "spec_owner": "FrSky",
+    "spec_url": "https://github.com/EdgeTX/edgetx/blob/main/radio/src/pulses/pxx2.cpp",
+    "openness": "closed",
+    "used_by": [
+     "EdgeTX",
+     "OpenTX",
+     "FrSky radios/modules"
+    ],
+    "aliases": [],
+    "notes": "PXX2 used with ACCESS modules"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "frsky-f-port",
+    "title": "FrSky F.Port",
+    "layer": "rc_link",
+    "carries": "RC channels and S.Port telemetry on one wire",
+    "transport": "Single-wire half-duplex UART 115200",
+    "spec_owner": "FrSky",
+    "spec_url": "https://github.com/betaflight/betaflight/blob/master/src/main/rx/fport.c",
+    "openness": "vendor-published",
+    "used_by": [
+     "Betaflight",
+     "INAV",
+     "ArduPilot",
+     "FrSky receivers"
+    ],
+    "aliases": [
+     "f.port",
+     "fport"
+    ],
+    "notes": "Frames delimited by 0x7E; FrSky issued v2.1 spec document"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "frsky-f-port-2-fport2",
+    "title": "FrSky F.Port 2 (FPort2)",
+    "layer": "rc_link",
+    "carries": "RC channels and telemetry",
+    "transport": "Single-wire half-duplex UART",
+    "spec_owner": "FrSky",
+    "spec_url": "https://github.com/ArduPilot/ardupilot/blob/master/libraries/AP_RCProtocol/AP_RCProtocol_FPort2.cpp",
+    "openness": "closed",
+    "used_by": [
+     "ArduPilot",
+     "FrSky ACCESS receivers"
+    ],
+    "aliases": [],
+    "notes": "16 or 24 channel modes; telemetry in 16-ch only"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "flysky-afhds-2a",
+    "title": "FlySky AFHDS 2A",
+    "layer": "rc_link",
+    "carries": "RC channels and telemetry",
+    "transport": "2.4 GHz A7105",
+    "spec_owner": "FlySky",
+    "spec_url": "https://github.com/pascallanger/DIY-Multiprotocol-TX-Module/blob/master/Multiprotocol/AFHDS2A_a7105.ino",
+    "openness": "closed",
+    "used_by": [
+     "FlySky radios/receivers",
+     "DIY-Multiprotocol",
+     "Betaflight SPI RX"
+    ],
+    "aliases": [],
+    "notes": "Receivers output PWM/PPM/iBUS/SBUS"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "flysky-afhds-3",
+    "title": "FlySky AFHDS 3",
+    "layer": "rc_link",
+    "carries": "RC channels, telemetry, receiver config",
+    "transport": "2.4 GHz; radio-to-module serial protocol",
+    "spec_owner": "FlySky",
+    "spec_url": "https://github.com/EdgeTX/edgetx/blob/main/radio/src/pulses/afhds3.cpp",
+    "openness": "closed",
+    "used_by": [
+     "FlySky radios and modules",
+     "EdgeTX"
+    ],
+    "aliases": [],
+    "notes": "Receivers configurable for iBUS1/IBUS2 port output"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "graupner-sumd",
+    "title": "Graupner SUMD",
+    "layer": "rc_link",
+    "carries": "RC channels",
+    "transport": "UART 115200 from HoTT receiver",
+    "spec_owner": "Graupner",
+    "spec_url": "https://github.com/betaflight/betaflight/blob/master/src/main/rx/sumd.c",
+    "openness": "vendor-published",
+    "used_by": [
+     "Betaflight",
+     "INAV",
+     "ArduPilot",
+     "PX4",
+     "HoTT receivers"
+    ],
+    "aliases": [],
+    "notes": "Sync byte 0xA8; CRC-16 CCITT; Graupner spec rev01 2012"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "graupner-sumh",
+    "title": "Graupner SUMH",
+    "layer": "rc_link",
+    "carries": "RC channels (legacy)",
+    "transport": "UART from HoTT receiver",
+    "spec_owner": "Graupner",
+    "spec_url": "https://github.com/betaflight/betaflight/blob/master/src/main/rx/sumh.c",
+    "openness": "closed",
+    "used_by": [
+     "Betaflight",
+     "INAV"
+    ],
+    "aliases": [],
+    "notes": "Predecessor of SUMD"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "jr-xbus",
+    "title": "JR XBUS",
+    "layer": "rc_link",
+    "carries": "RC channels",
+    "transport": "UART (Mode B; RJ01 variant)",
+    "spec_owner": "JR Propo",
+    "spec_url": "https://github.com/betaflight/betaflight/blob/master/src/main/rx/xbus.c",
+    "openness": "closed",
+    "used_by": [
+     "Betaflight",
+     "INAV",
+     "JR receivers"
+    ],
+    "aliases": [],
+    "notes": "12 channels; Mode B frames 27 or 35 bytes"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "jeti-ex-bus",
+    "title": "Jeti EX Bus",
+    "layer": "rc_link",
+    "carries": "RC channels plus EX telemetry",
+    "transport": "Half-duplex UART 125000 (HS 250000)",
+    "spec_owner": "Jeti model",
+    "spec_url": "https://github.com/betaflight/betaflight/blob/master/src/main/rx/jetiexbus.c",
+    "openness": "vendor-published",
+    "used_by": [
+     "Betaflight",
+     "INAV",
+     "Jeti receivers"
+    ],
+    "aliases": [],
+    "notes": "Source cites Jeti EX Bus Communication Protocol document"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "yuneec-st24",
+    "title": "Yuneec ST24",
+    "layer": "rc_link",
+    "carries": "RC channels and telemetry",
+    "transport": "UART",
+    "spec_owner": "Yuneec",
+    "spec_url": "https://github.com/ArduPilot/ardupilot/blob/master/libraries/AP_RCProtocol/AP_RCProtocol_ST24.cpp",
+    "openness": "closed",
+    "used_by": [
+     "ArduPilot",
+     "PX4",
+     "Yuneec ST16/ST24 radios"
+    ],
+    "aliases": [],
+    "notes": "Used with Yuneec ground stations"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "pwm-esc",
+    "title": "PWM (ESC)",
+    "layer": "motor_esc",
+    "carries": "Throttle as pulse width",
+    "transport": "One wire per motor, ~1000-2000 us at 50-490 Hz",
+    "spec_owner": "None (de facto RC convention)",
+    "spec_url": "https://docs.px4.io/main/en/peripherals/pwm_escs_and_servo.html",
+    "openness": "open-source-defined",
+    "used_by": [
+     "PX4",
+     "ArduPilot",
+     "Betaflight",
+     "INAV",
+     "all hobby ESCs"
+    ],
+    "aliases": [],
+    "notes": "Requires throttle calibration; slowest update"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "oneshot125",
+    "title": "OneShot125",
+    "layer": "motor_esc",
+    "carries": "Throttle as short pulse width",
+    "transport": "One wire per motor, 125-250 us pulses",
+    "spec_owner": "Flyduino/KISS origin; de facto",
+    "spec_url": "https://github.com/betaflight/betaflight/blob/master/src/main/drivers/motor_types.h",
+    "openness": "open-source-defined",
+    "used_by": [
+     "Betaflight",
+     "INAV",
+     "ArduPilot",
+     "PX4",
+     "BLHeli/AM32 ESCs"
+    ],
+    "aliases": [],
+    "notes": "Pulse width 8x shorter than standard PWM"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "oneshot42",
+    "title": "OneShot42",
+    "layer": "motor_esc",
+    "carries": "Throttle as short pulse width",
+    "transport": "One wire per motor, 42-84 us pulses",
+    "spec_owner": "De facto (FPV community)",
+    "spec_url": "https://github.com/betaflight/betaflight/blob/master/src/main/drivers/motor_types.h",
+    "openness": "open-source-defined",
+    "used_by": [
+     "Betaflight",
+     "INAV",
+     "BLHeli ESCs"
+    ],
+    "aliases": [],
+    "notes": "Faster analog variant of OneShot"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "multishot",
+    "title": "MultiShot",
+    "layer": "motor_esc",
+    "carries": "Throttle as very short pulse width",
+    "transport": "One wire per motor, 5-25 us pulses",
+    "spec_owner": "De facto (FPV community)",
+    "spec_url": "https://github.com/betaflight/betaflight/blob/master/src/main/drivers/motor_types.h",
+    "openness": "open-source-defined",
+    "used_by": [
+     "Betaflight",
+     "INAV",
+     "BLHeli ESCs"
+    ],
+    "aliases": [],
+    "notes": "Fastest analog protocol; needs ESC calibration"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "dshot150-300-600",
+    "title": "DShot150/300/600",
+    "layer": "motor_esc",
+    "carries": "Digital throttle (11-bit) with telemetry-request bit and CRC",
+    "transport": "One wire per motor, 16-bit frames at 150/300/600 kbit/s",
+    "spec_owner": "Betaflight/BLHeli community",
+    "spec_url": "https://github.com/betaflight/betaflight/blob/master/src/main/drivers/dshot.c",
+    "openness": "open-source-defined",
+    "used_by": [
+     "Betaflight",
+     "INAV",
+     "ArduPilot",
+     "PX4",
+     "BLHeli_S",
+     "Bluejay",
+     "AM32",
+     "BLHeli_32"
+    ],
+    "aliases": [
+     "dshot",
+     "dshot600",
+     "dshot300"
+    ],
+    "notes": "No calibration; 4-bit CRC; DShot600 common default"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "dshot1200",
+    "title": "DShot1200",
+    "layer": "motor_esc",
+    "carries": "Digital throttle at 1200 kbit/s",
+    "transport": "One wire per motor",
+    "spec_owner": "Betaflight/BLHeli community",
+    "spec_url": "https://ardupilot.org/copter/docs/common-dshot-escs.html",
+    "openness": "open-source-defined",
+    "used_by": [
+     "ArduPilot"
+    ],
+    "aliases": [],
+    "notes": "Removed from Betaflight; still selectable in ArduPilot"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "dshot-commands",
+    "title": "DShot commands",
+    "layer": "motor_esc",
+    "carries": "ESC commands: beep, LED, direction, 3D mode, save, telemetry enable",
+    "transport": "DShot frames with values 0-47",
+    "spec_owner": "Betaflight/BLHeli community",
+    "spec_url": "https://github.com/betaflight/betaflight/blob/master/src/main/drivers/dshot_command.h",
+    "openness": "open-source-defined",
+    "used_by": [
+     "Betaflight",
+     "ArduPilot",
+     "PX4",
+     "BLHeli_S",
+     "Bluejay",
+     "AM32"
+    ],
+    "aliases": [],
+    "notes": "Sent at zero throttle; command 13 enables EDT"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "bidirectional-dshot-erpm",
+    "title": "Bidirectional DShot (eRPM)",
+    "layer": "motor_esc",
+    "carries": "eRPM returned on same signal wire after each frame",
+    "transport": "Inverted DShot line, GCR-encoded reply",
+    "spec_owner": "Betaflight / Bluejay / BLHeli community",
+    "spec_url": "https://github.com/betaflight/betaflight/wiki/Bidirectional-DSHOT-and-RPM-Filter",
+    "openness": "open-source-defined",
+    "used_by": [
+     "Betaflight",
+     "INAV",
+     "ArduPilot",
+     "PX4",
+     "BLHeli_S/Bluejay",
+     "AM32",
+     "BLHeli_32"
+    ],
+    "aliases": [
+     "bidirectional dshot",
+     "bdshot"
+    ],
+    "notes": "Enables RPM filtering and harmonic notch tracking"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "extended-dshot-telemetry-edt",
+    "title": "Extended DShot Telemetry (EDT)",
+    "layer": "motor_esc",
+    "carries": "Temperature, voltage, current, stress, status events in eRPM slots",
+    "transport": "Bidirectional DShot reply frames",
+    "spec_owner": "bird-sanctuary (Bluejay project)",
+    "spec_url": "https://github.com/bird-sanctuary/extended-dshot-telemetry",
+    "openness": "open-source-defined",
+    "used_by": [
+     "Betaflight",
+     "ArduPilot (EDT2 logs)",
+     "PX4",
+     "Bluejay 0.19+",
+     "BLHeli_32 32.10+",
+     "AM32"
+    ],
+    "aliases": [],
+    "notes": "Enabled by DShot command 13 sent six times"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "proshot1000",
+    "title": "ProShot1000",
+    "layer": "motor_esc",
+    "carries": "Digital throttle as pulse-width-encoded nibbles",
+    "transport": "One wire per motor",
+    "spec_owner": "Betaflight",
+    "spec_url": "https://github.com/betaflight/betaflight/blob/master/src/main/drivers/motor_types.h",
+    "openness": "open-source-defined",
+    "used_by": [
+     "Betaflight",
+     "BLHeli_32 ESCs"
+    ],
+    "aliases": [],
+    "notes": "Still enumerated in Betaflight motor protocols"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "kiss-blheli-esc-serial-telemetry",
+    "title": "KISS / BLHeli ESC serial telemetry",
+    "layer": "motor_esc",
+    "carries": "Temperature, voltage, current, consumption, RPM",
+    "transport": "Separate telemetry wire, UART 115200 one-way",
+    "spec_owner": "Flyduino (KISS)",
+    "spec_url": "https://github.com/betaflight/betaflight/blob/master/src/main/sensors/esc_sensor.c",
+    "openness": "vendor-published",
+    "used_by": [
+     "Betaflight",
+     "ArduPilot",
+     "PX4",
+     "KISS",
+     "BLHeli_32",
+     "AM32 ESCs"
+    ],
+    "aliases": [],
+    "notes": "10-byte frame with CRC-8; requested via DShot telemetry bit"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "blheli-4-way-interface-passthrough",
+    "title": "BLHeli 4-way interface (passthrough)",
+    "layer": "motor_esc",
+    "carries": "ESC firmware flashing and settings via FC",
+    "transport": "MSP passthrough over USB, then one-wire to ESC signal pins",
+    "spec_owner": "BLHeli project",
+    "spec_url": "https://github.com/betaflight/betaflight/blob/master/src/main/io/serial_4way.c",
+    "openness": "open-source-defined",
+    "used_by": [
+     "Betaflight",
+     "INAV",
+     "ArduPilot (AP_BLHeli)",
+     "BLHeliSuite",
+     "ESC Configurator"
+    ],
+    "aliases": [],
+    "notes": "Supports SiLabs bootloader and AVR STK500v2 ESCs"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "blheli-blheli-s-firmware-protocol-set",
+    "title": "BLHeli (BLHeli_S) firmware protocol set",
+    "layer": "motor_esc",
+    "carries": "ESC input protocols and settings layout",
+    "transport": "PWM, OneShot, MultiShot, DShot",
+    "spec_owner": "BLHeli project (bitdump)",
+    "spec_url": "https://github.com/bitdump/BLHeli",
+    "openness": "open-source-defined",
+    "used_by": [
+     "BLHeli_S ESCs",
+     "BLHeliSuite"
+    ],
+    "aliases": [],
+    "notes": "Basis of Bluejay; settings accessed via 4-way"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "bluejay",
+    "title": "Bluejay",
+    "layer": "motor_esc",
+    "carries": "ESC firmware: DShot, bidirectional DShot, EDT",
+    "transport": "DShot signal wire",
+    "spec_owner": "bird-sanctuary",
+    "spec_url": "https://github.com/bird-sanctuary/bluejay",
+    "openness": "open-source-defined",
+    "used_by": [
+     "BLHeli_S-hardware ESCs",
+     "Betaflight",
+     "ArduPilot"
+    ],
+    "aliases": [],
+    "notes": "Origin of Extended DShot Telemetry"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "am32-configuration",
+    "title": "AM32 configuration",
+    "layer": "motor_esc",
+    "carries": "ESC settings (EEPROM) and firmware updates",
+    "transport": "Web serial via FC passthrough or direct USB link",
+    "spec_owner": "AM32 project",
+    "spec_url": "https://github.com/am32-firmware/AM32",
+    "openness": "open-source-defined",
+    "used_by": [
+     "AM32 ESCs",
+     "AM32 Configurator",
+     "ESC Configurator",
+     "ArduPilot",
+     "PX4"
+    ],
+    "aliases": [],
+    "notes": "GPL-3.0; PWM, DShot300/600, bidirectional DShot input"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "dronecan-esc-messages",
+    "title": "DroneCAN ESC messages",
+    "layer": "motor_esc",
+    "carries": "Throttle commands and ESC status telemetry",
+    "transport": "DroneCAN over CAN/CAN FD",
+    "spec_owner": "DroneCAN project",
+    "spec_url": "https://dronecan.github.io/Specification/7._List_of_standard_data_types/",
+    "openness": "open-spec",
+    "used_by": [
+     "ArduPilot",
+     "PX4",
+     "Betaflight (DroneCAN motors)",
+     "CAN ESC vendors"
+    ],
+    "aliases": [],
+    "notes": "RawCommand 1030, RPMCommand 1031, Status 1034"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "fettec-onewire",
+    "title": "FETtec OneWire",
+    "layer": "motor_esc",
+    "carries": "Throttle and per-ESC telemetry",
+    "transport": "Single-wire half-duplex UART",
+    "spec_owner": "FETtec",
+    "spec_url": "https://ardupilot.org/copter/docs/common-fettec-onewire.html",
+    "openness": "vendor-published",
+    "used_by": [
+     "ArduPilot",
+     "FETtec ESCs"
+    ],
+    "aliases": [],
+    "notes": "Serial protocol replacing DShot for FETtec ESCs"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "kdecan",
+    "title": "KDECAN",
+    "layer": "motor_esc",
+    "carries": "ESC commands and telemetry",
+    "transport": "CAN",
+    "spec_owner": "KDE Direct",
+    "spec_url": "https://github.com/ArduPilot/ardupilot/blob/master/libraries/AP_KDECAN/AP_KDECAN.cpp",
+    "openness": "vendor-published",
+    "used_by": [
+     "ArduPilot",
+     "KDE Direct CAN ESCs"
+    ],
+    "aliases": [],
+    "notes": "ArduPilot CAN_Dx_PROTOCOL value 8"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "piccolocan",
+    "title": "PiccoloCAN",
+    "layer": "motor_esc",
+    "carries": "ESC/servo/ECU commands and telemetry",
+    "transport": "CAN",
+    "spec_owner": "Currawong Engineering",
+    "spec_url": "https://github.com/ArduPilot/ardupilot/tree/master/libraries/AP_PiccoloCAN/piccolo_protocol",
+    "openness": "vendor-published",
+    "used_by": [
+     "ArduPilot",
+     "Currawong Velocity ESCs and servos"
+    ],
+    "aliases": [],
+    "notes": "ArduPilot CAN_Dx_PROTOCOL value 4"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "dronecan-uavcan-v0",
+    "title": "DroneCAN (UAVCAN v0)",
+    "layer": "bus_peripheral",
+    "carries": "Peripheral data: ESC, GNSS, compass, airspeed, power, RC, Remote ID",
+    "transport": "CAN 2.0B 29-bit IDs; multi-frame with tail byte",
+    "spec_owner": "DroneCAN project",
+    "spec_url": "https://dronecan.github.io/",
+    "openness": "open-spec",
+    "used_by": [
+     "ArduPilot",
+     "PX4",
+     "Betaflight",
+     "INAV",
+     "Holybro/CubePilot/ARK/Matek peripherals"
+    ],
+    "aliases": [
+     "dronecan",
+     "uavcan",
+     "can"
+    ],
+    "notes": "Renamed from UAVCAN v0 in 2022; DSDL-defined types"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "dronecan-dsdl",
+    "title": "DroneCAN DSDL",
+    "layer": "bus_peripheral",
+    "carries": "Message/service type definitions",
+    "transport": "DSDL text files compiled to C/C++/Python",
+    "spec_owner": "DroneCAN project",
+    "spec_url": "https://github.com/dronecan/DSDL",
+    "openness": "open-spec",
+    "used_by": [
+     "ArduPilot",
+     "PX4",
+     "libcanard",
+     "pydronecan",
+     "DroneCAN GUI"
+    ],
+    "aliases": [],
+    "notes": "Includes uavcan.* and ardupilot.* namespaces"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "dronecan-on-can-fd",
+    "title": "DroneCAN on CAN FD",
+    "layer": "bus_peripheral",
+    "carries": "Same DroneCAN traffic at higher data rate",
+    "transport": "CAN FD",
+    "spec_owner": "DroneCAN / PX4 / ArduPilot",
+    "spec_url": "https://docs.px4.io/main/en/dronecan/index.html",
+    "openness": "open-spec",
+    "used_by": [
+     "PX4 (UAVCAN_FD_RATEn",
+     "ARK boards)",
+     "ArduPilot (CAN_Dx_UC_OPTION bit)"
+    ],
+    "aliases": [],
+    "notes": "All nodes on bus must support CAN FD"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "cyphal-uavcan-v1",
+    "title": "Cyphal (UAVCAN v1)",
+    "layer": "bus_peripheral",
+    "carries": "Pub/sub and RPC for vehicle networks",
+    "transport": "Cyphal/CAN (classic and FD), Cyphal/UDP, Cyphal/serial",
+    "spec_owner": "OpenCyphal",
+    "spec_url": "https://github.com/OpenCyphal/specification",
+    "openness": "open-spec",
+    "used_by": [
+     "PX4 (experimental cyphal driver)",
+     "Zubax and research avionics"
+    ],
+    "aliases": [
+     "cyphal"
+    ],
+    "notes": "Spec licensed CC-BY-4.0; not wire-compatible with DroneCAN"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "pixhawk-ds-009-connector-standard",
+    "title": "Pixhawk DS-009 Connector Standard",
+    "layer": "bus_peripheral",
+    "carries": "Connector types and pinouts (GPS, telemetry, CAN, I2C, debug)",
+    "transport": "JST GH connectors; JST SH debug ports",
+    "spec_owner": "Pixhawk / Dronecode",
+    "spec_url": "https://github.com/pixhawk/Pixhawk-Standards/blob/master/DS-009%20Pixhawk%20Connector%20Standard.pdf",
+    "openness": "open-spec",
+    "used_by": [
+     "Holybro",
+     "CubePilot",
+     "CUAV",
+     "ARK",
+     "PX4 and ArduPilot hardware"
+    ],
+    "aliases": [],
+    "notes": "Defines 6-pin Pixhawk Debug Mini and 10-pin Debug Full"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "pixhawk-ds-010-autopilot-bus-pab",
+    "title": "Pixhawk DS-010 Autopilot Bus (PAB)",
+    "layer": "bus_peripheral",
+    "carries": "FMU module to baseboard electrical/mechanical interface",
+    "transport": "Board-to-board connector between FMU and carrier",
+    "spec_owner": "Pixhawk / Dronecode",
+    "spec_url": "https://github.com/pixhawk/Pixhawk-Standards/blob/master/DS-010%20Pixhawk%20Autopilot%20Bus%20Standard.pdf",
+    "openness": "open-spec",
+    "used_by": [
+     "Pixhawk 6X",
+     "ARKV6X",
+     "Holybro and ARK baseboards"
+    ],
+    "aliases": [],
+    "notes": "Compliant FMUs swap onto any compliant carrier"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "pixhawk-ds-014-payload-bus",
+    "title": "Pixhawk DS-014 Payload Bus",
+    "layer": "bus_peripheral",
+    "carries": "Payload power and data interface",
+    "transport": "Standard payload connector interface",
+    "spec_owner": "Pixhawk / Dronecode",
+    "spec_url": "https://github.com/pixhawk/Pixhawk-Standards/blob/master/DS-014%20Pixhawk%20Payload%20Bus%20Standard.pdf",
+    "openness": "open-spec",
+    "used_by": [
+     "Pixhawk-ecosystem payloads"
+    ],
+    "aliases": [],
+    "notes": "Payload bus is DS-014 (DS-011 is FMUv5X)"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "pixhawk-ds-017-radio-interface",
+    "title": "Pixhawk DS-017 Radio Interface",
+    "layer": "bus_peripheral",
+    "carries": "Telemetry radio to autopilot interface",
+    "transport": "Radio module connector",
+    "spec_owner": "Pixhawk / Dronecode",
+    "spec_url": "https://github.com/pixhawk/Pixhawk-Standards/blob/master/DS-017%20Pixhawk%20Radio%20Interface%20Standard.pdf",
+    "openness": "open-spec",
+    "used_by": [
+     "Pixhawk-ecosystem radios"
+    ],
+    "aliases": [],
+    "notes": "Listed in Pixhawk-Standards repo"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "pixhawk-fmu-standards-ds-011-012-016-018-020",
+    "title": "Pixhawk FMU standards DS-011/012/016/018/020",
+    "layer": "bus_peripheral",
+    "carries": "Autopilot reference designs FMUv5X, v6X, v6U, v6C, v6X-RT",
+    "transport": "Hardware reference designs",
+    "spec_owner": "Pixhawk / Dronecode",
+    "spec_url": "https://github.com/pixhawk/Pixhawk-Standards",
+    "openness": "open-spec",
+    "used_by": [
+     "Holybro",
+     "CUAV",
+     "ARK",
+     "NXP",
+     "PX4",
+     "ArduPilot"
+    ],
+    "aliases": [],
+    "notes": "DS-016 (v6U) still draft"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "pixhawk-ds-019-versions-and-revisions",
+    "title": "Pixhawk DS-019 versions and revisions",
+    "layer": "bus_peripheral",
+    "carries": "FMU revision and baseboard version identification",
+    "transport": "ADC-read resistor dividers; moving to EEPROM",
+    "spec_owner": "Pixhawk / Dronecode",
+    "spec_url": "https://github.com/pixhawk/Pixhawk-Standards/blob/master/DS-019%20Pixhawk%20versions%20and%20revisions.md",
+    "openness": "open-spec",
+    "used_by": [
+     "PX4",
+     "ArduPilot",
+     "Pixhawk FMUv5X/v6X vendors"
+    ],
+    "aliases": [],
+    "notes": "New hardware must use EEPROM identification"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "i2c",
+    "title": "I2C",
+    "layer": "bus_peripheral",
+    "carries": "Sensor data: compass, baro, airspeed, LEDs, smart batteries",
+    "transport": "Two-wire synchronous bus",
+    "spec_owner": "NXP (UM10204)",
+    "spec_url": "https://www.nxp.com/docs/en/user-guide/UM10204.pdf",
+    "openness": "vendor-published",
+    "used_by": [
+     "ArduPilot",
+     "PX4",
+     "Betaflight",
+     "INAV",
+     "external GPS/compass modules"
+    ],
+    "aliases": [
+     "i2c",
+     "iic"
+    ],
+    "notes": "Rev 7.0 (2021); controller/target terminology"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "nmea-0183",
+    "title": "NMEA 0183",
+    "layer": "gnss",
+    "carries": "GNSS position/time sentences",
+    "transport": "ASCII over UART, 4800 baud (0183-HS 38400)",
+    "spec_owner": "NMEA (National Marine Electronics Association)",
+    "spec_url": "https://www.nmea.org/nmea-0183.html",
+    "openness": "standard-paid",
+    "used_by": [
+     "ArduPilot",
+     "PX4",
+     "INAV",
+     "Betaflight",
+     "virtually all GNSS receivers"
+    ],
+    "aliases": [
+     "nmea",
+     "nmea0183"
+    ],
+    "notes": "Version 4.30 (Dec 2023); purchased from NMEA"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "u-blox-ubx",
+    "title": "u-blox UBX",
+    "layer": "gnss",
+    "carries": "GNSS navigation solutions, configuration, raw data",
+    "transport": "Binary over UART/I2C/SPI/USB",
+    "spec_owner": "u-blox",
+    "spec_url": "https://content.u-blox.com/sites/default/files/documents/u-blox-F9-HPG-1.32_InterfaceDescription_UBX-22008968.pdf",
+    "openness": "vendor-published",
+    "used_by": [
+     "ArduPilot",
+     "PX4",
+     "Betaflight",
+     "INAV",
+     "u-blox M8/M9/M10/F9 modules"
+    ],
+    "aliases": [
+     "ubx"
+    ],
+    "notes": "Binary frames sync 0xB5 0x62; Fletcher checksum"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "rtcm-3-rtcm-10403-x",
+    "title": "RTCM 3 (RTCM 10403.x)",
+    "layer": "gnss",
+    "carries": "RTK/DGNSS corrections (observables, station data, MSM)",
+    "transport": "Binary over serial, NTRIP, MAVLink, DroneCAN",
+    "spec_owner": "RTCM Special Committee 104",
+    "spec_url": "https://www.rtcm.org/publications",
+    "openness": "standard-paid",
+    "used_by": [
+     "ArduPilot",
+     "PX4",
+     "QGroundControl",
+     "Mission Planner",
+     "u-blox F9P",
+     "Septentrio"
+    ],
+    "aliases": [
+     "rtcm",
+     "rtcm3"
+    ],
+    "notes": "Current 10403.4; members free, others buy"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "mavlink-gps-rtcm-data",
+    "title": "MAVLink GPS_RTCM_DATA",
+    "layer": "gnss",
+    "carries": "RTCM correction fragments from GCS to vehicle",
+    "transport": "MAVLink",
+    "spec_owner": "MAVLink project (Dronecode)",
+    "spec_url": "https://mavlink.io/en/messages/common.html",
+    "openness": "open-spec",
+    "used_by": [
+     "ArduPilot",
+     "PX4",
+     "QGroundControl",
+     "Mission Planner"
+    ],
+    "aliases": [],
+    "notes": "Fragments RTCM into 180-byte chunks"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "dronecan-gnss-messages",
+    "title": "DroneCAN GNSS messages",
+    "layer": "gnss",
+    "carries": "GNSS fix, auxiliary data, RTCM stream, heading",
+    "transport": "DroneCAN",
+    "spec_owner": "DroneCAN project",
+    "spec_url": "https://dronecan.github.io/Specification/7._List_of_standard_data_types/",
+    "openness": "open-spec",
+    "used_by": [
+     "ArduPilot",
+     "PX4",
+     "CAN GNSS modules (Here3/4",
+     "ARK",
+     "Holybro)"
+    ],
+    "aliases": [],
+    "notes": "Fix2 1063, Auxiliary 1061, RTCMStream 1062; ardupilot.gnss.*"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "swift-binary-protocol-sbp",
+    "title": "Swift Binary Protocol (SBP)",
+    "layer": "gnss",
+    "carries": "GNSS solutions and observations",
+    "transport": "Binary over serial/TCP",
+    "spec_owner": "Swift Navigation",
+    "spec_url": "https://github.com/swift-nav/libsbp",
+    "openness": "open-spec",
+    "used_by": [
+     "ArduPilot (AP_GPS_SBP/SBP2)",
+     "Swift Piksi receivers"
+    ],
+    "aliases": [],
+    "notes": "Open spec and libraries published by vendor"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "sik-radio-firmware",
+    "title": "SiK radio firmware",
+    "layer": "telemetry_command",
+    "carries": "Transparent serial (MAVLink) link with radio status",
+    "transport": "Sub-GHz ISM telemetry radios (e.g. 433/915 MHz)",
+    "spec_owner": "ArduPilot SiK project",
+    "spec_url": "https://github.com/ArduPilot/SiK",
+    "openness": "open-source-defined",
+    "used_by": [
+     "ArduPilot",
+     "PX4",
+     "3DR/Holybro/RFD-style radios"
+    ],
+    "aliases": [
+     "sik"
+    ],
+    "notes": "AT commands configure; MAVLink-aware packet framing"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "msp-displayport",
+    "title": "MSP DisplayPort",
+    "layer": "video_osd",
+    "carries": "Character OSD canvas commands (write, clear, draw)",
+    "transport": "MSP over UART to VTX/goggle system",
+    "spec_owner": "Betaflight",
+    "spec_url": "https://betaflight.com/docs/development/API/DisplayPort",
+    "openness": "open-source-defined",
+    "used_by": [
+     "Betaflight",
+     "INAV",
+     "ArduPilot",
+     "HDZero",
+     "Walksnail",
+     "DJI (wtfos)",
+     "OpenIPC"
+    ],
+    "aliases": [
+     "displayport",
+     "msp displayport"
+    ],
+    "notes": "MSP_DISPLAYPORT ID 182; subcommands 0-6"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "dji-msp-osd-legacy-telemetry-and-custom-osd",
+    "title": "DJI MSP OSD (legacy telemetry and custom OSD)",
+    "layer": "video_osd",
+    "carries": "MSP telemetry the goggles render natively",
+    "transport": "MSP over UART to DJI Air Unit",
+    "spec_owner": "DJI (FC side by Betaflight/ArduPilot)",
+    "spec_url": "https://ardupilot.org/copter/docs/common-msp-osd-overview-4.2.html",
+    "openness": "closed",
+    "used_by": [
+     "ArduPilot (protocols 32/33)",
+     "Betaflight",
+     "INAV",
+     "DJI FPV goggles V1/V2"
+    ],
+    "aliases": [],
+    "notes": "DisplayPort (protocol 42) preferred where supported"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "fpv-wtf-msp-osd",
+    "title": "fpv-wtf msp-osd",
+    "layer": "video_osd",
+    "carries": "MSP DisplayPort rendered on DJI goggles",
+    "transport": "MSP over DJI digital link",
+    "spec_owner": "fpv-wtf community",
+    "spec_url": "https://github.com/fpv-wtf/msp-osd",
+    "openness": "open-source-defined",
+    "used_by": [
+     "DJI goggles with wtfos; Betaflight",
+     "INAV",
+     "ArduPilot",
+     "KISS Ultra",
+     "Quicksilver"
+    ],
+    "aliases": [],
+    "notes": "Requires wtfos root framework"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "tbs-smartaudio",
+    "title": "TBS SmartAudio",
+    "layer": "video_osd",
+    "carries": "VTX frequency, power, pit mode control",
+    "transport": "One-wire half-duplex UART, 4800 bps",
+    "spec_owner": "Team BlackSheep (TBS)",
+    "spec_url": "https://team-blacksheep.com/media/files/tbs_smartaudio_rev08.pdf",
+    "openness": "vendor-published",
+    "used_by": [
+     "Betaflight",
+     "INAV",
+     "ArduPilot",
+     "PX4",
+     "TBS/HDZero/many VTXs"
+    ],
+    "aliases": [
+     "smartaudio",
+     "smart audio"
+    ],
+    "notes": "CRC-8 poly 0xD5; versions 1.0, 2.0, 2.1"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "irc-tramp",
+    "title": "IRC Tramp",
+    "layer": "video_osd",
+    "carries": "VTX frequency, power, pit mode control",
+    "transport": "One-wire half-duplex UART",
+    "spec_owner": "ImmersionRC",
+    "spec_url": "https://github.com/betaflight/betaflight/blob/master/src/main/io/tramp_protocol.c",
+    "openness": "closed",
+    "used_by": [
+     "Betaflight",
+     "INAV",
+     "ArduPilot",
+     "ImmersionRC and HDZero VTXs"
+    ],
+    "aliases": [
+     "tramp"
+    ],
+    "notes": "Frames start with sync byte 0x0F"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "msp-vtx",
+    "title": "MSP VTX",
+    "layer": "video_osd",
+    "carries": "VTX control and status via MSP",
+    "transport": "MSP over UART",
+    "spec_owner": "Betaflight",
+    "spec_url": "https://github.com/betaflight/betaflight/blob/master/src/main/io/vtx_msp.c",
+    "openness": "open-source-defined",
+    "used_by": [
+     "Betaflight",
+     "HDZero",
+     "OpenIPC msposd (alpha MSPVTX)"
+    ],
+    "aliases": [],
+    "notes": "VTX table-driven band/channel/power"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "spektrum-vtx-control",
+    "title": "Spektrum VTX control",
+    "layer": "video_osd",
+    "carries": "VTX band/channel/power from Spektrum transmitter",
+    "transport": "SRXL/SRXL2 telemetry path",
+    "spec_owner": "Horizon Hobby / Spektrum",
+    "spec_url": "https://github.com/betaflight/betaflight/blob/master/src/main/io/spektrum_vtx_control.c",
+    "openness": "closed",
+    "used_by": [
+     "Betaflight",
+     "Spektrum radios"
+    ],
+    "aliases": [],
+    "notes": "Controls FC-attached VTX via RC link"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "analog-fpv-bands-channels-a-b-e-f-r-l-1g3-x-3g3",
+    "title": "Analog FPV bands/channels (A, B, E, F, R, L, 1G3, X, 3G3)",
+    "layer": "video_osd",
+    "carries": "VTX frequency tables",
+    "transport": "5.8 GHz, 1.2/1.3 GHz, 3.3 GHz analog video",
+    "spec_owner": "None (de facto; VTX vendors)",
+    "spec_url": "https://github.com/ArduPilot/ardupilot/blob/master/libraries/AP_VideoTX/AP_VideoTX.cpp",
+    "openness": "open-source-defined",
+    "used_by": [
+     "ArduPilot",
+     "Betaflight (VTX tables)",
+     "INAV",
+     "all analog VTX/VRx"
+    ],
+    "aliases": [],
+    "notes": "Raceband R: 5658-5917 MHz, 37 MHz spacing"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "runcam-device-protocol",
+    "title": "RunCam Device Protocol",
+    "layer": "video_osd",
+    "carries": "Camera menu, OSD keys, recording control",
+    "transport": "UART",
+    "spec_owner": "RunCam",
+    "spec_url": "https://github.com/betaflight/betaflight/blob/master/src/main/io/rcdevice.c",
+    "openness": "vendor-published",
+    "used_by": [
+     "Betaflight",
+     "INAV",
+     "ArduPilot (AP_RunCam)",
+     "RunCam cameras"
+    ],
+    "aliases": [],
+    "notes": "Lets FC/RC sticks drive camera menus"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "hdzero-vtx-control-and-osd",
+    "title": "HDZero VTX control and OSD",
+    "layer": "video_osd",
+    "carries": "MSP DisplayPort OSD; SmartAudio/Tramp VTX control",
+    "transport": "UART from FC to HDZero VTX",
+    "spec_owner": "Divimath / HDZero",
+    "spec_url": "https://github.com/hd-zero/hdzero-vtx",
+    "openness": "open-source-defined",
+    "used_by": [
+     "HDZero VTXs and goggles",
+     "Betaflight",
+     "INAV",
+     "ArduPilot"
+    ],
+    "aliases": [],
+    "notes": "GPL-3.0 firmware on DM5680 8051 MCU"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "wfb-ng",
+    "title": "wfb-ng",
+    "layer": "video_osd",
+    "carries": "Digital video, MAVLink telemetry, IP tunnel",
+    "transport": "Raw 802.11 injection in monitor mode; FEC; libsodium",
+    "spec_owner": "wfb-ng project (svpcom)",
+    "spec_url": "https://github.com/svpcom/wfb-ng",
+    "openness": "open-source-defined",
+    "used_by": [
+     "OpenIPC",
+     "PX4/ArduPilot companion setups",
+     "DIY digital FPV"
+    ],
+    "aliases": [],
+    "notes": "GPL-3.0; default FEC 8/12 recovers 4 lost packets"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "openipc-msposd",
+    "title": "OpenIPC msposd",
+    "layer": "video_osd",
+    "carries": "MSP DisplayPort OSD overlay on IP camera video",
+    "transport": "FC UART to camera SoC; UDP forwarding to ground",
+    "spec_owner": "OpenIPC",
+    "spec_url": "https://github.com/OpenIPC/msposd",
+    "openness": "open-source-defined",
+    "used_by": [
+     "OpenIPC cameras (SigmaStar",
+     "Goke",
+     "HiSilicon)",
+     "INAV",
+     "Betaflight",
+     "ArduPilot"
+    ],
+    "aliases": [],
+    "notes": "Can record OSD/SRT alongside video"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "openipc-mavfwd",
+    "title": "OpenIPC mavfwd",
+    "layer": "video_osd",
+    "carries": "MAVLink serial-to-UDP forwarding",
+    "transport": "FC UART to camera SoC; UDP over wfb-ng",
+    "spec_owner": "OpenIPC",
+    "spec_url": "https://github.com/OpenIPC/mavfwd",
+    "openness": "open-source-defined",
+    "used_by": [
+     "OpenIPC cameras",
+     "ArduPilot",
+     "PX4",
+     "INAV"
+    ],
+    "aliases": [],
+    "notes": "Pure C forwarder for MAVLink telemetry"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "uorb",
+    "title": "uORB",
+    "layer": "companion_middleware",
+    "carries": "Internal pub/sub topics inside PX4",
+    "transport": "In-process/inter-thread shared memory",
+    "spec_owner": "PX4 / Dronecode",
+    "spec_url": "https://docs.px4.io/main/en/middleware/uorb.html",
+    "openness": "open-source-defined",
+    "used_by": [
+     "PX4"
+    ],
+    "aliases": [],
+    "notes": ".msg definitions; every topic needs uint64 timestamp"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "uxrce-dds-bridge-px4",
+    "title": "uXRCE-DDS bridge (PX4)",
+    "layer": "companion_middleware",
+    "carries": "uORB topics exposed as ROS 2/DDS topics",
+    "transport": "Serial or UDP to Micro XRCE-DDS Agent",
+    "spec_owner": "PX4 / eProsima (OMG DDS-XRCE)",
+    "spec_url": "https://docs.px4.io/main/en/middleware/uxrce_dds.html",
+    "openness": "open-spec",
+    "used_by": [
+     "PX4",
+     "ROS 2 (Humble",
+     "Jazzy",
+     "Kilted",
+     "Lyrical)"
+    ],
+    "aliases": [],
+    "notes": "Topics set in dds_topics.yaml; transport unauthenticated"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "micro-xrce-dds-dds-xrce",
+    "title": "Micro XRCE-DDS (DDS-XRCE)",
+    "layer": "companion_middleware",
+    "carries": "DDS client-agent protocol for MCUs",
+    "transport": "Serial, UDP, TCP",
+    "spec_owner": "eProsima (implements OMG DDS-XRCE)",
+    "spec_url": "https://github.com/eProsima/Micro-XRCE-DDS",
+    "openness": "open-spec",
+    "used_by": [
+     "PX4",
+     "ArduPilot (AP_DDS)",
+     "micro-ROS"
+    ],
+    "aliases": [],
+    "notes": "Agent proxies client into DDS data space"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "ardupilot-dds-ros-2-ap-dds",
+    "title": "ArduPilot DDS / ROS 2 (AP_DDS)",
+    "layer": "companion_middleware",
+    "carries": "ArduPilot topics/services as ROS 2 interfaces",
+    "transport": "Serial or UDP to Micro XRCE-DDS Agent",
+    "spec_owner": "ArduPilot",
+    "spec_url": "https://github.com/ArduPilot/ardupilot/blob/master/libraries/AP_DDS/README.md",
+    "openness": "open-source-defined",
+    "used_by": [
+     "ArduPilot",
+     "ROS 2"
+    ],
+    "aliases": [],
+    "notes": "Uses eProsima Micro XRCE-DDS client"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "px4-msgs-ros-2-interfaces",
+    "title": "px4_msgs (ROS 2 interfaces)",
+    "layer": "companion_middleware",
+    "carries": "ROS 2 message definitions matching PX4 uORB",
+    "transport": "ROS 2 interface package",
+    "spec_owner": "PX4 / Dronecode",
+    "spec_url": "https://github.com/PX4/px4_msgs",
+    "openness": "open-source-defined",
+    "used_by": [
+     "PX4",
+     "ROS 2 applications"
+    ],
+    "aliases": [],
+    "notes": "Must match PX4 build; CI-synced to main/releases"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "zenoh-px4",
+    "title": "Zenoh (PX4)",
+    "layer": "companion_middleware",
+    "carries": "uORB topics over Zenoh pub/sub",
+    "transport": "TCP, UDP, multicast UDP to zenohd",
+    "spec_owner": "PX4 / Eclipse Zenoh",
+    "spec_url": "https://docs.px4.io/main/en/middleware/zenoh.html",
+    "openness": "open-source-defined",
+    "used_by": [
+     "PX4 v1.17+",
+     "ROS 2 rmw_zenoh"
+    ],
+    "aliases": [],
+    "notes": "Experimental; unauthenticated, isolate network"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "mavros",
+    "title": "MAVROS",
+    "layer": "companion_middleware",
+    "carries": "MAVLink to ROS 2 topics, services, parameters",
+    "transport": "MAVLink over serial/UDP/TCP",
+    "spec_owner": "MAVLink project",
+    "spec_url": "https://github.com/mavlink/mavros",
+    "openness": "open-source-defined",
+    "used_by": [
+     "PX4",
+     "ArduPilot",
+     "ROS 2 (Humble",
+     "Jazzy",
+     "Rolling)"
+    ],
+    "aliases": [],
+    "notes": "BSD/GPL/LGPL; ros2 branch"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "mavlink-gimbal-protocol-v2",
+    "title": "MAVLink Gimbal Protocol v2",
+    "layer": "companion_middleware",
+    "carries": "Gimbal manager/device control and attitude status",
+    "transport": "MAVLink",
+    "spec_owner": "MAVLink project (Dronecode)",
+    "spec_url": "https://mavlink.io/en/services/gimbal_v2.html",
+    "openness": "open-spec",
+    "used_by": [
+     "PX4",
+     "ArduPilot",
+     "QGroundControl",
+     "MAVSDK",
+     "Gremsy/Siyi-class gimbals"
+    ],
+    "aliases": [],
+    "notes": "Manager is sole controller of its gimbal device"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "mavlink-camera-protocol-v2",
+    "title": "MAVLink Camera Protocol v2",
+    "layer": "companion_middleware",
+    "carries": "Camera discovery, capture, video streams, settings",
+    "transport": "MAVLink",
+    "spec_owner": "MAVLink project (Dronecode)",
+    "spec_url": "https://mavlink.io/en/services/camera.html",
+    "openness": "open-spec",
+    "used_by": [
+     "PX4",
+     "ArduPilot (CamV2)",
+     "QGroundControl",
+     "MAVSDK"
+    ],
+    "aliases": [],
+    "notes": "CAMERA_INFORMATION first; MAV_CMD_IMAGE_START_CAPTURE"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "mavlink-camera-definition-file",
+    "title": "MAVLink camera definition file",
+    "layer": "companion_middleware",
+    "carries": "Camera settings schema for GCS UI",
+    "transport": "XML file fetched via URI",
+    "spec_owner": "MAVLink project (Dronecode)",
+    "spec_url": "https://mavlink.io/en/services/camera_def.html",
+    "openness": "open-spec",
+    "used_by": [
+     "QGroundControl",
+     "PX4",
+     "camera vendors"
+    ],
+    "aliases": [],
+    "notes": "URI given in CAMERA_INFORMATION; versioned for caching"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "mavlink-mission-protocol",
+    "title": "MAVLink Mission protocol",
+    "layer": "companion_middleware",
+    "carries": "Missions, geofences, rally points upload/download",
+    "transport": "MAVLink",
+    "spec_owner": "MAVLink project (Dronecode)",
+    "spec_url": "https://mavlink.io/en/services/mission.html",
+    "openness": "open-spec",
+    "used_by": [
+     "ArduPilot",
+     "PX4",
+     "QGroundControl",
+     "Mission Planner",
+     "MAVSDK"
+    ],
+    "aliases": [],
+    "notes": "MISSION_COUNT/REQUEST_INT/ITEM_INT/ACK handshake"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "mavlink-parameter-protocol",
+    "title": "MAVLink Parameter protocol",
+    "layer": "companion_middleware",
+    "carries": "Read/write vehicle parameters",
+    "transport": "MAVLink",
+    "spec_owner": "MAVLink project (Dronecode)",
+    "spec_url": "https://mavlink.io/en/services/parameter.html",
+    "openness": "open-spec",
+    "used_by": [
+     "ArduPilot",
+     "PX4",
+     "QGroundControl",
+     "Mission Planner"
+    ],
+    "aliases": [],
+    "notes": "PARAM_REQUEST_LIST, PARAM_VALUE, PARAM_SET"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "mavlink-ftp",
+    "title": "MAVLink FTP",
+    "layer": "companion_middleware",
+    "carries": "File read/write/list on vehicle",
+    "transport": "FILE_TRANSFER_PROTOCOL messages",
+    "spec_owner": "MAVLink project (Dronecode)",
+    "spec_url": "https://mavlink.io/en/services/ftp.html",
+    "openness": "open-spec",
+    "used_by": [
+     "ArduPilot",
+     "PX4",
+     "QGroundControl",
+     "MAVSDK"
+    ],
+    "aliases": [],
+    "notes": "Opcodes in MAV_FTP_OPCODE; ACK 128, NAK 129"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "mavlink-command-protocol",
+    "title": "MAVLink Command protocol",
+    "layer": "companion_middleware",
+    "carries": "Commands with acknowledgement",
+    "transport": "COMMAND_INT / COMMAND_LONG + COMMAND_ACK",
+    "spec_owner": "MAVLink project (Dronecode)",
+    "spec_url": "https://mavlink.io/en/services/command.html",
+    "openness": "open-spec",
+    "used_by": [
+     "ArduPilot",
+     "PX4",
+     "QGroundControl",
+     "MAVSDK"
+    ],
+    "aliases": [],
+    "notes": "MAV_CMD enum shared with mission items"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "mavlink-heartbeat-connection",
+    "title": "MAVLink Heartbeat / connection",
+    "layer": "companion_middleware",
+    "carries": "Presence, type, autopilot, mode",
+    "transport": "HEARTBEAT message",
+    "spec_owner": "MAVLink project (Dronecode)",
+    "spec_url": "https://mavlink.io/en/services/heartbeat.html",
+    "openness": "open-spec",
+    "used_by": [
+     "All MAVLink systems"
+    ],
+    "aliases": [],
+    "notes": "Typically 1 Hz; used to detect connection loss"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "mavlink-component-information",
+    "title": "MAVLink Component Information",
+    "layer": "companion_middleware",
+    "carries": "Component metadata (parameters, events, actuators) files",
+    "transport": "COMPONENT_METADATA + MAVLink FTP/HTTP",
+    "spec_owner": "MAVLink project (Dronecode)",
+    "spec_url": "https://mavlink.io/en/services/component_information.html",
+    "openness": "open-spec",
+    "used_by": [
+     "PX4",
+     "QGroundControl"
+    ],
+    "aliases": [],
+    "notes": "JSON metadata discovered at connection"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "mavlink-events-interface",
+    "title": "MAVLink Events interface",
+    "layer": "companion_middleware",
+    "carries": "Structured, reliably delivered event notifications",
+    "transport": "EVENT and related messages",
+    "spec_owner": "MAVLink project (Dronecode)",
+    "spec_url": "https://mavlink.io/en/services/events.html",
+    "openness": "open-spec",
+    "used_by": [
+     "PX4",
+     "QGroundControl"
+    ],
+    "aliases": [],
+    "notes": "Replaces free-text STATUSTEXT for important events"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "mavlink-standard-modes",
+    "title": "MAVLink Standard Modes",
+    "layer": "companion_middleware",
+    "carries": "Discoverable, standardized flight modes",
+    "transport": "AVAILABLE_MODES and related messages",
+    "spec_owner": "MAVLink project (Dronecode)",
+    "spec_url": "https://mavlink.io/en/services/standard_modes.html",
+    "openness": "open-spec",
+    "used_by": [
+     "PX4",
+     "ArduPilot",
+     "QGroundControl"
+    ],
+    "aliases": [],
+    "notes": "Autopilot-independent mode identifiers"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "mavlink-tunnel",
+    "title": "MAVLink Tunnel",
+    "layer": "companion_middleware",
+    "carries": "Arbitrary payloads between components",
+    "transport": "TUNNEL message",
+    "spec_owner": "MAVLink project (Dronecode)",
+    "spec_url": "https://mavlink.io/en/services/tunnel.html",
+    "openness": "open-spec",
+    "used_by": [
+     "PX4",
+     "vendor peripherals"
+    ],
+    "aliases": [],
+    "notes": "Payload type registry for private protocols"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "mavlink-high-latency",
+    "title": "MAVLink High Latency",
+    "layer": "companion_middleware",
+    "carries": "Compressed telemetry for satcom/low-bandwidth links",
+    "transport": "HIGH_LATENCY2 message",
+    "spec_owner": "MAVLink project (Dronecode)",
+    "spec_url": "https://mavlink.io/en/services/high_latency.html",
+    "openness": "open-spec",
+    "used_by": [
+     "PX4",
+     "ArduPilot",
+     "QGroundControl"
+    ],
+    "aliases": [],
+    "notes": "For Iridium-class links"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "mavlink-time-synchronization",
+    "title": "MAVLink Time Synchronization",
+    "layer": "companion_middleware",
+    "carries": "Clock offset estimation between systems",
+    "transport": "TIMESYNC message",
+    "spec_owner": "MAVLink project (Dronecode)",
+    "spec_url": "https://mavlink.io/en/services/timesync.html",
+    "openness": "open-spec",
+    "used_by": [
+     "PX4",
+     "ArduPilot",
+     "MAVROS"
+    ],
+    "aliases": [],
+    "notes": "Round-trip based offset estimate"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "mavlink-offboard-control",
+    "title": "MAVLink Offboard Control",
+    "layer": "companion_middleware",
+    "carries": "External position/velocity/attitude setpoints",
+    "transport": "SET_POSITION_TARGET_* / SET_ATTITUDE_TARGET",
+    "spec_owner": "MAVLink project (Dronecode)",
+    "spec_url": "https://mavlink.io/en/services/offboard_control.html",
+    "openness": "open-spec",
+    "used_by": [
+     "PX4",
+     "ArduPilot (Guided)",
+     "MAVSDK",
+     "MAVROS"
+    ],
+    "aliases": [],
+    "notes": "Companion-computer control interface"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "mavlink-manual-control",
+    "title": "MAVLink Manual Control",
+    "layer": "companion_middleware",
+    "carries": "Joystick/RC-style inputs from GCS",
+    "transport": "MANUAL_CONTROL message",
+    "spec_owner": "MAVLink project (Dronecode)",
+    "spec_url": "https://mavlink.io/en/services/manual_control.html",
+    "openness": "open-spec",
+    "used_by": [
+     "PX4",
+     "ArduPilot",
+     "QGroundControl"
+    ],
+    "aliases": [],
+    "notes": "Used for joystick flying over telemetry"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "mavlink-battery-protocol",
+    "title": "MAVLink Battery protocol",
+    "layer": "companion_middleware",
+    "carries": "Battery state and static information",
+    "transport": "BATTERY_STATUS / BATTERY_INFO",
+    "spec_owner": "MAVLink project (Dronecode)",
+    "spec_url": "https://mavlink.io/en/services/battery.html",
+    "openness": "open-spec",
+    "used_by": [
+     "PX4",
+     "ArduPilot",
+     "QGroundControl"
+    ],
+    "aliases": [],
+    "notes": "Smart battery reporting"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "mavlink-image-transmission",
+    "title": "MAVLink Image Transmission",
+    "layer": "companion_middleware",
+    "carries": "Image/data chunk transfer",
+    "transport": "DATA_TRANSMISSION_HANDSHAKE / ENCAPSULATED_DATA",
+    "spec_owner": "MAVLink project (Dronecode)",
+    "spec_url": "https://mavlink.io/en/services/image_transmission.html",
+    "openness": "open-spec",
+    "used_by": [
+     "Legacy GCS/camera integrations"
+    ],
+    "aliases": [],
+    "notes": "Low-bandwidth image transfer over MAVLink"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "mavlink-arm-authorization",
+    "title": "MAVLink Arm Authorization",
+    "layer": "companion_middleware",
+    "carries": "Ask external authorizer before arming",
+    "transport": "MAV_CMD_ARM_AUTHORIZATION_REQUEST",
+    "spec_owner": "MAVLink project (Dronecode)",
+    "spec_url": "https://mavlink.io/en/services/arm_authorization.html",
+    "openness": "open-spec",
+    "used_by": [
+     "PX4"
+    ],
+    "aliases": [],
+    "notes": "Hook for UTM/flight-authorization services"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "mavlink-terrain-protocol",
+    "title": "MAVLink Terrain protocol",
+    "layer": "companion_middleware",
+    "carries": "Terrain elevation tiles from GCS to vehicle",
+    "transport": "TERRAIN_REQUEST / TERRAIN_DATA",
+    "spec_owner": "MAVLink project (Dronecode)",
+    "spec_url": "https://mavlink.io/en/services/terrain.html",
+    "openness": "open-spec",
+    "used_by": [
+     "ArduPilot",
+     "Mission Planner"
+    ],
+    "aliases": [],
+    "notes": "Vehicle requests grid blocks it lacks"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "mavlink-landing-target",
+    "title": "MAVLink Landing Target",
+    "layer": "companion_middleware",
+    "carries": "Precision landing target position",
+    "transport": "LANDING_TARGET message",
+    "spec_owner": "MAVLink project (Dronecode)",
+    "spec_url": "https://mavlink.io/en/services/landing_target.html",
+    "openness": "open-spec",
+    "used_by": [
+     "PX4",
+     "ArduPilot",
+     "IR-LOCK/vision systems"
+    ],
+    "aliases": [],
+    "notes": "Supports angular or position-based target reports"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "mavlink-payload-protocol",
+    "title": "MAVLink Payload protocol",
+    "layer": "companion_middleware",
+    "carries": "Payload actuation (gripper, winch, etc.)",
+    "transport": "MAV_CMD payload commands",
+    "spec_owner": "MAVLink project (Dronecode)",
+    "spec_url": "https://mavlink.io/en/services/payload.html",
+    "openness": "open-spec",
+    "used_by": [
+     "PX4",
+     "ArduPilot"
+    ],
+    "aliases": [],
+    "notes": "Generic payload control commands"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "ulog-px4",
+    "title": "ULog (PX4)",
+    "layer": "logging",
+    "carries": "uORB topic data, parameters, log strings",
+    "transport": "Binary file on SD / streamed over MAVLink",
+    "spec_owner": "PX4 / Dronecode",
+    "spec_url": "https://docs.px4.io/main/en/dev_log/ulog_file_format.html",
+    "openness": "open-spec",
+    "used_by": [
+     "PX4",
+     "pyulog",
+     "Flight Review",
+     "PlotJuggler"
+    ],
+    "aliases": [
+     "ulog"
+    ],
+    "notes": "Self-describing; header magic plus 0x01 0x12 0x35"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "ardupilot-dataflash-bin-log",
+    "title": "ArduPilot DataFlash (.bin / .log)",
+    "layer": "logging",
+    "carries": "All onboard log messages (sensors, EKF, events)",
+    "transport": "Binary .bin on SD/flash; .log text conversion",
+    "spec_owner": "ArduPilot",
+    "spec_url": "https://ardupilot.org/copter/docs/logmessages.html",
+    "openness": "open-source-defined",
+    "used_by": [
+     "ArduPilot",
+     "Mission Planner",
+     "MAVExplorer",
+     "pymavlink",
+     "UAV Log Viewer"
+    ],
+    "aliases": [],
+    "notes": "Self-describing FMT messages; structures in LogStructure.h"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "betaflight-blackbox",
+    "title": "Betaflight Blackbox",
+    "layer": "logging",
+    "carries": "Per-loop gyro, PID, RC, motor data",
+    "transport": "Binary log to SPI flash, SD card, or serial logger",
+    "spec_owner": "Betaflight (from Cleanflight/Baseflight)",
+    "spec_url": "https://github.com/betaflight/blackbox-tools/blob/master/src/parser.c",
+    "openness": "open-source-defined",
+    "used_by": [
+     "Betaflight",
+     "INAV",
+     "Blackbox Explorer",
+     "PIDtoolbox"
+    ],
+    "aliases": [],
+    "notes": "Compressed intra/inter frames; header defines fields"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "tlog-mavlink-telemetry-log",
+    "title": "tlog (MAVLink telemetry log)",
+    "layer": "logging",
+    "carries": "Recorded MAVLink stream between vehicle and GCS",
+    "transport": "File written by GCS",
+    "spec_owner": "ArduPilot Mission Planner (de facto)",
+    "spec_url": "https://ardupilot.org/planner/docs/mission-planner-telemetry-logs.html",
+    "openness": "open-source-defined",
+    "used_by": [
+     "Mission Planner",
+     "QGroundControl",
+     "MAVProxy",
+     "pymavlink"
+    ],
+    "aliases": [],
+    "notes": "Timestamped raw MAVLink; .rlog adds debug text"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "astm-f3411-22a-broadcast-remote-id",
+    "title": "ASTM F3411-22a Broadcast Remote ID",
+    "layer": "regulatory",
+    "carries": "UAS ID, location, altitude, velocity, operator location",
+    "transport": "Bluetooth 4 legacy, Bluetooth 5 long range, Wi-Fi NaN/Beacon",
+    "spec_owner": "ASTM International F38",
+    "spec_url": "https://store.astm.org/f3411-22a.html",
+    "openness": "standard-paid",
+    "used_by": [
+     "FAA Part 89 compliance",
+     "ArduRemoteID",
+     "Open Drone ID",
+     "DJI"
+    ],
+    "aliases": [],
+    "notes": "FAA-accepted means of compliance; 48 pages"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "astm-f3411-22a-network-remote-id",
+    "title": "ASTM F3411-22a Network Remote ID",
+    "layer": "regulatory",
+    "carries": "UAS ID and tracking via internet service providers",
+    "transport": "Internet (Net-RID SP/DP APIs, DSS)",
+    "spec_owner": "ASTM International F38",
+    "spec_url": "https://store.astm.org/f3411-22a.html",
+    "openness": "standard-paid",
+    "used_by": [
+     "InterUSS DSS",
+     "USS providers"
+    ],
+    "aliases": [],
+    "notes": "Same standard covers broadcast and network RID"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "open-drone-id-mavlink-core-library",
+    "title": "Open Drone ID (MAVLink + core library)",
+    "layer": "regulatory",
+    "carries": "Remote ID message encode/decode and FC-to-module transport",
+    "transport": "MAVLink OPEN_DRONE_ID_* and DroneCAN; BT/Wi-Fi broadcast",
+    "spec_owner": "Open Drone ID project / MAVLink",
+    "spec_url": "https://mavlink.io/en/services/opendroneid.html",
+    "openness": "open-spec",
+    "used_by": [
+     "ArduPilot",
+     "PX4",
+     "ArduRemoteID",
+     "Cube ID",
+     "BlueMark",
+     "Holybro RID"
+    ],
+    "aliases": [],
+    "notes": "Implements ASTM F3411 and ASD-STAN prEN 4709-002"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "asd-stan-pren-4709-002-en-4709-002",
+    "title": "ASD-STAN prEN 4709-002 (EN 4709-002)",
+    "layer": "regulatory",
+    "carries": "EU Direct Remote ID message content and broadcast",
+    "transport": "Bluetooth / Wi-Fi broadcast (aligned with F3411)",
+    "spec_owner": "ASD-STAN / CEN",
+    "spec_url": "https://www.dinmedia.de/en/draft-standard/din-en-4709-002/351069814",
+    "openness": "standard-paid",
+    "used_by": [
+     "EU class-marked UAS (C1-C3",
+     "C5",
+     "C6)",
+     "Open Drone ID"
+    ],
+    "aliases": [],
+    "notes": "P1:2021+Corrigendum 1:2023; supports EU Reg 2019/945"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "faa-14-cfr-part-89-remote-id",
+    "title": "FAA 14 CFR Part 89 (Remote ID)",
+    "layer": "regulatory",
+    "carries": "Standard Remote ID and broadcast module requirements",
+    "transport": "Regulation (references consensus means of compliance)",
+    "spec_owner": "US FAA",
+    "spec_url": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-89",
+    "openness": "open-spec",
+    "used_by": [
+     "US-operated UAS",
+     "RID module makers"
+    ],
+    "aliases": [],
+    "notes": "Final rule published 2021-01-15"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "eu-delegated-regulation-2019-945",
+    "title": "EU Delegated Regulation 2019/945",
+    "layer": "regulatory",
+    "carries": "UAS product requirements incl. direct remote identification",
+    "transport": "Regulation",
+    "spec_owner": "European Commission / EASA",
+    "spec_url": "https://eur-lex.europa.eu/eli/reg_del/2019/945/oj",
+    "openness": "open-spec",
+    "used_by": [
+     "EU class-marked UAS manufacturers"
+    ],
+    "aliases": [],
+    "notes": "Class C0-C6 requirements; EN 4709-002 harmonised support"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "eu-implementing-regulation-2021-664-u-space",
+    "title": "EU Implementing Regulation 2021/664 (U-space)",
+    "layer": "regulatory",
+    "carries": "U-space services: network ID, geo-awareness, flight authorisation, traffic info",
+    "transport": "Regulation; USSP/CISP interfaces",
+    "spec_owner": "European Commission / EASA",
+    "spec_url": "https://eur-lex.europa.eu/eli/reg_impl/2021/664/oj",
+    "openness": "open-spec",
+    "used_by": [
+     "U-space service providers",
+     "EU member states"
+    ],
+    "aliases": [],
+    "notes": "Applies since 26 January 2023"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "astm-f3548-21-utm-uss-interoperability",
+    "title": "ASTM F3548-21 UTM USS interoperability",
+    "layer": "regulatory",
+    "carries": "Strategic coordination, conformance monitoring, constraints",
+    "transport": "USS-USS and USS-DSS REST APIs",
+    "spec_owner": "ASTM International F38",
+    "spec_url": "https://store.astm.org/f3548-21.html",
+    "openness": "standard-paid",
+    "used_by": [
+     "InterUSS",
+     "USS providers",
+     "FAA/EU UTM trials"
+    ],
+    "aliases": [],
+    "notes": "Strategic (pre-flight) deconfliction; APIs in Annex A2"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "interuss-dss",
+    "title": "InterUSS DSS",
+    "layer": "regulatory",
+    "carries": "Discovery and Synchronization Service implementing F3411/F3548 APIs",
+    "transport": "Internet REST APIs",
+    "spec_owner": "InterUSS Platform (Linux Foundation)",
+    "spec_url": "https://github.com/interuss/dss",
+    "openness": "open-source-defined",
+    "used_by": [
+     "USS providers",
+     "regulators' test environments"
+    ],
+    "aliases": [],
+    "notes": "Open-source reference DSS"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "eurocae-ed-269-uas-geo-fencing",
+    "title": "EUROCAE ED-269 UAS geo-fencing",
+    "layer": "regulatory",
+    "carries": "Geo-fencing MOPS and UAS geographical zone data model",
+    "transport": "Data model (Chapter 8) for zone exchange",
+    "spec_owner": "EUROCAE WG-105",
+    "spec_url": "https://www.eurocae.net/product/ed-269-minimum-operational-performance-standard-for-uas-geo-fencing/",
+    "openness": "standard-paid",
+    "used_by": [
+     "EU national geo-zone publishers",
+     "DJI/drone geo-awareness"
+    ],
+    "aliases": [],
+    "notes": "June 2020; 190 EUR non-members"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "eurocae-ed-318-geographical-zones-and-u-space-data",
+    "title": "EUROCAE ED-318 geographical zones and U-space data",
+    "layer": "regulatory",
+    "carries": "Geo-zone and U-space data provision and exchange",
+    "transport": "Data model plus information services",
+    "spec_owner": "EUROCAE WG-105",
+    "spec_url": "https://www.eurocae.net/product/ed-318-technical-specification-for-geographical-zones-and-u-space-data-provision-and-exchange/",
+    "openness": "standard-paid",
+    "used_by": [
+     "EU states",
+     "U-space CISPs/USSPs"
+    ],
+    "aliases": [],
+    "notes": "Feb 2024; EASA ED Decision 2026/010/R adopts it"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "ads-b-1090es-rtca-do-260c",
+    "title": "ADS-B 1090ES (RTCA DO-260C)",
+    "layer": "regulatory",
+    "carries": "Aircraft position/velocity/identity broadcast",
+    "transport": "1090 MHz Mode S extended squitter",
+    "spec_owner": "RTCA SC-186",
+    "spec_url": "https://www.rtca.org/do-260c/",
+    "openness": "standard-paid",
+    "used_by": [
+     "uAvionix pingRX",
+     "Sagetech MXS",
+     "ArduPilot/PX4 traffic avoidance"
+    ],
+    "aliases": [],
+    "notes": "Drones mostly receive-only; ADS-B Out limited by 107.53"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "ads-b-uat-us-978-mhz",
+    "title": "ADS-B UAT (US 978 MHz)",
+    "layer": "regulatory",
+    "carries": "Position broadcast plus FIS-B/TIS-B uplink",
+    "transport": "978 MHz Universal Access Transceiver",
+    "spec_owner": "FAA (rule) / RTCA DO-282",
+    "spec_url": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-91/subpart-C/section-91.225",
+    "openness": "standard-paid",
+    "used_by": [
+     "uAvionix receivers",
+     "ArduPilot",
+     "PX4"
+    ],
+    "aliases": [],
+    "notes": "US-only below 18,000 ft; spec is RTCA DO-282C"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "gdl-90-data-interface",
+    "title": "GDL 90 data interface",
+    "layer": "regulatory",
+    "carries": "ADS-B traffic and ownship reports from receiver",
+    "transport": "Serial/UDP binary",
+    "spec_owner": "Garmin / FAA (public ICD)",
+    "spec_url": "https://www.faa.gov/sites/faa.gov/files/air_traffic/technology/adsb/archival/GDL90_Public_ICD_RevA.PDF",
+    "openness": "vendor-published",
+    "used_by": [
+     "ArduPilot (AP_ADSB uAvionix UCP)",
+     "uAvionix ping devices",
+     "EFBs"
+    ],
+    "aliases": [],
+    "notes": "Public ICD Rev A"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "flarm-data-port-ftd-012",
+    "title": "FLARM data port (FTD-012)",
+    "layer": "regulatory",
+    "carries": "Nearby traffic and collision alarms",
+    "transport": "NMEA-style ASCII sentences over serial",
+    "spec_owner": "FLARM Technology",
+    "spec_url": "https://www.flarm.com/wp-content/uploads/2024/04/FTD-012-Data-Port-Interface-Control-Document-ICD.pdf",
+    "openness": "vendor-published",
+    "used_by": [
+     "ArduPilot",
+     "PX4 (via ADSB_VEHICLE)",
+     "FLARM-equipped UAS",
+     "gliders"
+    ],
+    "aliases": [],
+    "notes": "PFLAU status and PFLAA traffic sentences"
+   }
+  },
+  {
+   "kind": "protocol",
+   "body": {
+    "name": "mavlink-traffic-management-adsb-vehicle",
+    "title": "MAVLink Traffic Management (ADSB_VEHICLE)",
+    "layer": "regulatory",
+    "carries": "Manned/unmanned traffic reports to autopilot and GCS",
+    "transport": "MAVLink ADSB_VEHICLE, UTM_GLOBAL_POSITION",
+    "spec_owner": "MAVLink project (Dronecode)",
+    "spec_url": "https://mavlink.io/en/services/traffic_management.html",
+    "openness": "open-spec",
+    "used_by": [
+     "PX4",
+     "ArduPilot",
+     "QGroundControl",
+     "uAvionix pingRX",
+     "FLARM"
+    ],
+    "aliases": [],
+    "notes": "PX4 avoidance consumes ADSB_VEHICLE from ADS-B/FLARM"
+   }
+  }
+ ]
+}

@@ -13,6 +13,7 @@ const KIND_TEXT: Record<SearchKind, string> = {
   machine: 'Machine',
   appearance: 'Appearance',
   ergonomic_limit: 'Ergonomic limit',
+  protocol: 'Protocol',
 };
 
 /** The query a person typed, once they stop typing for a moment. */

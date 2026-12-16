@@ -117,6 +117,28 @@ ERGONOMIC_KINDS = [
     "product_mass",
 ]
 
+#: FORGE-934: a protocol is filtered by the layer it works at; how open its spec is.
+#: Kept equal to twin_core.library.catalog by tests/unit/test_library_protocols.py.
+PROTOCOL_LAYERS = [
+    "telemetry_command",
+    "rc_link",
+    "motor_esc",
+    "bus_peripheral",
+    "gnss",
+    "video_osd",
+    "companion_middleware",
+    "logging",
+    "regulatory",
+    "other",
+]
+PROTOCOL_OPENNESS = [
+    "open-spec",
+    "open-source-defined",
+    "vendor-published",
+    "standard-paid",
+    "closed",
+]
+
 #: FORGE-450: an organisation's roles, statuses and regions; kept equal to
 #: twin_core.library.organisations by tests/unit/test_library_organisations.py.
 ORG_ROLES = ["manufacturer", "distributor", "fabricator", "test_lab"]
@@ -131,6 +153,7 @@ SEARCH_KINDS = [
     "machine",
     "appearance",
     "ergonomic_limit",
+    "protocol",
 ]
 _ERGONOMIC = (
     "limit_kind is the feature it bounds, each in one unit: grip_diameter, grip_width, "
@@ -139,6 +162,17 @@ _ERGONOMIC = (
     "of control or object, e.g. 'finger-operated push button'), population (who the "
     "figure is for, as the source states it) and the source (source_kind, source_ref: the "
     "document and its section or table). "
+)
+_PROTOCOL = (
+    "layer is telemetry_command (MAVLink, MSP), rc_link (CRSF, SBUS, iBus), motor_esc "
+    "(DShot, PWM, OneShot), bus_peripheral (DroneCAN, Cyphal, SMBus), gnss (NMEA, UBX, "
+    "RTCM), video_osd (SmartAudio, Tramp, MSP DisplayPort), companion_middleware (uXRCE-DDS, "
+    "ROS 2), logging, regulatory (ASTM F3411 Remote ID) or other. openness is open-spec, "
+    "open-source-defined (the reference code is the spec), vendor-published, standard-paid "
+    "or closed. spec_url is the public https link to the specification (no credentials or "
+    "query tokens): it is the entry's source. aliases are the lower-case words a "
+    "component's interface bus may use for it (crsf: crsf, elrs); used_by names the "
+    "firmware and hardware that speak it. "
 )
 _APPEARANCE = (
     "colour is {system (ral, pantone, ncs, supplier or custom), code (e.g. RAL 9005; not "
@@ -237,6 +271,7 @@ def catalog_tool_ids() -> set[str]:
         ("component", "components"),
         ("appearance", "appearances"),
         ("ergonomic_limit", "ergonomic_limits"),
+        ("protocol", "protocols"),
         ("organisation", "organisations"),
     ):
         ids |= {
@@ -298,6 +333,49 @@ def _limits() -> ResourceLimits:
     return ResourceLimits(max_memory_mb=128, max_cpu_seconds=10, max_disk_mb=1)
 
 
+def bus_protocol(protocols: list[dict[str, Any]], bus: Any) -> str | None:
+    """The name of the protocol an interface ``bus`` names, or ``None``.
+
+    The same rule as ``twin_core.library.catalog.protocol_for_bus`` (a test pins it):
+    the bus, ignoring case and surrounding space, is a protocol's name or an alias.
+    """
+    word = str(bus or "").strip().lower()
+    if not word:
+        return None
+    for entry in sorted(protocols, key=lambda e: str(e.get("name", ""))):
+        if word == entry.get("name") or word in (entry.get("aliases") or []):
+            return str(entry["name"])
+    return None
+
+
+async def with_interface_protocols(
+    service: CatalogService, result: dict[str, Any]
+) -> dict[str, Any]:
+    """A component result with ``interface_protocols``: each interface's protocol or null.
+
+    Additive and best-effort: when the protocols cannot be read (an older gateway with
+    no protocol routes), the result is returned as it was.
+    """
+    interfaces = (result.get("entry") or {}).get("interfaces") or []
+    try:
+        protocols = (await service.list_entries("protocol", None)).get("entries") or []
+    except Exception as exc:  # noqa: BLE001 -- an extra field never fails the read
+        logger.warning("interface_protocols_unavailable", error=str(exc))
+        return result
+    return {
+        **result,
+        "interface_protocols": [
+            {
+                "id": i.get("id"),
+                "bus": i.get("bus"),
+                "protocol": bus_protocol(protocols, i.get("bus")),
+            }
+            for i in interfaces
+            if isinstance(i, dict)
+        ],
+    }
+
+
 def register_catalog_tools(register: Register, service: CatalogService) -> None:
     """Add the process and material tools through the server's ``register_tool``."""
 
@@ -339,6 +417,7 @@ def register_catalog_tools(register: Register, service: CatalogService) -> None:
         ("component", "components", COMPONENT_FAMILIES),
         ("appearance", "appearances", APPEARANCE_FINISHES),
         ("ergonomic_limit", "ergonomic_limits", ERGONOMIC_KINDS),
+        ("protocol", "protocols", PROTOCOL_LAYERS),
         ("organisation", "organisations", ORG_ROLES),
     ):
 
@@ -346,7 +425,11 @@ def register_catalog_tools(register: Register, service: CatalogService) -> None:
             return await service.list_entries(kind, args.get("family") or None)
 
         async def get_(args: dict[str, Any], kind: str = kind) -> dict[str, Any]:
-            return await service.get_entry(kind, str(args["ref"]))
+            result = await service.get_entry(kind, str(args["ref"]))
+            if kind == "component":
+                # FORGE-934: each interface's bus read against the protocol library.
+                result = await with_interface_protocols(service, result)
+            return result
 
         async def register_(args: dict[str, Any], kind: str = kind) -> dict[str, Any]:
             by, data = library_author(args)
@@ -371,6 +454,7 @@ def register_catalog_tools(register: Register, service: CatalogService) -> None:
                 f"{'rule' if kind == 'process' else 'property'} and its source; family "
                 f"{'(the finish) ' if kind == 'appearance' else ''}"
                 f"{'(the feature kind) ' if kind == 'ergonomic_limit' else ''}"
+                f"{'(the layer) ' if kind == 'protocol' else ''}"
                 f"{'(the role) ' if kind == 'organisation' else ''}"
                 f"narrows the list. Read this before choosing a {kind} so the choice rests "
                 "on recorded figures."
@@ -386,6 +470,9 @@ def register_catalog_tools(register: Register, service: CatalogService) -> None:
                 " Any recorded spelling finds it: 'TI' and 'Texas Instruments Inc.' give the "
                 "same organisation when either is its title or an alias."
                 if kind == "organisation"
+                else " interface_protocols gives, for each of its interfaces, the library "
+                "protocol its bus names (by name or alias), or null when none does."
+                if kind == "component"
                 else ""
             ),
             ref_schema,
@@ -416,6 +503,41 @@ def register_catalog_tools(register: Register, service: CatalogService) -> None:
                 "notes": {"type": "string"},
             }
             required = ["name", "limit_kind", "population", "source_kind"]
+        elif kind == "protocol":
+            register_desc = (
+                "Add a wire or message protocol: name (lower-case identifier, e.g. mavlink2, "
+                "crsf, dshot), title, layer, carries (what it moves, e.g. 'RC channels and "
+                "link telemetry'), transport (e.g. 'UART 420 kbaud, half duplex'), "
+                "spec_owner (who maintains the specification), spec_url, openness, used_by, "
+                "aliases and versions. "
+                + _PROTOCOL
+                + "Held for the person's approval when the project's approval policy holds "
+                "writes."
+            )
+            register_props = {
+                "name": {"type": "string"},
+                "title": {"type": "string"},
+                "layer": {"type": "string", "enum": families},
+                "carries": {"type": "string"},
+                "transport": {"type": "string"},
+                "spec_owner": {"type": "string"},
+                "spec_url": {"type": "string", "format": "uri"},
+                "openness": {"type": "string", "enum": list(PROTOCOL_OPENNESS)},
+                "used_by": {"type": "array", "items": {"type": "string"}},
+                "aliases": {"type": "array", "items": {"type": "string"}},
+                "versions": {"type": "string"},
+                "notes": {"type": "string"},
+            }
+            required = [
+                "name",
+                "title",
+                "layer",
+                "carries",
+                "transport",
+                "spec_owner",
+                "spec_url",
+                "openness",
+            ]
         elif kind == "organisation":
             register_desc = (
                 "Add an organisation once, however it is written: title (the name it trades "
@@ -659,6 +781,8 @@ def register_catalog_tools(register: Register, service: CatalogService) -> None:
                     "(merged by name), materials, processes, suppliers (replaced) or notes.",
                     "ergonomic_limit": "title, applies_to, min, max, population, "
                     "source_kind, source_ref or notes.",
+                    "protocol": "title, layer, carries, transport, spec_owner, spec_url, "
+                    "openness, used_by, aliases (replaced), versions or notes.",
                     "organisation": "title, roles, aliases (replaced), status and "
                     "status_reason, country, regions, website, quote_url, certifications, "
                     "contacts, lifecycle_policy, connector or notes.",
@@ -749,9 +873,10 @@ def register_catalog_tools(register: Register, service: CatalogService) -> None:
             "Search the whole library at once, before the web: components (name, MPN, title, "
             "maker and every spelling of it, suppliers, SKUs), organisations (manufacturers, "
             "distributors, fabricators, test labs by title, alias, country, region), "
-            "materials, processes, machines and their operators, appearances and ergonomic "
-            "limits. Every word of q must match; results come best first, each naming the "
-            "fields that matched. kinds narrows the kinds; role, region and status filter "
+            "materials, processes, machines and their operators, appearances, ergonomic "
+            "limits and protocols (by name or alias, e.g. 'elrs'). Every word of q must "
+            "match; results come best first, each naming the fields that matched. kinds "
+            "narrows the kinds; role, region and status filter "
             "organisations and the components and machines linked to one (region UK finds "
             "parts with a UK seller and UK fabricators). A component made or sold only by a "
             "blocked organisation carries blocked: do not choose it without saying so."

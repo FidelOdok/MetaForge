@@ -212,6 +212,9 @@ READ_ONLY: frozenset[str] = frozenset(
         # FORGE-635: ergonomic limit reads.
         "library.list_ergonomic_limits",
         "library.get_ergonomic_limit",
+        # FORGE-934: protocol reads.
+        "library.list_protocols",
+        "library.get_protocol",
         # FORGE-895: one search across every library kind.
         "library.search",
         # FORGE-899: the library first, then the distributors; reads only.
@@ -544,6 +547,8 @@ ADDITIVE: frozenset[str] = frozenset(
         "library.update_appearance",
         "library.register_ergonomic_limit",
         "library.update_ergonomic_limit",
+        "library.register_protocol",
+        "library.update_protocol",
         "library.register_organisation",
         "library.update_organisation",
         # FORGE-899: a distributor part registered in the library. Held.

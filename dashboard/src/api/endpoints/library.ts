@@ -182,7 +182,8 @@ export type SearchKind =
   | 'process'
   | 'machine'
   | 'appearance'
-  | 'ergonomic_limit';
+  | 'ergonomic_limit'
+  | 'protocol';
 
 /** One library search result; ``matched`` names the fields that matched. */
 export interface SearchHit {
