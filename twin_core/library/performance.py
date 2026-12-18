@@ -67,8 +67,10 @@ PERFORMANCE_READINGS: tuple[str, ...] = (
     "read_off_plot",
     "computed_by_source",
 )
-#: Columns whose values may be zero or below (a temperature, a throttle of 0 %).
-_SIGNED = frozenset({"temp_c"})
+#: Columns whose values may be below zero: a temperature; and what a propeller does past
+#: its working range, where a windmilling prop prints negative Ct, Cp, efficiency, thrust
+#: and torque, and some makers print torque with its sign.
+_SIGNED = frozenset({"temp_c", "ct", "cp", "eta", "thrust_n", "torque_nm"})
 _ZERO_OK = frozenset(
     {
         "throttle_pct",

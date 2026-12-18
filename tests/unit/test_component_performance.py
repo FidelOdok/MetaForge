@@ -122,6 +122,13 @@ def test_a_bad_table_is_refused(change: dict[str, Any], message: str) -> None:
         parse_performance([{**BENCH, **change}])
 
 
+def test_a_windmilling_prop_may_print_negative_coefficients() -> None:
+    table = {**PROP_TABLE, "rows": [[6000, 0.9, -0.02, -0.01]]}
+    assert parse_performance([table])[0]["rows"][0][2] == -0.02
+    with pytest.raises(CatalogError, match="must not be negative"):
+        parse_performance([{**PROP_TABLE, "rows": [[-6000, 0.9, 0.1, 0.1]]}])
+
+
 def test_kinds_name_their_columns() -> None:
     assert set(PERFORMANCE_KINDS) == {"motor_bench", "prop_coefficients", "battery_discharge"}
 
