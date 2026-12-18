@@ -271,6 +271,37 @@ COMPONENT_SPECS: dict[str, str] = {
     "power_w": "W",
     "operating_temp_min_c": "C",
     "operating_temp_max_c": "C",
+    # FORGE-936: performance figures any analysis can use (sizing, power and
+    # thermal budgets, simulation, estimator tuning), each as printed by its source.
+    # Motors.
+    "kv_rpm_per_v": "rpm/V",
+    "winding_resistance_mohm": "mOhm",
+    "no_load_current_a": "A",
+    "peak_current_a": "A",
+    # Batteries and cells.
+    "internal_resistance_mohm": "mOhm",
+    "max_continuous_discharge_a": "A",
+    "nominal_voltage_v": "V",
+    # Propellers.
+    "pitch_mm": "mm",
+    "blade_count": "count",
+    # IMUs (a flight controller's, or the chip's own entry).
+    "gyro_noise_density_mdps_rthz": "mdps/rtHz",
+    "gyro_range_dps": "deg/s",
+    "accel_noise_density_ug_rthz": "ug/rtHz",
+    "accel_range_g": "g",
+    "output_data_rate_max_hz": "Hz",
+    # GNSS receivers.
+    "gnss_cep_m": "m",
+    "update_rate_hz": "Hz",
+    "time_to_first_fix_cold_s": "s",
+    "time_to_first_fix_hot_s": "s",
+    # Links, rangefinders and lidar.
+    "latency_ms": "ms",
+    "throughput_mbps": "Mbit/s",
+    "transmit_power_mw": "mW",
+    "range_km": "km",
+    "range_accuracy_mm": "mm",
 }
 #: Specs that may be zero or below (a minimum operating temperature of -40 C).
 SIGNED_SPECS: frozenset[str] = frozenset({"operating_temp_min_c", "operating_temp_max_c"})
@@ -809,6 +840,13 @@ def parse_stock(raw: Any) -> list[dict[str, Any]]:
     return out
 
 
+def _performance() -> Any:
+    """``twin_core.library.performance``, imported late: it imports this module."""
+    from twin_core.library import performance
+
+    return performance
+
+
 def _part_data() -> Any:
     """``twin_core.library.part_data``, imported late: it builds on this module."""
     from twin_core.library import part_data
@@ -1069,6 +1107,9 @@ class ComponentEntry:
     #: FORGE-906: rows from the datasheet's absolute maximum, recommended operating
     #: and electrical tables, each sourced (``part_data.parse_ratings``).
     ratings: list[dict[str, Any]] = field(default_factory=list)
+    #: FORGE-936: tables of what the part does (a motor's bench test, a propeller's
+    #: coefficients, a battery's discharge), each sourced (``performance.parse_performance``).
+    performance: list[dict[str, Any]] = field(default_factory=list)
     #: FORGE-906: active, NRND, EOL or obsolete, with its source and the day read.
     lifecycle: dict[str, Any] = field(default_factory=dict)
     #: FORGE-906: the KiCad symbol and footprint the part is drawn with.
@@ -1642,6 +1683,7 @@ class SqliteCatalog:
                 datasheet=parse_link("datasheet", data.get("datasheet")),
                 interfaces=parse_interfaces(data.get("interfaces")),
                 ratings=_part_data().parse_ratings(data.get("ratings")),
+                performance=_performance().parse_performance(data.get("performance")),
                 lifecycle=_part_data().parse_lifecycle(data.get("lifecycle")),
                 ecad=_part_data().parse_ecad(data.get("ecad")),
                 form_code=parse_form_code(data.get("form_code")),
@@ -1807,6 +1849,7 @@ class SqliteCatalog:
                 "interfaces",
                 "form_code",
                 "ratings",
+                "performance",
                 "lifecycle",
                 "ecad",
             }
@@ -1945,6 +1988,9 @@ class SqliteCatalog:
             if "ratings" in changes:
                 # Replaced as a whole, like suppliers: the datasheet's tables are one set.
                 entry.ratings = _part_data().parse_ratings(changes["ratings"])
+            if "performance" in changes:
+                # Replaced as a whole, like ratings: the tables are one set.
+                entry.performance = _performance().parse_performance(changes["performance"])
             if "lifecycle" in changes:
                 entry.lifecycle = _part_data().parse_lifecycle(changes["lifecycle"])
             if "ecad" in changes:
@@ -2181,6 +2227,8 @@ def summarize_component(entry: ComponentEntry) -> str:
     parts = [f"{k} {_fmt(v.value)} {v.unit}" for k, v in list(entry.specs.items())[:6]]
     if entry.ratings:
         parts.append(f"{len(entry.ratings)} datasheet ratings")
+    if entry.performance:
+        parts.append(f"{len(entry.performance)} performance tables")
     status = entry.lifecycle.get("status")
     if status and status != "active":
         parts.append(f"lifecycle {status.upper()}")
