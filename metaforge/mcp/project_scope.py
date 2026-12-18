@@ -230,6 +230,7 @@ TOOL_RULES: dict[str, ToolRule] = {
     # ── the library (FORGE-876): shared entries plus the account's own ─
     **_all(
         _SHARED,
+        "library.derived_properties",
         "library.get_appearance",
         "library.get_component",
         "library.get_ergonomic_limit",

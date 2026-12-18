@@ -90,6 +90,55 @@ The dashboard's library page shows:
 In the component thread, Develop's part says `Part data complete` or how many items are still
 to do, read when the thread is shown.
 
+## Performance figures, tables and derived values
+
+Some of what a part does is one figure; some is a table. Both are part data any analysis can
+use: sizing a motor to a prop and battery, a power or thermal budget, estimator tuning, or a
+simulator's motor and sensor models. None of it is simulation-only, so it sits with the
+rest of the part.
+
+**Specs.** The one spec vocabulary includes performance figures, each with a fixed unit and
+a source like every spec:
+
+| Parts | Specs |
+|---|---|
+| Motors | `kv_rpm_per_v`, `winding_resistance_mohm`, `no_load_current_a`, `peak_current_a` |
+| Batteries and cells | `internal_resistance_mohm`, `max_continuous_discharge_a`, `nominal_voltage_v` |
+| Propellers | `pitch_mm`, `blade_count` |
+| IMUs | `gyro_noise_density_mdps_rthz`, `gyro_range_dps`, `accel_noise_density_ug_rthz`, `accel_range_g`, `output_data_rate_max_hz` |
+| GNSS receivers | `gnss_cep_m`, `update_rate_hz`, `time_to_first_fix_cold_s`, `time_to_first_fix_hot_s` |
+| Links, rangefinders, lidar | `latency_ms`, `throughput_mbps`, `transmit_power_mw`, `range_km`, `range_accuracy_mm` |
+
+**Performance tables.** A component's `performance` is a list of tables, each as its source
+printed it:
+
+- `motor_bench`: thrust, current, power, rpm, torque, efficiency and temperature against
+  throttle, with the prop and voltage as `conditions`;
+- `prop_coefficients`: Ct, Cp and efficiency against rpm and advance ratio;
+- `battery_discharge`: voltage against the charge drawn, at a current or C rate.
+
+A table names its `columns` (from its kind's fixed list) and gives `rows` of numbers in that
+order, empty where the source prints nothing. `reading` says how the figures were taken:
+`as_printed`, `read_from_image` (a test report published only as a picture),
+`read_off_plot` (a datasheet curve) or `computed_by_source` (a maker's calculated
+performance file is not a measurement). Each table has a `source_kind` and `source_ref`.
+An update replaces the tables as one set, like ratings; at most 64 tables and 6,000 rows a
+part.
+
+**Derived values.** `library.derived_properties` (and `GET
+/v1/library/components/{id or name}/derived`) works values out from a part's printed
+figures every time it is read. Nothing is stored, so a corrected table corrects every value,
+and a derived figure cannot pass for a printed one. For a motor: the torque constant from KV
+(`Kt = 60 / (2 pi KV)`), and from each bench table that prints rpm, the thrust coefficient
+`kf` (thrust = kf w^2, the PX4/Gazebo `motorConstant`), the maximum rotor speed and, where
+torque is printed, the moment coefficient `km`. For a propeller: the static Ct and Cp (the
+mean of the printed values at advance ratio 0, with their range). Each value gives its
+formula, its inputs (the spec, or the table's conditions and source) and, for a fit, the
+points and R². A fit holds only for the prop, voltage and conditions of its table.
+
+The library page shows a part's tables under **Performance**, with how each was read, and
+its worked-out values under **Derived values**.
+
 ## Estimates and geometry fidelity
 
 A size worked out rather than read is stored as what it is. A component spec with

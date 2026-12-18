@@ -17,6 +17,7 @@ import { useToast } from '../components/ui/Toast';
 import { PartPreview, activeMakerModel } from '../components/library/PartPreview';
 import { OrganisationsTab, OrgStatusBadge } from '../components/library/OrganisationsTab';
 import { LibrarySearch } from '../components/library/LibrarySearch';
+import { DerivedValues, PerformanceTables, hasDerivable } from '../components/library/Performance';
 import {
   LifecycleBadge,
   PartDataChecklist,
@@ -249,6 +250,14 @@ function ComponentDetail({
       <Section title="Specs" count={specs} open>
         <SourcedTable values={part.specs} />
       </Section>
+      <Section title="Performance" count={part.performance?.length ?? 0}>
+        <PerformanceTables tables={part.performance ?? []} />
+      </Section>
+      {hasDerivable(part) && (
+        <Section title="Derived values">
+          <DerivedValues name={part.name} />
+        </Section>
+      )}
       <Section title="Suppliers" count={suppliers.length}>
         <ul className="mf-library-list-plain">
           {suppliers.map((s, i) => (

@@ -56,6 +56,39 @@ export interface RatingRow {
   needs_review: boolean;
 }
 
+/** FORGE-936: one of a part's performance tables, as its source printed it. */
+export interface PerformanceTable {
+  kind: 'motor_bench' | 'prop_coefficients' | 'battery_discharge';
+  title: string;
+  conditions: Record<string, string | number>;
+  columns: string[];
+  rows: Array<Array<number | null>>;
+  reading: 'as_printed' | 'read_from_image' | 'read_off_plot' | 'computed_by_source';
+  source_kind: string;
+  source_ref: string;
+  needs_review: boolean;
+  notes: string;
+}
+
+/** FORGE-936: a value worked out from a part's printed figures, when read. */
+export interface DerivedValue {
+  name: string;
+  value: number;
+  unit: string;
+  formula: string;
+  points?: number;
+  r2?: number;
+  range?: [number, number];
+  inputs: Record<string, unknown>;
+}
+
+export interface DerivedProperties {
+  ref: string;
+  family: string;
+  derived: DerivedValue[];
+  note: string;
+}
+
 export type LifecycleStatus = 'active' | 'nrnd' | 'eol' | 'obsolete' | 'unknown';
 
 export interface PartLifecycle {
@@ -104,6 +137,7 @@ export interface LibraryComponent {
   suppliers?: Array<{ supplier: string; sku: string; url?: string; org?: string; offer?: SupplierOffer }>;
   models?: ModelRepresentation[];
   ratings?: RatingRow[];
+  performance?: PerformanceTable[];
   lifecycle?: PartLifecycle | Record<string, never>;
   ecad?: PartEcad | Record<string, never>;
   part_data?: PartDataCheck;
@@ -269,6 +303,13 @@ export async function searchLibrary(params: SearchParams): Promise<SearchResult>
   if (params.status) query.set('status', params.status);
   query.set('limit', String(params.limit ?? 60));
   const { data } = await apiClient.get<SearchResult>(`/library/search?${query.toString()}`);
+  return data;
+}
+
+export async function getDerivedProperties(name: string): Promise<DerivedProperties> {
+  const { data } = await apiClient.get<DerivedProperties>(
+    `/library/components/${encodeURIComponent(name)}/derived`,
+  );
   return data;
 }
 

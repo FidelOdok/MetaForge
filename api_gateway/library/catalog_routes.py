@@ -253,6 +253,18 @@ async def get_component(ref: str, request: Request) -> dict[str, Any]:
     return _get("component", ref, request)
 
 
+@router.get("/components/{ref}/derived")
+async def component_derived(ref: str, request: Request) -> dict[str, Any]:
+    """Values worked out from the part's printed specs and performance tables (FORGE-936).
+
+    Recomputed on every read and never stored, so a derived figure cannot pass for a
+    printed one: each says its formula, its inputs and, for a fit, its R squared.
+    """
+    from twin_core.library.derived import derived_properties
+
+    return derived_properties(_get("component", ref, request)["entry"])
+
+
 @router.get("/components/{ref}/mesh")
 async def component_mesh(ref: str, request: Request) -> dict[str, Any]:
     """The entry's attached maker model as a coloured, Y-up, centred mesh (2026-11-12).

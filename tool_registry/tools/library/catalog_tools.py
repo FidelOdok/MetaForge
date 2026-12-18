@@ -207,6 +207,14 @@ _SPECS = (
     "output), current_limit_a (a switch or peak current limit) (A); supply_current_ma (mA); "
     "switching_frequency_khz (kHz); power_w (W); operating_temp_min_c, "
     "operating_temp_max_c (C). "
+    "Performance figures, as printed (FORGE-936): kv_rpm_per_v (rpm/V), "
+    "winding_resistance_mohm, internal_resistance_mohm (mOhm), no_load_current_a, "
+    "peak_current_a, max_continuous_discharge_a (A), nominal_voltage_v (V), pitch_mm (mm), "
+    "blade_count (count), gyro_noise_density_mdps_rthz (mdps/rtHz), gyro_range_dps (deg/s), "
+    "accel_noise_density_ug_rthz (ug/rtHz), accel_range_g (g), output_data_rate_max_hz, "
+    "update_rate_hz (Hz), gnss_cep_m (m), time_to_first_fix_cold_s, "
+    "time_to_first_fix_hot_s (s), latency_ms (ms), throughput_mbps (Mbit/s), "
+    "transmit_power_mw (mW), range_km (km), range_accuracy_mm (mm). "
     "A module, battery or electronic part is length_mm x width_mm x height_mm: its height "
     "is height_mm, never thickness_mm (that is for plates and washers). "
     "A size worked out rather than read (from a photo, a similar part or a package's "
@@ -240,6 +248,15 @@ _PART_DATA = (
     "Package_TO_SOT_SMD:SOT-223-3_TabPin2), source_kind, source_ref}. A vendor SPICE "
     "model is a models entry of kind spice, engine ngspice. Copy only what the datasheet "
     "states; leave the rest out. The entry's part_data says what is still missing. "
+    "performance (FORGE-936) is a list of tables, each {kind, title, conditions, columns, "
+    "rows, reading, source_kind, source_ref, notes}: kind motor_bench (columns from "
+    "throttle_pct, voltage_v, thrust_g, current_a, power_w, rpm, torque_nm, "
+    "efficiency_g_per_w, temp_c; conditions e.g. {prop, voltage_v}), prop_coefficients "
+    "(rpm, advance_ratio_j, ct, cp, eta, thrust_n, torque_nm) or battery_discharge "
+    "(current_a, c_rate, capacity_mah, capacity_pct, voltage_v, temp_c); rows are lists of "
+    "numbers in the columns' order, empty where the source prints nothing; reading is "
+    "as_printed, read_from_image, read_off_plot or computed_by_source. Fitted values are "
+    "never stored here: library.derived_properties works them out when read. "
 )
 _PROPERTIES = (
     "properties is an object keyed by name: density_kg_m3 (kg/m3), youngs_modulus_mpa, "
@@ -260,6 +277,7 @@ def catalog_tool_ids() -> set[str]:
     """
     ids = {
         "library.process_limits",
+        "library.derived_properties",
         "library.standard_part",
         "library.resolve_component_model",
         "library.search",
@@ -688,6 +706,36 @@ def register_catalog_tools(register: Register, service: CatalogService) -> None:
                     },
                     "description": "Rows from the datasheet's rating tables.",
                 },
+                "performance": {
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+                        "properties": {
+                            "kind": {
+                                "type": "string",
+                                "enum": ["motor_bench", "prop_coefficients", "battery_discharge"],
+                            },
+                            "title": {"type": "string"},
+                            "conditions": {"type": "object"},
+                            "columns": {"type": "array", "items": {"type": "string"}},
+                            "rows": {"type": "array", "items": {"type": "array"}},
+                            "reading": {
+                                "type": "string",
+                                "enum": [
+                                    "as_printed",
+                                    "read_from_image",
+                                    "read_off_plot",
+                                    "computed_by_source",
+                                ],
+                            },
+                            "source_kind": {"type": "string"},
+                            "source_ref": {"type": "string"},
+                            "notes": {"type": "string"},
+                        },
+                        "required": ["kind", "columns", "rows", "source_kind"],
+                    },
+                    "description": "Sourced tables: bench tests, coefficients, discharge.",
+                },
                 "lifecycle": {
                     "type": "object",
                     "properties": {
@@ -775,6 +823,7 @@ def register_catalog_tools(register: Register, service: CatalogService) -> None:
                     "suppliers (replaced), manufacturer, manufacturer_org (an organisation "
                     "id or any of its spellings), mpn, datasheet, interfaces "
                     "(replaced), ratings (replaced: the datasheet's rows as one set), "
+                    "performance (replaced: the part's tables as one set), "
                     "lifecycle, ecad, models (a published version is never changed: add a "
                     "new version or withdraw it) or notes.",
                     "appearance": "title, finish, colour (replaced), texture, properties "
@@ -949,4 +998,27 @@ def register_catalog_tools(register: Register, service: CatalogService) -> None:
             "required": ["ref"],
         },
         limits,
+    )
+
+    async def derived(args: dict[str, Any]) -> dict[str, Any]:
+        from twin_core.library.derived import derived_properties
+
+        result = await service.get_entry("component", str(args["ref"]))
+        return derived_properties(result.get("entry") or result)
+
+    tool(
+        "library.derived_properties",
+        "Derived Properties",
+        (
+            "Values worked out from a component's printed specs and performance tables, "
+            "recomputed on every read and never stored: a motor's torque constant from its "
+            "KV, and from each bench table with rpm its thrust coefficient kf (thrust = kf w^2), "
+            "maximum rotor speed and, where torque is printed, moment coefficient km; a "
+            "propeller's static Ct and Cp. Each gives its formula, inputs (the table's "
+            "conditions and source) and, for a fit, points and R2. A fit holds only for the "
+            "prop, voltage and conditions of its table. Any analysis may use them: sizing, "
+            "power and thermal budgets, estimator tuning, a simulator's motor model."
+        ),
+        ref_schema,
+        derived,
     )

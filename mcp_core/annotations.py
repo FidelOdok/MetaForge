@@ -215,6 +215,8 @@ READ_ONLY: frozenset[str] = frozenset(
         # FORGE-934: protocol reads.
         "library.list_protocols",
         "library.get_protocol",
+        # FORGE-936: values worked out from a part's printed figures; a read.
+        "library.derived_properties",
         # FORGE-895: one search across every library kind.
         "library.search",
         # FORGE-899: the library first, then the distributors; reads only.

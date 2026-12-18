@@ -35463,6 +35463,51 @@
         ]
       }
     },
+    "/v1/library/components/{ref}/derived": {
+      "get": {
+        "description": "Values worked out from the part's printed specs and performance tables.\n\nRecomputed on every read and never stored, so a derived figure cannot pass for a\nprinted one: each says its formula, its inputs and, for a fit, its R squared.",
+        "operationId": "component_derived_v1_library_components__ref__derived_get",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "ref",
+            "required": true,
+            "schema": {
+              "title": "Ref",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": true,
+                  "title": "Response Component Derived V1 Library Components  Ref  Derived Get",
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Component Derived",
+        "tags": [
+          "library"
+        ]
+      }
+    },
     "/v1/library/components/{ref}/estimate-review": {
       "post": {
         "description": "Accept or reject a component's proposed estimates (R8).\n\nOver MCP this is ``twin.confirm_estimate``, a human-authority tool: the\ndecider is the person who answered its approval, never a name the model\ntyped.",
