@@ -308,6 +308,16 @@ COMPONENT_SPECS: dict[str, str] = {
     "transmit_power_mw": "mW",
     "range_km": "km",
     "range_accuracy_mm": "mm",
+    # Connectors, contacts and wire (FORGE-938): what a harness is built from.
+    "rated_current_a": "A",
+    "rated_voltage_v": "V",
+    "contact_resistance_mohm": "mohm",
+    "pin_count": "count",
+    "mating_cycles": "cycles",
+    # A wire range as the maker prints it: min is the lower AWG number (thickest wire).
+    "wire_min_awg": "AWG",
+    "wire_max_awg": "AWG",
+    "conductor_strands": "count",
 }
 #: Specs that may be zero or below (a minimum operating temperature of -40 C).
 SIGNED_SPECS: frozenset[str] = frozenset({"operating_temp_min_c", "operating_temp_max_c"})
@@ -315,6 +325,7 @@ SIGNED_SPECS: frozenset[str] = frozenset({"operating_temp_min_c", "operating_tem
 SPEC_RANGES: tuple[tuple[str, str], ...] = (
     ("input_voltage_min_v", "input_voltage_max_v"),
     ("operating_temp_min_c", "operating_temp_max_c"),
+    ("wire_min_awg", "wire_max_awg"),
 )
 
 #: FORGE-631: how a surface is finished.
