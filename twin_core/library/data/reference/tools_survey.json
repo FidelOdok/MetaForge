@@ -1,0 +1,5685 @@
+{
+ "checked": "2026-12-19",
+ "source": "Maker pages and datasheets (and major distributor pages reproducing maker specs) read 2026-12-19: crimp tools, strippers, soldering/hot-air/reflow, debug probes, chargers, drone test gear, bench supplies, meters, scopes, logic analysers, harness and hipot testers",
+ "entries": [
+  {
+   "kind": "tool",
+   "body": {
+    "name": "molex-63819-0000",
+    "title": "Molex 63819-0000 PremiumGrade hand crimp tool for Micro-Fit 3.0 terminals, 20-30 AWG",
+    "category": "crimp_tool",
+    "manufacturer": "Molex",
+    "mpn": "63819-0000",
+    "works_with": [
+     "Molex Micro-Fit 3.0",
+     "Micro-Fit 3.0 crimp terminals 43030/43031"
+    ],
+    "source_kind": "datasheet",
+    "source_ref": "https://assets.testequity.com/te1/Documents/pdf/Molex/Molex_63819-0000_Crimping-Tools_Datasheet.pdf (Molex part sheet, hosted by TestEquity) states: Description: PremiumGrade Hand Crimp Tool for Micro-Fit 3.0 Terminals, 20-30 AWG; Net Weight 332.600 g, read 2026-12-19",
+    "specs": {
+     "wire_min_awg": {
+      "value": 20,
+      "unit": "AWG"
+     },
+     "wire_max_awg": {
+      "value": 30,
+      "unit": "AWG"
+     },
+     "mass_g": {
+      "value": 332.6,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "molex-63819-0901",
+    "title": "Molex 63819-0901 PremiumGrade hand crimp tool for Mini-Fit Jr. male and female terminals, 18-24 AWG",
+    "category": "crimp_tool",
+    "manufacturer": "Molex",
+    "mpn": "63819-0901",
+    "works_with": [
+     "Molex Mini-Fit Jr.",
+     "Mini-Fit Plus crimp terminals"
+    ],
+    "source_kind": "datasheet",
+    "source_ref": "https://assets.testequity.com/te1/Documents/pdf/Molex/Molex_63819-0901_Crimping-Tools_Datasheet.pdf (Molex part sheet, hosted by TestEquity) states: Description: PremiumGrade Hand Crimp Tool for Mini-Fit Jr. Male and Female Terminals, 18-24 AWG, read 2026-12-19",
+    "specs": {
+     "wire_min_awg": {
+      "value": 18,
+      "unit": "AWG"
+     },
+     "wire_max_awg": {
+      "value": 24,
+      "unit": "AWG"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "molex-200218-2200",
+    "title": "Molex 200218-2200 Hand crimp tool for Mini-Fit Jr. male and female crimp terminals, 16 AWG",
+    "category": "crimp_tool",
+    "manufacturer": "Molex",
+    "mpn": "200218-2200",
+    "works_with": [
+     "Molex Mini-Fit Jr.",
+     "Mini-Fit 16 AWG crimp terminals 39000077/39000078"
+    ],
+    "source_kind": "datasheet",
+    "source_ref": "https://assets.testequity.com/te1/Documents/pdf/Molex/Molex_200218-2200_Crimping-Tools_Datasheet.pdf (Molex part sheet, hosted by TestEquity) states: Part Number 2002182200, Description: Hand Crimp Tool for Mini-Fit Jr. Male and Female Crimp Terminals, 16 AWG, read 2026-12-19",
+    "specs": {
+     "wire_min_awg": {
+      "value": 16,
+      "unit": "AWG"
+     },
+     "wire_max_awg": {
+      "value": 16,
+      "unit": "AWG"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "molex-63811-1000",
+    "title": "Molex 63811-1000 ServiceGrade hand crimp tool for field repair only, 14-24 AWG",
+    "category": "crimp_tool",
+    "manufacturer": "Molex",
+    "mpn": "63811-1000",
+    "works_with": [
+     "Molex crimp terminals (field repair)"
+    ],
+    "source_kind": "datasheet",
+    "source_ref": "https://assets.testequity.com/te1/Documents/pdf/Molex/Molex_63811-1000_Crimping-Tools_Datasheet.pdf (Molex part sheet, hosted by TestEquity) states: Description: ServiceGrade Hand Crimp Tool for Field Repair Only, 14-24 AWG; Net Weight 253.000 g, read 2026-12-19",
+    "specs": {
+     "wire_min_awg": {
+      "value": 14,
+      "unit": "AWG"
+     },
+     "wire_max_awg": {
+      "value": 24,
+      "unit": "AWG"
+     },
+     "mass_g": {
+      "value": 253.0,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "molex-63811-8700",
+    "title": "Molex 63811-8700 PremiumGrade hand crimp tool for SL crimp terminals, 22-24 AWG and 32-36 AWG",
+    "category": "crimp_tool",
+    "manufacturer": "Molex",
+    "mpn": "63811-8700",
+    "works_with": [
+     "Molex SL"
+    ],
+    "source_kind": "datasheet",
+    "source_ref": "https://assets.testequity.com/te1/Documents/pdf/Molex/Molex_63811-8700_Crimping-Tools_Datasheet.pdf (Molex part sheet, hosted by TestEquity) states: Description: PremiumGrade Hand Crimp Tool for SL Crimp Terminals, 22-24 AWG and 32-36 AWG; Net Weight 332.600 g, read 2026-12-19",
+    "specs": {
+     "wire_min_awg": {
+      "value": 22,
+      "unit": "AWG"
+     },
+     "wire_max_awg": {
+      "value": 36,
+      "unit": "AWG"
+     },
+     "mass_g": {
+      "value": 332.6,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "molex-63819-0100",
+    "title": "Molex 63819-0100 Hand crimp tool for Milli-Grid and MicroBlade 2.00 mm pitch crimp terminals, 24-30 AWG",
+    "category": "crimp_tool",
+    "manufacturer": "Molex",
+    "mpn": "63819-0100",
+    "works_with": [
+     "Molex Milli-Grid",
+     "Molex MicroBlade 2.00mm"
+    ],
+    "source_kind": "datasheet",
+    "source_ref": "https://assets.testequity.com/te1/Documents/pdf/Molex/Molex_63819-0100_Crimping-Tools_Datasheet.pdf (Molex part sheet, hosted by TestEquity) states: Description: Hand Crimp Tool for Crimp Terminals; applicable parts Milli-Grid / 2.00mm Pitch MicroBlade crimp terminals 24-30 AWG; Net Weight 332.600 g, read 2026-12-19",
+    "specs": {
+     "wire_min_awg": {
+      "value": 24,
+      "unit": "AWG"
+     },
+     "wire_max_awg": {
+      "value": 30,
+      "unit": "AWG"
+     },
+     "mass_g": {
+      "value": 332.6,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "molex-63819-0500",
+    "title": "Molex 63819-0500 Hand crimp tool for 2.00 mm pitch terminal, 24-30 AWG",
+    "category": "crimp_tool",
+    "manufacturer": "Molex",
+    "mpn": "63819-0500",
+    "works_with": [
+     "Molex 2.00mm pitch crimp terminals"
+    ],
+    "source_kind": "datasheet",
+    "source_ref": "https://assets.testequity.com/te1/Documents/pdf/Molex/Molex_63819-0500_Crimping-Tools_Datasheet.pdf (Molex part sheet, hosted by TestEquity) states: Description: Hand Crimp Tool for 2.00mm Pitch Terminal, 24-30 AWG; Net Weight 332.600 g, read 2026-12-19",
+    "specs": {
+     "wire_min_awg": {
+      "value": 24,
+      "unit": "AWG"
+     },
+     "wire_max_awg": {
+      "value": 30,
+      "unit": "AWG"
+     },
+     "mass_g": {
+      "value": 332.6,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "molex-63819-1300",
+    "title": "Molex 63819-1300 Hand crimp tool for standard 1.57 mm pin and socket crimp terminals, 18-24 AWG",
+    "category": "crimp_tool",
+    "manufacturer": "Molex",
+    "mpn": "63819-1300",
+    "works_with": [
+     "Molex Standard .062in (1.57mm) pin and socket"
+    ],
+    "source_kind": "datasheet",
+    "source_ref": "https://assets.testequity.com/te1/Documents/pdf/Molex/Molex_63819-1300_Crimping-Tools_Datasheet.pdf (Molex part sheet, hosted by TestEquity) states: Description: Hand Crimp Tool for Standard 1.57mm Pin and Socket Crimp Terminals, 18-24 AWG; Net Weight 332.600 g, read 2026-12-19",
+    "specs": {
+     "wire_min_awg": {
+      "value": 18,
+      "unit": "AWG"
+     },
+     "wire_max_awg": {
+      "value": 24,
+      "unit": "AWG"
+     },
+     "mass_g": {
+      "value": 332.6,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "molex-63819-1500",
+    "title": "Molex 63819-1500 Hand crimp tool for 1.00 mm wire-to-board crimp terminal, 28-32 AWG",
+    "category": "crimp_tool",
+    "manufacturer": "Molex",
+    "mpn": "63819-1500",
+    "works_with": [
+     "Molex 1.00mm pitch wire-to-board crimp terminals"
+    ],
+    "source_kind": "datasheet",
+    "source_ref": "https://assets.testequity.com/te1/Documents/pdf/Molex/Molex_63819-1500_Crimping-Tools_Datasheet.pdf (Molex part sheet, hosted by TestEquity) states: Description: Hand Crimp Tool for 1.00mm Wire-to-Board Crimp Terminal, 28-32 AWG Wire; Net Weight 332.600 g, read 2026-12-19",
+    "specs": {
+     "wire_min_awg": {
+      "value": 28,
+      "unit": "AWG"
+     },
+     "wire_max_awg": {
+      "value": 32,
+      "unit": "AWG"
+     },
+     "mass_g": {
+      "value": 332.6,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "molex-63819-1800",
+    "title": "Molex 63819-1800 Hand crimp tool for Mini-Fit H2O male and female crimp terminals, 18-20 AWG",
+    "category": "crimp_tool",
+    "manufacturer": "Molex",
+    "mpn": "63819-1800",
+    "works_with": [
+     "Molex Mini-Fit H2O"
+    ],
+    "source_kind": "datasheet",
+    "source_ref": "https://assets.testequity.com/te1/Documents/pdf/Molex/Molex_63819-1800_Crimping-Tools_Datasheet.pdf (Molex part sheet, hosted by TestEquity) states: Description: Hand Crimp Tool for Male and Female Crimp Terminals, 18-20 AWG Wire (applicable parts Mini-Fit H2O); Net Weight 317.100 g, read 2026-12-19",
+    "specs": {
+     "wire_min_awg": {
+      "value": 18,
+      "unit": "AWG"
+     },
+     "wire_max_awg": {
+      "value": 20,
+      "unit": "AWG"
+     },
+     "mass_g": {
+      "value": 317.1,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "molex-63819-0600",
+    "title": "Molex 63819-0600 PremiumGrade hand crimp tool for 1.80 mm-wide crimp terminals, 14-18 AWG",
+    "category": "crimp_tool",
+    "manufacturer": "Molex",
+    "mpn": "63819-0600",
+    "works_with": [
+     "Molex 1.80mm-wide crimp terminals"
+    ],
+    "source_kind": "datasheet",
+    "source_ref": "https://assets.testequity.com/te1/Documents/pdf/Molex/Molex_63819-0600_Crimping-Tools_Datasheet.pdf (Molex part sheet, hosted by TestEquity) states: Description: Hand Crimp Tool for 1.80mm-Wide Crimp Terminals; applicable parts Crimp Terminal, 14-18 AWG, read 2026-12-19",
+    "specs": {
+     "wire_min_awg": {
+      "value": 14,
+      "unit": "AWG"
+     },
+     "wire_max_awg": {
+      "value": 18,
+      "unit": "AWG"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "molex-63819-3900",
+    "title": "Molex 63819-3900 Hand crimp tool for CTX 1.50 mm receptacle terminal, 0.30, 0.35 and 0.50 mm2 wires",
+    "category": "crimp_tool",
+    "manufacturer": "Molex",
+    "mpn": "63819-3900",
+    "works_with": [
+     "Molex CTX150"
+    ],
+    "source_kind": "datasheet",
+    "source_ref": "https://assets.testequity.com/te1/Documents/pdf/Molex/Molex_63819-3900_Crimping-Tools_Datasheet.pdf (Molex part sheet, hosted by TestEquity) states: Description: Hand Crimp Tool for CTX 1.50mm Receptacle Terminal, 0.30, 0.35, and 0.50mm2 Wires, read 2026-12-19",
+    "specs": {
+     "wire_min_mm2": {
+      "value": 0.3,
+      "unit": "mm2"
+     },
+     "wire_max_mm2": {
+      "value": 0.5,
+      "unit": "mm2"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "te-58433-3",
+    "title": "TE Connectivity 58433-3 PRO-CRIMPER III hand tool for PIDG FASTON receptacles, PIDG and PLASTI-GRIP terminals and splices",
+    "category": "crimp_tool",
+    "manufacturer": "TE Connectivity",
+    "mpn": "58433-3",
+    "works_with": [
+     "TE PIDG",
+     "TE PLASTI-GRIP",
+     "PIDG FASTON receptacles"
+    ],
+    "source_kind": "datasheet",
+    "source_ref": "https://www.te.com/content/dam/te-com/documents/application-tooling/global/1-1773865-2_Commercial%20Manual%20Hand%20Tools_WEB.pdf (TE Commercial Portable Crimp Tooling catalog 1-1773865-2, Tooling-to-Terminal Cross Reference) lists 58433-3 PC for PIDG FASTON 22-18 / 16-14 AWG (0.3-0.8 / 1.25-2 mm2), PIDG 22-16 AWG (0.3-1.25 mm2), PLASTI-GRIP 16-14 AWG (1.25-2 mm2), read 2026-12-19",
+    "specs": {
+     "wire_min_awg": {
+      "value": 14,
+      "unit": "AWG"
+     },
+     "wire_max_awg": {
+      "value": 22,
+      "unit": "AWG"
+     },
+     "wire_min_mm2": {
+      "value": 0.3,
+      "unit": "mm2"
+     },
+     "wire_max_mm2": {
+      "value": 2,
+      "unit": "mm2"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "te-58628-1",
+    "title": "TE Connectivity 58628-1 PRO-CRIMPER III hand tool for fully-insulated Ultra-Fast FASTON tabs and receptacles",
+    "category": "crimp_tool",
+    "manufacturer": "TE Connectivity",
+    "mpn": "58628-1",
+    "works_with": [
+     "TE Ultra-Fast FASTON"
+    ],
+    "source_kind": "datasheet",
+    "source_ref": "https://www.te.com/content/dam/te-com/documents/application-tooling/global/1-1773865-2_Commercial%20Manual%20Hand%20Tools_WEB.pdf (TE Commercial Portable Crimp Tooling catalog 1-1773865-2, Tooling-to-Terminal Cross Reference) lists 58628-1 PC for Ultra-Fast FASTON 22-18 AWG (0.3-0.8 mm2) and 16-14 AWG (1.25-2 mm2), read 2026-12-19",
+    "specs": {
+     "wire_min_awg": {
+      "value": 14,
+      "unit": "AWG"
+     },
+     "wire_max_awg": {
+      "value": 22,
+      "unit": "AWG"
+     },
+     "wire_min_mm2": {
+      "value": 0.3,
+      "unit": "mm2"
+     },
+     "wire_max_mm2": {
+      "value": 2,
+      "unit": "mm2"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "te-90800-1",
+    "title": "TE Connectivity 90800-1 PRO-CRIMPER III hand tool for AMPLIMITE size 22 DF contacts (D-sub)",
+    "category": "crimp_tool",
+    "manufacturer": "TE Connectivity",
+    "mpn": "90800-1",
+    "works_with": [
+     "TE AMPLIMITE D-sub size 22 DF contacts"
+    ],
+    "source_kind": "datasheet",
+    "source_ref": "https://www.te.com/content/dam/te-com/documents/application-tooling/global/1-1773865-2_Commercial%20Manual%20Hand%20Tools_WEB.pdf (TE Commercial Portable Crimp Tooling catalog 1-1773865-2, Tooling-to-Terminal Cross Reference) lists 90800-1 PC for AMPLIMITE Size 22 DF Contacts 28-22 AWG, 0.08-0.3 mm2, read 2026-12-19",
+    "specs": {
+     "wire_min_awg": {
+      "value": 22,
+      "unit": "AWG"
+     },
+     "wire_max_awg": {
+      "value": 28,
+      "unit": "AWG"
+     },
+     "wire_min_mm2": {
+      "value": 0.08,
+      "unit": "mm2"
+     },
+     "wire_max_mm2": {
+      "value": 0.3,
+      "unit": "mm2"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "te-58641-1",
+    "title": "TE Connectivity 58641-1 PRO-CRIMPER III hand tool for AMPMODU Mod. IV contacts",
+    "category": "crimp_tool",
+    "manufacturer": "TE Connectivity",
+    "mpn": "58641-1",
+    "works_with": [
+     "TE AMPMODU Mod IV"
+    ],
+    "source_kind": "datasheet",
+    "source_ref": "https://www.te.com/content/dam/te-com/documents/application-tooling/global/1-1773865-2_Commercial%20Manual%20Hand%20Tools_WEB.pdf (TE Commercial Portable Crimp Tooling catalog 1-1773865-2, Tooling-to-Terminal Cross Reference) lists 58641-1 PC for AMPMODU Mod. IV Contacts 26-22 AWG, 0.12-0.3 mm2, read 2026-12-19",
+    "specs": {
+     "wire_min_awg": {
+      "value": 22,
+      "unit": "AWG"
+     },
+     "wire_max_awg": {
+      "value": 26,
+      "unit": "AWG"
+     },
+     "wire_min_mm2": {
+      "value": 0.12,
+      "unit": "mm2"
+     },
+     "wire_max_mm2": {
+      "value": 0.3,
+      "unit": "mm2"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "te-58495-1",
+    "title": "TE Connectivity 58495-1 PRO-CRIMPER III hand tool for CPC / M Series Type III+ contacts",
+    "category": "crimp_tool",
+    "manufacturer": "TE Connectivity",
+    "mpn": "58495-1",
+    "works_with": [
+     "TE CPC connectors",
+     "TE M Series Type III+ contacts"
+    ],
+    "source_kind": "datasheet",
+    "source_ref": "https://www.te.com/content/dam/te-com/documents/application-tooling/global/1-1773865-2_Commercial%20Manual%20Hand%20Tools_WEB.pdf (TE Commercial Portable Crimp Tooling catalog 1-1773865-2, Tooling-to-Terminal Cross Reference) lists 58495-1 PC for CPC/M Series Type III+ contacts 26-24 AWG (0.12-0.2 mm2), 24-20 AWG (0.2-0.6 mm2), 18-16 AWG (0.8-1.25 mm2), read 2026-12-19",
+    "specs": {
+     "wire_min_awg": {
+      "value": 16,
+      "unit": "AWG"
+     },
+     "wire_max_awg": {
+      "value": 26,
+      "unit": "AWG"
+     },
+     "wire_min_mm2": {
+      "value": 0.12,
+      "unit": "mm2"
+     },
+     "wire_max_mm2": {
+      "value": 1.25,
+      "unit": "mm2"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "te-58524-1",
+    "title": "TE Connectivity 58524-1 PRO-CRIMPER III hand tool for FASTON 250 series straight receptacles, 18-14 AWG",
+    "category": "crimp_tool",
+    "manufacturer": "TE Connectivity",
+    "mpn": "58524-1",
+    "works_with": [
+     "TE FASTON 250 straight receptacles"
+    ],
+    "source_kind": "datasheet",
+    "source_ref": "https://www.te.com/content/dam/te-com/documents/application-tooling/global/1-1773865-2_Commercial%20Manual%20Hand%20Tools_WEB.pdf (TE Commercial Portable Crimp Tooling catalog 1-1773865-2, Tooling-to-Terminal Cross Reference) lists 58524-1 PC for FASTON Straight Receptacles 250 Series 18-14 AWG, 0.8-2 mm2, read 2026-12-19",
+    "specs": {
+     "wire_min_awg": {
+      "value": 14,
+      "unit": "AWG"
+     },
+     "wire_max_awg": {
+      "value": 18,
+      "unit": "AWG"
+     },
+     "wire_min_mm2": {
+      "value": 0.8,
+      "unit": "mm2"
+     },
+     "wire_max_mm2": {
+      "value": 2,
+      "unit": "mm2"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "te-58525-1",
+    "title": "TE Connectivity 58525-1 PRO-CRIMPER III hand tool for FASTON 250 series straight receptacles, 14-10 AWG",
+    "category": "crimp_tool",
+    "manufacturer": "TE Connectivity",
+    "mpn": "58525-1",
+    "works_with": [
+     "TE FASTON 250 straight receptacles"
+    ],
+    "source_kind": "datasheet",
+    "source_ref": "https://www.te.com/content/dam/te-com/documents/application-tooling/global/1-1773865-2_Commercial%20Manual%20Hand%20Tools_WEB.pdf (TE Commercial Portable Crimp Tooling catalog 1-1773865-2, Tooling-to-Terminal Cross Reference) lists 58525-1 PC for FASTON Straight Receptacles 250 Series 14-10 AWG, 2-5 mm2, read 2026-12-19",
+    "specs": {
+     "wire_min_awg": {
+      "value": 10,
+      "unit": "AWG"
+     },
+     "wire_max_awg": {
+      "value": 14,
+      "unit": "AWG"
+     },
+     "wire_min_mm2": {
+      "value": 2,
+      "unit": "mm2"
+     },
+     "wire_max_mm2": {
+      "value": 5,
+      "unit": "mm2"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "te-90575-1",
+    "title": "TE Connectivity 90575-1 PRO-CRIMPER III hand tool for Commercial MATE-N-LOK contacts, 20-14 AWG",
+    "category": "crimp_tool",
+    "manufacturer": "TE Connectivity",
+    "mpn": "90575-1",
+    "works_with": [
+     "TE MATE-N-LOK commercial contacts"
+    ],
+    "source_kind": "datasheet",
+    "source_ref": "https://www.te.com/content/dam/te-com/documents/application-tooling/global/1-1773865-2_Commercial%20Manual%20Hand%20Tools_WEB.pdf (TE Commercial Portable Crimp Tooling catalog 1-1773865-2, Tooling-to-Terminal Cross Reference) lists 90575-1 PC for MATE-N-LOK Commercial Contacts 20-14 AWG, 0.5-2 mm2, read 2026-12-19",
+    "specs": {
+     "wire_min_awg": {
+      "value": 14,
+      "unit": "AWG"
+     },
+     "wire_max_awg": {
+      "value": 20,
+      "unit": "AWG"
+     },
+     "wire_min_mm2": {
+      "value": 0.5,
+      "unit": "mm2"
+     },
+     "wire_max_mm2": {
+      "value": 2,
+      "unit": "mm2"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "te-90546-1",
+    "title": "TE Connectivity 90546-1 PRO-CRIMPER III hand tool for MATE-N-LOK Universal and Universal II contacts, 20-14 AWG",
+    "category": "crimp_tool",
+    "manufacturer": "TE Connectivity",
+    "mpn": "90546-1",
+    "works_with": [
+     "TE MATE-N-LOK Universal",
+     "TE MATE-N-LOK Universal II"
+    ],
+    "source_kind": "datasheet",
+    "source_ref": "https://www.te.com/content/dam/te-com/documents/application-tooling/global/1-1773865-2_Commercial%20Manual%20Hand%20Tools_WEB.pdf (TE Commercial Portable Crimp Tooling catalog 1-1773865-2, Tooling-to-Terminal Cross Reference) lists 90546-1 PC for MATE-N-LOK Universal & Universal II Contacts 20-14 AWG, 0.5-2 mm2, read 2026-12-19",
+    "specs": {
+     "wire_min_awg": {
+      "value": 14,
+      "unit": "AWG"
+     },
+     "wire_max_awg": {
+      "value": 20,
+      "unit": "AWG"
+     },
+     "wire_min_mm2": {
+      "value": 0.5,
+      "unit": "mm2"
+     },
+     "wire_max_mm2": {
+      "value": 2,
+      "unit": "mm2"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "te-2217208-1",
+    "title": "TE Connectivity 2217208-1 SDE-SA hand tool for Power Triple Lock contacts, 20-16 AWG",
+    "category": "crimp_tool",
+    "manufacturer": "TE Connectivity",
+    "mpn": "2217208-1",
+    "works_with": [
+     "TE Power Triple Lock"
+    ],
+    "source_kind": "datasheet",
+    "source_ref": "https://www.te.com/content/dam/te-com/documents/application-tooling/global/1-1773865-2_Commercial%20Manual%20Hand%20Tools_WEB.pdf (TE Commercial Portable Crimp Tooling catalog 1-1773865-2, Tooling-to-Terminal Cross Reference) lists 2217208-1 SDE-SA for Power Triple Lock 20-16 AWG, 0.6-1.25 mm2, read 2026-12-19",
+    "specs": {
+     "wire_min_awg": {
+      "value": 16,
+      "unit": "AWG"
+     },
+     "wire_max_awg": {
+      "value": 20,
+      "unit": "AWG"
+     },
+     "wire_min_mm2": {
+      "value": 0.6,
+      "unit": "mm2"
+     },
+     "wire_max_mm2": {
+      "value": 1.25,
+      "unit": "mm2"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "iwiss-sn-2549",
+    "title": "IWISS SN-2549 micro open-barrel ratchet crimper, 28-18 AWG",
+    "category": "crimp_tool",
+    "manufacturer": "IWISS",
+    "mpn": "SN-2549",
+    "works_with": [
+     "open-barrel contacts",
+     "JST XH",
+     "JST PH",
+     "Dupont 2.54mm"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://iwiss.com/products/sn-2549-micro-open-barrel-ratchet-crimper/ states: 28-18 AWG listed size; open-barrel contacts, 2.54 mm pitch, read 2026-12-19",
+    "specs": {
+     "wire_min_awg": {
+      "value": 18,
+      "unit": "AWG"
+     },
+     "wire_max_awg": {
+      "value": 28,
+      "unit": "AWG"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "iwiss-sn-01bm",
+    "title": "IWISS SN-01BM micro open-barrel ratchet crimper, 28-20 AWG",
+    "category": "crimp_tool",
+    "manufacturer": "IWISS",
+    "mpn": "SN-01BM",
+    "works_with": [
+     "open-barrel contacts",
+     "JST XH",
+     "JST PH",
+     "Dupont 2.54mm"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://iwiss.com/products/sn-01bm-micro-open-barrel-ratchet-crimper/ states: 28-20 AWG listed size, read 2026-12-19",
+    "specs": {
+     "wire_min_awg": {
+      "value": 20,
+      "unit": "AWG"
+     },
+     "wire_max_awg": {
+      "value": 28,
+      "unit": "AWG"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "iwiss-sn-58b",
+    "title": "IWISS SN-58B open-barrel crimper, 24-16 AWG",
+    "category": "crimp_tool",
+    "manufacturer": "IWISS",
+    "mpn": "SN-58B",
+    "works_with": [
+     "open-barrel contacts",
+     "Dupont",
+     "Molex",
+     "JST"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://iwiss.com/products/sn-58b-open-barrel-crimper-connector-kit-options/ states: 24-16 AWG listed size; open-barrel contacts, read 2026-12-19",
+    "specs": {
+     "wire_min_awg": {
+      "value": 16,
+      "unit": "AWG"
+     },
+     "wire_max_awg": {
+      "value": 24,
+      "unit": "AWG"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "iwiss-sn-48b",
+    "title": "IWISS SN-48B open-barrel terminal crimper, 26-16 AWG",
+    "category": "crimp_tool",
+    "manufacturer": "IWISS",
+    "mpn": "SN-48B",
+    "works_with": [
+     "open-barrel contacts"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://iwiss.com/products/sn-48b-open-barrel-terminal-crimper/ states: 26-16 AWG listed size; ratcheting option for small open-barrel contacts, read 2026-12-19",
+    "specs": {
+     "wire_min_awg": {
+      "value": 16,
+      "unit": "AWG"
+     },
+     "wire_max_awg": {
+      "value": 26,
+      "unit": "AWG"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "iwiss-iws-1442l",
+    "title": "IWISS IWS-1442L micro open-barrel ratchet crimper, 30-14 AWG",
+    "category": "crimp_tool",
+    "manufacturer": "IWISS",
+    "mpn": "IWS-1442L",
+    "works_with": [
+     "open-barrel contacts"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://iwiss.com/products/iws-1442l-micro-open-barrel-ratchet-crimper/ states: 30-14 AWG listed size, read 2026-12-19",
+    "specs": {
+     "wire_min_awg": {
+      "value": 14,
+      "unit": "AWG"
+     },
+     "wire_max_awg": {
+      "value": 30,
+      "unit": "AWG"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "iwiss-iws-2820m",
+    "title": "IWISS IWS-2820M miniature parallel-jaw contact crimper, 28-20 AWG",
+    "category": "crimp_tool",
+    "manufacturer": "IWISS",
+    "mpn": "IWS-2820M",
+    "works_with": [
+     "open-barrel contacts"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://iwiss.com/products/iws-2820m-miniature-parallel-jaw-contact-crimper/ states: 28-20 AWG listed size, read 2026-12-19",
+    "specs": {
+     "wire_min_awg": {
+      "value": 20,
+      "unit": "AWG"
+     },
+     "wire_max_awg": {
+      "value": 28,
+      "unit": "AWG"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "iwiss-iws-3220m",
+    "title": "IWISS IWS-3220M fine-wire parallel-jaw crimper, 32-20 AWG",
+    "category": "crimp_tool",
+    "manufacturer": "IWISS",
+    "mpn": "IWS-3220M",
+    "works_with": [
+     "open-barrel contacts",
+     "miniature connectors"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://iwiss.com/products/iws-3220m-fine-wire-parallel-jaw-crimper/ states: 32-20 AWG listed size, read 2026-12-19",
+    "specs": {
+     "wire_min_awg": {
+      "value": 20,
+      "unit": "AWG"
+     },
+     "wire_max_awg": {
+      "value": 32,
+      "unit": "AWG"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "iwiss-hd-2612d",
+    "title": "IWISS HD-2612D adjustable solid-contact crimper, 26-12 AWG",
+    "category": "crimp_tool",
+    "manufacturer": "IWISS",
+    "mpn": "HD-2612D",
+    "works_with": [
+     "solid (turned) pin and socket contacts"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://iwiss.com/products/hd-2612d-adjustable-solid-contact-crimper/ states: 26-12 AWG listed size; solid pin/socket contacts, read 2026-12-19",
+    "specs": {
+     "wire_min_awg": {
+      "value": 12,
+      "unit": "AWG"
+     },
+     "wire_max_awg": {
+      "value": 26,
+      "unit": "AWG"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "engineer-pa-24",
+    "title": "Engineer PA-24 precision crimping pliers for small open-barrel and QI terminals",
+    "category": "crimp_tool",
+    "manufacturer": "Engineer Inc.",
+    "mpn": "PA-24",
+    "product_url": "https://www.nejisaurus.engineer.jp/product-page/pa-24-%E7%B2%BE%E5%AF%86%E5%9C%A7%E7%9D%80%E3%83%9A%E3%83%B3%E3%83%81",
+    "works_with": [
+     "small open-barrel terminals",
+     "QI terminals",
+     "Dupont"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.nejisaurus.engineer.jp/product-page/pa-24-%E7%B2%BE%E5%AF%86%E5%9C%A7%E7%9D%80%E3%83%9A%E3%83%B3%E3%83%81 (Japanese product page) states: small open-barrel and QI terminals, 170+ terminal types; die widths round 1.4/1.8, M 1.3/1.6/1.9/2.2 mm; length 160 mm; weight 115 g, read 2026-12-19",
+    "specs": {
+     "mass_g": {
+      "value": 115,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "engineer-pa-25",
+    "title": "Engineer PA-25 precision crimping pliers for medium open-barrel terminals",
+    "category": "crimp_tool",
+    "manufacturer": "Engineer Inc.",
+    "mpn": "PA-25",
+    "product_url": "https://www.nejisaurus.engineer.jp/product-page/pa-25-%E7%B2%BE%E5%AF%86%E5%9C%A7%E7%9D%80%E3%83%9A%E3%83%B3%E3%83%81",
+    "works_with": [
+     "medium open-barrel terminals"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.nejisaurus.engineer.jp/product-page/pa-25-%E7%B2%BE%E5%AF%86%E5%9C%A7%E7%9D%80%E3%83%9A%E3%83%B3%E3%83%81 (Japanese product page) states: medium open-barrel terminals, 180+ terminal types; M die widths 1.6/1.9/2.2/2.5/2.8 mm; length 160 mm; weight 115 g, read 2026-12-19",
+    "specs": {
+     "mass_g": {
+      "value": 115,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "engineer-pad-11",
+    "title": "Engineer PAD-11 die-exchange precision crimping pliers for very small open-barrel terminals",
+    "category": "crimp_tool",
+    "manufacturer": "Engineer Inc.",
+    "mpn": "PAD-11",
+    "product_url": "https://www.nejisaurus.engineer.jp/product-page/pad-11-%E3%83%80%E3%82%A4%E3%82%B9%E4%BA%A4%E6%8F%9B%E5%BC%8F%E7%B2%BE%E5%AF%86%E5%9C%A7%E7%9D%80%E3%83%9A%E3%83%B3%E3%83%81-1",
+    "works_with": [
+     "very small open-barrel terminals"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.nejisaurus.engineer.jp/product-page/pad-11-%E3%83%80%E3%82%A4%E3%82%B9%E4%BA%A4%E6%8F%9B%E5%BC%8F%E7%B2%BE%E5%AF%86%E5%9C%A7%E7%9D%80%E3%83%9A%E3%83%B3%E3%83%81-1 (Japanese product page) states: die widths 0.7/1.0/1.3/1.6/1.9/2.2 mm; 300+ terminals with 3 dies; length 205 mm; weight 244 g, read 2026-12-19",
+    "specs": {
+     "mass_g": {
+      "value": 244,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "engineer-pad-12",
+    "title": "Engineer PAD-12 die-exchange precision crimping pliers for small and medium open-barrel terminals",
+    "category": "crimp_tool",
+    "manufacturer": "Engineer Inc.",
+    "mpn": "PAD-12",
+    "product_url": "https://www.nejisaurus.engineer.jp/product-page/pad-12-%E3%83%80%E3%82%A4%E3%82%B9%E4%BA%A4%E6%8F%9B%E5%BC%8F%E7%B2%BE%E5%AF%86%E5%9C%A7%E7%9D%80%E3%83%9A%E3%83%B3%E3%83%81-1",
+    "works_with": [
+     "small/medium open-barrel terminals"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.nejisaurus.engineer.jp/product-page/pad-12-%E3%83%80%E3%82%A4%E3%82%B9%E4%BA%A4%E6%8F%9B%E5%BC%8F%E7%B2%BE%E5%AF%86%E5%9C%A7%E7%9D%80%E3%83%9A%E3%83%B3%E3%83%81-1 (Japanese product page) states: die widths 1.6/1.9/2.2/2.5/2.8/3.1 mm; length 205 mm; weight 252 g, read 2026-12-19",
+    "specs": {
+     "mass_g": {
+      "value": 252,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "engineer-pad-13",
+    "title": "Engineer PAD-13 die-exchange precision crimping pliers for medium and large open-barrel terminals",
+    "category": "crimp_tool",
+    "manufacturer": "Engineer Inc.",
+    "mpn": "PAD-13",
+    "product_url": "https://www.nejisaurus.engineer.jp/product-page/pad-13-%E3%83%80%E3%82%A4%E3%82%B9%E4%BA%A4%E6%8F%9B%E5%BC%8F%E7%B2%BE%E5%AF%86%E5%9C%A7%E7%9D%80%E3%83%9A%E3%83%B3%E3%83%81-1",
+    "works_with": [
+     "medium/large open-barrel terminals"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.nejisaurus.engineer.jp/product-page/pad-13-%E3%83%80%E3%82%A4%E3%82%B9%E4%BA%A4%E6%8F%9B%E5%BC%8F%E7%B2%BE%E5%AF%86%E5%9C%A7%E7%9D%80%E3%83%9A%E3%83%B3%E3%83%81-1 (Japanese product page) states: die widths 2.5/2.8/3.1/3.4/3.7 mm; length 205 mm; weight 256 g, read 2026-12-19",
+    "specs": {
+     "mass_g": {
+      "value": 256,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "engineer-pad-20",
+    "title": "Engineer PAD-20 die-exchange ratchet crimper for bare (uninsulated) terminals 1.25-8.0 mm2",
+    "category": "crimp_tool",
+    "manufacturer": "Engineer Inc.",
+    "mpn": "PAD-20",
+    "product_url": "https://www.nejisaurus.engineer.jp/product-page/pad-20-%E3%83%80%E3%82%A4%E3%82%B9%E4%BA%A4%E6%8F%9B%E5%BC%8F%E3%83%A9%E3%83%81%E3%82%A7%E3%83%83%E3%83%88%E3%82%AF%E3%83%AA%E3%83%B3%E3%83%91%E3%83%BC-1",
+    "works_with": [
+     "uninsulated ring/spade terminals"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.nejisaurus.engineer.jp/product-page/pad-20-%E3%83%80%E3%82%A4%E3%82%B9%E4%BA%A4%E6%8F%9B%E5%BC%8F%E3%83%A9%E3%83%81%E3%82%A7%E3%83%83%E3%83%88%E3%82%AF%E3%83%AA%E3%83%B3%E3%83%91%E3%83%BC-1 (Japanese product page) states: applicable bare terminals 1.25, 2.0, 5.5, 8.0 mm2; length 215 mm; weight 529 g, read 2026-12-19",
+    "specs": {
+     "wire_min_mm2": {
+      "value": 1.25,
+      "unit": "mm2"
+     },
+     "wire_max_mm2": {
+      "value": 8.0,
+      "unit": "mm2"
+     },
+     "mass_g": {
+      "value": 529,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "engineer-pad-21",
+    "title": "Engineer PAD-21 die-exchange ratchet crimper for insulated terminals 1.25-5.5 mm2",
+    "category": "crimp_tool",
+    "manufacturer": "Engineer Inc.",
+    "mpn": "PAD-21",
+    "product_url": "https://www.nejisaurus.engineer.jp/product-page/pad-21-%E3%83%80%E3%82%A4%E3%82%B9%E4%BA%A4%E6%8F%9B%E5%BC%8F%E3%83%A9%E3%83%81%E3%82%A7%E3%83%83%E3%83%88%E3%82%AF%E3%83%AA%E3%83%B3%E3%83%91%E3%83%BC-1",
+    "works_with": [
+     "insulated ring/spade terminals"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.nejisaurus.engineer.jp/product-page/pad-21-%E3%83%80%E3%82%A4%E3%82%B9%E4%BA%A4%E6%8F%9B%E5%BC%8F%E3%83%A9%E3%83%81%E3%82%A7%E3%83%83%E3%83%88%E3%82%AF%E3%83%AA%E3%83%B3%E3%83%91%E3%83%BC-1 (Japanese product page) states: applicable insulated terminals 1.25, 2.0, 5.5 mm2; length 215 mm; weight 538 g, read 2026-12-19",
+    "specs": {
+     "wire_min_mm2": {
+      "value": 1.25,
+      "unit": "mm2"
+     },
+     "wire_max_mm2": {
+      "value": 5.5,
+      "unit": "mm2"
+     },
+     "mass_g": {
+      "value": 538,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "engineer-pad-22",
+    "title": "Engineer PAD-22 die-exchange ratchet crimper for open-barrel terminals AWG 24-10",
+    "category": "crimp_tool",
+    "manufacturer": "Engineer Inc.",
+    "mpn": "PAD-22",
+    "product_url": "https://www.nejisaurus.engineer.jp/product-page/pad-22-%E3%83%80%E3%82%A4%E3%82%B9%E4%BA%A4%E6%8F%9B%E5%BC%8F%E3%83%A9%E3%83%81%E3%82%A7%E3%83%83%E3%83%88%E3%82%AF%E3%83%AA%E3%83%B3%E3%83%91%E3%83%BC-1",
+    "works_with": [
+     "open-barrel terminals"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.nejisaurus.engineer.jp/product-page/pad-22-%E3%83%80%E3%82%A4%E3%82%B9%E4%BA%A4%E6%8F%9B%E5%BC%8F%E3%83%A9%E3%83%81%E3%82%A7%E3%83%83%E3%83%88%E3%82%AF%E3%83%AA%E3%83%B3%E3%83%91%E3%83%BC-1 (Japanese product page) states: applicable open-barrel terminals AWG24-10; length 215 mm; weight 536 g, read 2026-12-19",
+    "specs": {
+     "wire_min_awg": {
+      "value": 10,
+      "unit": "AWG"
+     },
+     "wire_max_awg": {
+      "value": 24,
+      "unit": "AWG"
+     },
+     "mass_g": {
+      "value": 536,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "engineer-pa-06",
+    "title": "Engineer PA-06 precision wire stripper, solid AWG 28-16 / stranded AWG 30-18",
+    "category": "wire_stripper",
+    "manufacturer": "Engineer Inc.",
+    "mpn": "PA-06",
+    "product_url": "https://www.nejisaurus.engineer.jp/product-page/pa-06-%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC%E3%82%B9%E3%83%88%E3%83%AA%E3%83%83%E3%83%91%E3%83%BC-1",
+    "works_with": [
+     "solid wire AWG 28-16",
+     "stranded wire AWG 30-18"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.nejisaurus.engineer.jp/product-page/pa-06-%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC%E3%82%B9%E3%83%88%E3%83%AA%E3%83%83%E3%83%91%E3%83%BC-1 (Japanese product page) states: sizes: solid AWG28-16, stranded AWG30-18; length 175 mm; weight 134 g, read 2026-12-19",
+    "specs": {
+     "wire_min_awg": {
+      "value": 16,
+      "unit": "AWG"
+     },
+     "wire_max_awg": {
+      "value": 30,
+      "unit": "AWG"
+     },
+     "mass_g": {
+      "value": 134,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "engineer-pa-07",
+    "title": "Engineer PA-07 wire stripper for thick wire, solid AWG 22-10 / stranded AWG 24-12",
+    "category": "wire_stripper",
+    "manufacturer": "Engineer Inc.",
+    "mpn": "PA-07",
+    "product_url": "https://www.nejisaurus.engineer.jp/product-page/pa-07-%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC%E3%82%B9%E3%83%88%E3%83%AA%E3%83%83%E3%83%91%E3%83%BC-1",
+    "works_with": [
+     "solid wire AWG 22-10",
+     "stranded wire AWG 24-12"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.nejisaurus.engineer.jp/product-page/pa-07-%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC%E3%82%B9%E3%83%88%E3%83%AA%E3%83%83%E3%83%91%E3%83%BC-1 (Japanese product page) states: sizes: solid AWG22-10, stranded AWG24-12; length 175 mm; weight 134 g, read 2026-12-19",
+    "specs": {
+     "wire_min_awg": {
+      "value": 10,
+      "unit": "AWG"
+     },
+     "wire_max_awg": {
+      "value": 24,
+      "unit": "AWG"
+     },
+     "mass_g": {
+      "value": 134,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "engineer-pa-14",
+    "title": "Engineer PA-14 precision wire stripper for very fine wire, solid AWG 32-20 / stranded AWG 34-22",
+    "category": "wire_stripper",
+    "manufacturer": "Engineer Inc.",
+    "mpn": "PA-14",
+    "product_url": "https://www.nejisaurus.engineer.jp/product-page/pa-14-%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC%E3%82%B9%E3%83%88%E3%83%AA%E3%83%83%E3%83%91%E3%83%BC-1",
+    "works_with": [
+     "solid wire AWG 32-20",
+     "stranded wire AWG 34-22"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.nejisaurus.engineer.jp/product-page/pa-14-%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC%E3%82%B9%E3%83%88%E3%83%AA%E3%83%83%E3%83%91%E3%83%BC-1 (Japanese product page) states: sizes: solid AWG32-20, stranded AWG34-22; length 175 mm; weight 134 g, read 2026-12-19",
+    "specs": {
+     "wire_min_awg": {
+      "value": 20,
+      "unit": "AWG"
+     },
+     "wire_max_awg": {
+      "value": 34,
+      "unit": "AWG"
+     },
+     "mass_g": {
+      "value": 134,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "engineer-paw-12",
+    "title": "Engineer PAW-12 precision wire stripper ST, 0.2-2.0 sq",
+    "category": "wire_stripper",
+    "manufacturer": "Engineer Inc.",
+    "mpn": "PAW-12",
+    "product_url": "https://www.nejisaurus.engineer.jp/product-page/paw-12-%E7%B2%BE%E5%AF%86%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC%E3%82%B9%E3%83%88%E3%83%AA%E3%83%83%E3%83%91%E3%83%BCst",
+    "works_with": [
+     "metric wire 0.2-2.0 mm2"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.nejisaurus.engineer.jp/product-page/paw-12-%E7%B2%BE%E5%AF%86%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC%E3%82%B9%E3%83%88%E3%83%AA%E3%83%83%E3%83%91%E3%83%BCst (Japanese product page) states: sizes 0.2, 0.3, 0.5, 0.75, 1.25, 2.0 SQ; length 161 mm; weight 109 g, read 2026-12-19",
+    "specs": {
+     "wire_min_mm2": {
+      "value": 0.2,
+      "unit": "mm2"
+     },
+     "wire_max_mm2": {
+      "value": 2.0,
+      "unit": "mm2"
+     },
+     "mass_g": {
+      "value": 109,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "engineer-paw-13",
+    "title": "Engineer PAW-13 precision wire stripper ST, AWG 36-22",
+    "category": "wire_stripper",
+    "manufacturer": "Engineer Inc.",
+    "mpn": "PAW-13",
+    "product_url": "https://www.nejisaurus.engineer.jp/product-page/paw-13-%E7%B2%BE%E5%AF%86%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC%E3%82%B9%E3%83%88%E3%83%AA%E3%83%83%E3%83%91%E3%83%BCst",
+    "works_with": [
+     "wire AWG 36-22"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.nejisaurus.engineer.jp/product-page/paw-13-%E7%B2%BE%E5%AF%86%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC%E3%82%B9%E3%83%88%E3%83%AA%E3%83%83%E3%83%91%E3%83%BCst (Japanese product page) states: sizes AWG36-22; length 161 mm; weight 109 g, read 2026-12-19",
+    "specs": {
+     "wire_min_awg": {
+      "value": 22,
+      "unit": "AWG"
+     },
+     "wire_max_awg": {
+      "value": 36,
+      "unit": "AWG"
+     },
+     "mass_g": {
+      "value": 109,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "engineer-paw-14",
+    "title": "Engineer PAW-14 precision wire stripper ST, AWG 30-18",
+    "category": "wire_stripper",
+    "manufacturer": "Engineer Inc.",
+    "mpn": "PAW-14",
+    "product_url": "https://www.nejisaurus.engineer.jp/product-page/paw-14-%E7%B2%BE%E5%AF%86%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC%E3%82%B9%E3%83%88%E3%83%AA%E3%83%83%E3%83%91%E3%83%BCst",
+    "works_with": [
+     "wire AWG 30-18"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.nejisaurus.engineer.jp/product-page/paw-14-%E7%B2%BE%E5%AF%86%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC%E3%82%B9%E3%83%88%E3%83%AA%E3%83%83%E3%83%91%E3%83%BCst (Japanese product page) states: sizes AWG30-18; length 161 mm; weight 109 g, read 2026-12-19",
+    "specs": {
+     "wire_min_awg": {
+      "value": 18,
+      "unit": "AWG"
+     },
+     "wire_max_awg": {
+      "value": 30,
+      "unit": "AWG"
+     },
+     "mass_g": {
+      "value": 109,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "engineer-paw-15",
+    "title": "Engineer PAW-15 precision wire stripper ST, AWG 24-12",
+    "category": "wire_stripper",
+    "manufacturer": "Engineer Inc.",
+    "mpn": "PAW-15",
+    "product_url": "https://www.nejisaurus.engineer.jp/product-page/paw-15-%E7%B2%BE%E5%AF%86%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC%E3%82%B9%E3%83%88%E3%83%AA%E3%83%83%E3%83%91%E3%83%BCst",
+    "works_with": [
+     "wire AWG 24-12"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.nejisaurus.engineer.jp/product-page/paw-15-%E7%B2%BE%E5%AF%86%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC%E3%82%B9%E3%83%88%E3%83%AA%E3%83%83%E3%83%91%E3%83%BCst (Japanese product page) states: sizes AWG24-12; length 161 mm; weight 109 g, read 2026-12-19",
+    "specs": {
+     "wire_min_awg": {
+      "value": 12,
+      "unit": "AWG"
+     },
+     "wire_max_awg": {
+      "value": 24,
+      "unit": "AWG"
+     },
+     "mass_g": {
+      "value": 109,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "engineer-paw-23",
+    "title": "Engineer PAW-23 precision wire stripper EZ, AWG 36-22",
+    "category": "wire_stripper",
+    "manufacturer": "Engineer Inc.",
+    "mpn": "PAW-23",
+    "product_url": "https://www.nejisaurus.engineer.jp/product-page/paw-23-%E7%B2%BE%E5%AF%86%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC%E3%82%B9%E3%83%88%E3%83%AA%E3%83%83%E3%83%91%E3%83%BCez",
+    "works_with": [
+     "wire AWG 36-22"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.nejisaurus.engineer.jp/product-page/paw-23-%E7%B2%BE%E5%AF%86%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC%E3%82%B9%E3%83%88%E3%83%AA%E3%83%83%E3%83%91%E3%83%BCez (Japanese product page) states: sizes AWG36-22; length 161 mm; weight 109 g, read 2026-12-19",
+    "specs": {
+     "wire_min_awg": {
+      "value": 22,
+      "unit": "AWG"
+     },
+     "wire_max_awg": {
+      "value": 36,
+      "unit": "AWG"
+     },
+     "mass_g": {
+      "value": 109,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "engineer-paw-24",
+    "title": "Engineer PAW-24 precision wire stripper EZ, AWG 30-18",
+    "category": "wire_stripper",
+    "manufacturer": "Engineer Inc.",
+    "mpn": "PAW-24",
+    "product_url": "https://www.nejisaurus.engineer.jp/product-page/paw-24-%E7%B2%BE%E5%AF%86%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC%E3%82%B9%E3%83%88%E3%83%AA%E3%83%83%E3%83%91%E3%83%BCez",
+    "works_with": [
+     "wire AWG 30-18"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.nejisaurus.engineer.jp/product-page/paw-24-%E7%B2%BE%E5%AF%86%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC%E3%82%B9%E3%83%88%E3%83%AA%E3%83%83%E3%83%91%E3%83%BCez (Japanese product page) states: sizes AWG30-18; length 161 mm; weight 109 g, read 2026-12-19",
+    "specs": {
+     "wire_min_awg": {
+      "value": 18,
+      "unit": "AWG"
+     },
+     "wire_max_awg": {
+      "value": 30,
+      "unit": "AWG"
+     },
+     "mass_g": {
+      "value": 109,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "hozan-p-706",
+    "title": "HOZAN P-706 crimping tool for open-barrel terminals and contacts, AWG 28-14",
+    "category": "crimp_tool",
+    "manufacturer": "HOZAN Co., Ltd.",
+    "mpn": "P-706",
+    "product_url": "https://www.hozan.co.jp/E/catalog/Crimpers/P-706.html",
+    "works_with": [
+     "open-barrel terminals",
+     "contact pins"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.hozan.co.jp/E/catalog/Crimpers/P-706.html states: For open barrel terminals / contacts; wire sizes AWG#28 to #14; weight 200 g, read 2026-12-19",
+    "specs": {
+     "wire_min_awg": {
+      "value": 14,
+      "unit": "AWG"
+     },
+     "wire_max_awg": {
+      "value": 28,
+      "unit": "AWG"
+     },
+     "mass_g": {
+      "value": 200,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "hozan-p-707",
+    "title": "HOZAN P-707 crimping tool for open-barrel terminals and contacts (15 dies), AWG 30-14",
+    "category": "crimp_tool",
+    "manufacturer": "HOZAN Co., Ltd.",
+    "mpn": "P-707",
+    "product_url": "https://www.hozan.co.jp/E/catalog/Crimpers/P-707.html",
+    "works_with": [
+     "open-barrel terminals",
+     "contact pins"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.hozan.co.jp/E/catalog/Crimpers/P-707.html states: For open barrel terminals / contacts; wire sizes AWG#30 to #14; weight 320 g, read 2026-12-19",
+    "specs": {
+     "wire_min_awg": {
+      "value": 14,
+      "unit": "AWG"
+     },
+     "wire_max_awg": {
+      "value": 30,
+      "unit": "AWG"
+     },
+     "mass_g": {
+      "value": 320,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "hozan-p-743",
+    "title": "HOZAN P-743 ratchet crimping tool for insulated terminals and connectors",
+    "category": "crimp_tool",
+    "manufacturer": "HOZAN Co., Ltd.",
+    "mpn": "P-743",
+    "product_url": "https://www.hozan.co.jp/E/catalog/Crimpers/P-743.html",
+    "works_with": [
+     "insulated terminals",
+     "JST insulated terminals",
+     "Fuji Terminal insulated terminals"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.hozan.co.jp/E/catalog/Crimpers/P-743.html states: For insulated terminals and connectors; compatible wire sizes 24-22 to 16-14 AWG (0.2 to 2.63 mm2); weight 365 g, read 2026-12-19",
+    "specs": {
+     "wire_min_awg": {
+      "value": 14,
+      "unit": "AWG"
+     },
+     "wire_max_awg": {
+      "value": 24,
+      "unit": "AWG"
+     },
+     "wire_min_mm2": {
+      "value": 0.2,
+      "unit": "mm2"
+     },
+     "wire_max_mm2": {
+      "value": 2.63,
+      "unit": "mm2"
+     },
+     "mass_g": {
+      "value": 365,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "hozan-p-747",
+    "title": "HOZAN P-747 ratchet crimping tool for insulated and uninsulated terminals and connectors",
+    "category": "crimp_tool",
+    "manufacturer": "HOZAN Co., Ltd.",
+    "mpn": "P-747",
+    "product_url": "https://www.hozan.co.jp/E/catalog/Crimpers/P-747.html",
+    "works_with": [
+     "insulated terminals 0.3-2",
+     "uninsulated terminals 1.25-2"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.hozan.co.jp/E/catalog/Crimpers/P-747.html states: nominal sizes uninsulated 1.25/2, insulated 0.3/0.5, 1.25, 2; OAL 225 mm; weight 349 g, read 2026-12-19",
+    "specs": {
+     "mass_g": {
+      "value": 349,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "hozan-p-969",
+    "title": "HOZAN P-969 precision wire stripper / cutter (ESD-safe)",
+    "category": "wire_stripper",
+    "manufacturer": "HOZAN Co., Ltd.",
+    "mpn": "P-969",
+    "product_url": "https://www.hozan.co.jp/E/catalog/Crimpers/P-969.html",
+    "works_with": [
+     "fine wire",
+     "flat cable"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.hozan.co.jp/E/catalog/Crimpers/P-969.html states: cutting capacity copper stranded wire 2.0 mm2, flat cable AWG #28 x 20 cores; OAL 163 mm; weight 80 g, read 2026-12-19",
+    "specs": {
+     "mass_g": {
+      "value": 80,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "klein-11055",
+    "title": "Klein Tools 11055 Klein-Kurve solid and stranded copper wire stripper and cutter",
+    "category": "wire_stripper",
+    "manufacturer": "Klein Tools",
+    "mpn": "11055",
+    "product_url": "https://www.kleintools.com/catalog/combination-cutting-tools/solid-and-stranded-copper-wire-stripper-and-cutter",
+    "works_with": [
+     "solid copper 10-18 AWG",
+     "stranded copper 12-20 AWG"
+    ],
+    "source_kind": "datasheet",
+    "source_ref": "https://data.kleintools.com/sites/all/product_assets/documents/brochures/klein/kleintools_datasheet_11055.pdf (Klein Tools datasheet) states: 10-18 AWG solid, 12-20 AWG stranded; weight 153 g (5.4 oz), read 2026-12-19",
+    "specs": {
+     "wire_min_awg": {
+      "value": 10,
+      "unit": "AWG"
+     },
+     "wire_max_awg": {
+      "value": 20,
+      "unit": "AWG"
+     },
+     "mass_g": {
+      "value": 153,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "klein-11057",
+    "title": "Klein Tools 11057 Klein-Kurve wire stripper and cutter, 20-30 AWG solid",
+    "category": "wire_stripper",
+    "manufacturer": "Klein Tools",
+    "mpn": "11057",
+    "works_with": [
+     "solid wire 20-30 AWG",
+     "stranded wire 22-32 AWG"
+    ],
+    "source_kind": "datasheet",
+    "source_ref": "https://data.kleintools.com/sites/all/product_assets/documents/brochures/klein/kleintools_datasheet_11057.pdf (Klein Tools datasheet) states: 20-30 AWG solid, 22-32 AWG stranded; weight 145 g (5.1 oz), read 2026-12-19",
+    "specs": {
+     "wire_min_awg": {
+      "value": 20,
+      "unit": "AWG"
+     },
+     "wire_max_awg": {
+      "value": 32,
+      "unit": "AWG"
+     },
+     "mass_g": {
+      "value": 145,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "klein-11054",
+    "title": "Klein Tools 11054 Klein-Kurve wire stripper/cutter with closing lock, 8-16 AWG solid",
+    "category": "wire_stripper",
+    "manufacturer": "Klein Tools",
+    "mpn": "11054",
+    "works_with": [
+     "solid wire 8-16 AWG",
+     "stranded wire 10-18 AWG"
+    ],
+    "source_kind": "datasheet",
+    "source_ref": "https://data.kleintools.com/sites/all/product_assets/documents/brochures/klein/kleintools_datasheet_11054.pdf (Klein Tools datasheet) states: 8-16 AWG solid, 10-18 AWG stranded; weight 153 g (5.4 oz), read 2026-12-19",
+    "specs": {
+     "wire_min_awg": {
+      "value": 8,
+      "unit": "AWG"
+     },
+     "wire_max_awg": {
+      "value": 18,
+      "unit": "AWG"
+     },
+     "mass_g": {
+      "value": 153,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "klein-11046",
+    "title": "Klein Tools 11046 wire stripper/cutter for 16-26 AWG stranded wire",
+    "category": "wire_stripper",
+    "manufacturer": "Klein Tools",
+    "mpn": "11046",
+    "works_with": [
+     "stranded wire 16-26 AWG"
+    ],
+    "source_kind": "datasheet",
+    "source_ref": "https://data.kleintools.com/sites/all/product_assets/documents/brochures/klein/kleintools_datasheet_11046.pdf (Klein Tools datasheet) states: 16-26 AWG stranded; weight 122 g (4.3 oz), read 2026-12-19",
+    "specs": {
+     "wire_min_awg": {
+      "value": 16,
+      "unit": "AWG"
+     },
+     "wire_max_awg": {
+      "value": 26,
+      "unit": "AWG"
+     },
+     "mass_g": {
+      "value": 122,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "klein-11047",
+    "title": "Klein Tools 11047 wire stripper/cutter for 22-30 AWG solid wire",
+    "category": "wire_stripper",
+    "manufacturer": "Klein Tools",
+    "mpn": "11047",
+    "works_with": [
+     "solid wire 22-30 AWG"
+    ],
+    "source_kind": "datasheet",
+    "source_ref": "https://data.kleintools.com/sites/all/product_assets/documents/brochures/klein/kleintools_datasheet_11047.pdf (Klein Tools datasheet) states: 22-30 AWG solid; weight 122 g (4.3 oz), read 2026-12-19",
+    "specs": {
+     "wire_min_awg": {
+      "value": 22,
+      "unit": "AWG"
+     },
+     "wire_max_awg": {
+      "value": 30,
+      "unit": "AWG"
+     },
+     "mass_g": {
+      "value": 122,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "klein-11061",
+    "title": "Klein Tools 11061 self-adjusting wire stripper/cutter",
+    "category": "wire_stripper",
+    "manufacturer": "Klein Tools",
+    "mpn": "11061",
+    "works_with": [
+     "solid wire 10-20 AWG",
+     "stranded wire 12-22 AWG",
+     "NM-B 12/2 and 14/2"
+    ],
+    "source_kind": "datasheet",
+    "source_ref": "https://data.kleintools.com/sites/all/product_assets/documents/brochures/klein/kleintools_datasheet_11061.pdf (Klein Tools datasheet) states: 10-20 AWG solid, 12-22 AWG stranded; weight 357 g (12.6 oz), read 2026-12-19",
+    "specs": {
+     "wire_min_awg": {
+      "value": 10,
+      "unit": "AWG"
+     },
+     "wire_max_awg": {
+      "value": 22,
+      "unit": "AWG"
+     },
+     "mass_g": {
+      "value": 357,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "klein-11063w",
+    "title": "Klein Tools 11063W Katapult automatic wire stripper/cutter",
+    "category": "wire_stripper",
+    "manufacturer": "Klein Tools",
+    "mpn": "11063W",
+    "works_with": [
+     "solid wire 8-20 AWG",
+     "stranded wire 10-22 AWG"
+    ],
+    "source_kind": "datasheet",
+    "source_ref": "https://data.kleintools.com/sites/all/product_assets/documents/brochures/klein/kleintools_datasheet_11063w.pdf (Klein Tools datasheet) states: 8-20 AWG solid, 10-22 AWG stranded; weight 340 g (12 oz), read 2026-12-19",
+    "specs": {
+     "wire_min_awg": {
+      "value": 8,
+      "unit": "AWG"
+     },
+     "wire_max_awg": {
+      "value": 22,
+      "unit": "AWG"
+     },
+     "mass_g": {
+      "value": 340,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "klein-k12035",
+    "title": "Klein Tools K12035 Klein-Kurve heavy-duty wire stripper/cutter, 8-20 AWG",
+    "category": "wire_stripper",
+    "manufacturer": "Klein Tools",
+    "mpn": "K12035",
+    "works_with": [
+     "solid wire 8-18 AWG",
+     "stranded wire 10-20 AWG"
+    ],
+    "source_kind": "datasheet",
+    "source_ref": "https://data.kleintools.com/sites/all/product_assets/documents/brochures/klein/kleintools_datasheet_k12035.pdf (Klein Tools datasheet) states: 8-18 AWG solid, 10-20 AWG stranded; weight 272 g (9.6 oz), read 2026-12-19",
+    "specs": {
+     "wire_min_awg": {
+      "value": 8,
+      "unit": "AWG"
+     },
+     "wire_max_awg": {
+      "value": 20,
+      "unit": "AWG"
+     },
+     "mass_g": {
+      "value": 272,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "klein-1019",
+    "title": "Klein Tools 1019 Klein-Kurve wire stripper/crimper/cutter multi tool",
+    "category": "wire_stripper",
+    "manufacturer": "Klein Tools",
+    "mpn": "1019",
+    "works_with": [
+     "solid wire 10-26 AWG",
+     "stranded wire 12-28 AWG",
+     "insulated/non-insulated terminals 10-22 AWG"
+    ],
+    "source_kind": "datasheet",
+    "source_ref": "https://data.kleintools.com/sites/all/product_assets/documents/brochures/klein/kleintools_datasheet_1019.pdf (Klein Tools datasheet) states: 10-26 AWG solid, 12-28 AWG stranded; crimps 10-22 AWG insulated and non-insulated terminals; weight 153 g (5.4 oz), read 2026-12-19",
+    "specs": {
+     "wire_min_awg": {
+      "value": 10,
+      "unit": "AWG"
+     },
+     "wire_max_awg": {
+      "value": 28,
+      "unit": "AWG"
+     },
+     "mass_g": {
+      "value": 153,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "klein-3005cr",
+    "title": "Klein Tools 3005CR ratcheting crimper for insulated terminals, 10-22 AWG",
+    "category": "crimp_tool",
+    "manufacturer": "Klein Tools",
+    "mpn": "3005CR",
+    "works_with": [
+     "insulated terminals 22-16 / 16-14 / 12-10 AWG"
+    ],
+    "source_kind": "datasheet",
+    "source_ref": "https://data.kleintools.com/sites/all/product_assets/documents/brochures/klein/kleintools_datasheet_3005cr.pdf (Klein Tools datasheet) states: 10-22 AWG insulated terminals (22-16, 16-14, 12-10 AWG); weight 0.6 kg, read 2026-12-19",
+    "specs": {
+     "wire_min_awg": {
+      "value": 10,
+      "unit": "AWG"
+     },
+     "wire_max_awg": {
+      "value": 22,
+      "unit": "AWG"
+     },
+     "mass_g": {
+      "value": 600,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "klein-t1710",
+    "title": "Klein Tools T1710 compound-action ratcheting crimper for insulated terminals, 10-22 AWG",
+    "category": "crimp_tool",
+    "manufacturer": "Klein Tools",
+    "mpn": "T1710",
+    "works_with": [
+     "insulated terminals 10-22 AWG"
+    ],
+    "source_kind": "datasheet",
+    "source_ref": "https://data.kleintools.com/sites/all/product_assets/documents/brochures/klein/kleintools_datasheet_t1710.pdf (Klein Tools datasheet) states: 10-22 AWG insulated terminals; weight 0.5 kg, read 2026-12-19",
+    "specs": {
+     "wire_min_awg": {
+      "value": 10,
+      "unit": "AWG"
+     },
+     "wire_max_awg": {
+      "value": 22,
+      "unit": "AWG"
+     },
+     "mass_g": {
+      "value": 500,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "klein-1006",
+    "title": "Klein Tools 1006 crimping and cutting tool for non-insulated terminals, 10-22 AWG",
+    "category": "crimp_tool",
+    "manufacturer": "Klein Tools",
+    "mpn": "1006",
+    "works_with": [
+     "non-insulated terminals 10-22 AWG"
+    ],
+    "source_kind": "datasheet",
+    "source_ref": "https://data.kleintools.com/sites/all/product_assets/documents/brochures/klein/kleintools_datasheet_1006.pdf (Klein Tools datasheet) states: 10-22 AWG non-insulated terminals; weight 386 g (13.6 oz), read 2026-12-19",
+    "specs": {
+     "wire_min_awg": {
+      "value": 10,
+      "unit": "AWG"
+     },
+     "wire_max_awg": {
+      "value": 22,
+      "unit": "AWG"
+     },
+     "mass_g": {
+      "value": 386,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "jokari-super-4-plus",
+    "title": "JOKARI Super 4 Plus automatic wire stripper, 0.2-6.0 mm2 (AWG 24-10)",
+    "category": "wire_stripper",
+    "manufacturer": "JOKARI",
+    "mpn": "20050",
+    "product_url": "https://jokari.de/en/products/detail/automatic-wire-stripper-super-4-plus",
+    "works_with": [
+     "PVC-insulated solid and flexible conductors",
+     "NYM-J single cores",
+     "H07V-K"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://jokari.de/en/products/detail/automatic-wire-stripper-super-4-plus states: solid and flexible conductors with PVC insulation from 0.2 to 6.0 mm2; Wires from 0,2 - 6,0 mm2 | AWG 24 - 10; side cutter up to 2.5 mm2; length stop 6-15 mm; net weight in grams 93, read 2026-12-19",
+    "specs": {
+     "wire_min_awg": {
+      "value": 10,
+      "unit": "AWG"
+     },
+     "wire_max_awg": {
+      "value": 24,
+      "unit": "AWG"
+     },
+     "wire_min_mm2": {
+      "value": 0.2,
+      "unit": "mm2"
+     },
+     "wire_max_mm2": {
+      "value": 6.0,
+      "unit": "mm2"
+     },
+     "mass_g": {
+      "value": 93,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "jokari-secura-2k",
+    "title": "JOKARI SECURA 2K automatic wire stripper, 0.2-6.0 mm2 (AWG 24-10)",
+    "category": "wire_stripper",
+    "manufacturer": "JOKARI",
+    "mpn": "20100",
+    "product_url": "https://jokari.de/en/products/detail/wire-stripper-secura-2k",
+    "works_with": [
+     "PVC and PUR insulated conductors",
+     "H07V-K",
+     "X07V-K"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://jokari.de/en/products/detail/wire-stripper-secura-2k states: Automatic Wire Stripper for wires from 0,2 - 6,0 mm2 | AWG 24 - 10; side cutters up to 2.5 mm2; length stop 6-18 mm; net weight in grams 156, read 2026-12-19",
+    "specs": {
+     "wire_min_awg": {
+      "value": 10,
+      "unit": "AWG"
+     },
+     "wire_max_awg": {
+      "value": 24,
+      "unit": "AWG"
+     },
+     "wire_min_mm2": {
+      "value": 0.2,
+      "unit": "mm2"
+     },
+     "wire_max_mm2": {
+      "value": 6.0,
+      "unit": "mm2"
+     },
+     "mass_g": {
+      "value": 156,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "wago-206-1204",
+    "title": "WAGO Variocrimp 4 crimping tool for insulated and uninsulated ferrules, 0.25-4.0 mm2",
+    "category": "crimp_tool",
+    "manufacturer": "WAGO",
+    "mpn": "206-1204",
+    "product_url": "https://www.wago.com/global/tools/variocrimp-4-crimping-tool/p/206-1204",
+    "works_with": [
+     "insulated wire ferrules",
+     "uninsulated wire ferrules"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.wago.com/global/tools/variocrimp-4-crimping-tool/p/206-1204 states: Item no. 206-1204, Variocrimp 4 crimping tool; for insulated and uninsulated ferrules; Crimping range: 0.25 to 4.0 mm2, read 2026-12-19",
+    "specs": {
+     "wire_min_mm2": {
+      "value": 0.25,
+      "unit": "mm2"
+     },
+     "wire_max_mm2": {
+      "value": 4.0,
+      "unit": "mm2"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "wago-206-1216",
+    "title": "WAGO Variocrimp 16 crimping tool for insulated and uninsulated ferrules, 6, 10 and 16 mm2",
+    "category": "crimp_tool",
+    "manufacturer": "WAGO",
+    "mpn": "206-1216",
+    "product_url": "https://www.wago.com/global/tools/variocrimp-16-crimping-tool/p/206-1216",
+    "works_with": [
+     "insulated wire ferrules",
+     "uninsulated wire ferrules"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.wago.com/global/tools/variocrimp-16-crimping-tool/p/206-1216 states: Item no. 206-1216, Variocrimp 16 crimping tool; for insulated and uninsulated ferrules; Crimping range: 6, 10 and 16 mm2, read 2026-12-19",
+    "specs": {
+     "wire_min_mm2": {
+      "value": 6,
+      "unit": "mm2"
+     },
+     "wire_max_mm2": {
+      "value": 16,
+      "unit": "mm2"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "hakko-fx-971",
+    "title": "HAKKO FX-971 100 W soldering station, 50-450 C",
+    "category": "soldering",
+    "manufacturer": "HAKKO Corporation",
+    "mpn": "FX-971",
+    "product_url": "https://www.hakko.com/english/products/hakko_fx971.html",
+    "works_with": [
+     "HAKKO T39 tips",
+     "soldering",
+     "rework"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.hakko.com/english/products/hakko_fx971_spec.html - spec table: power consumption 100 W; temperature range 50 to 450 C; stability +-3 C; station output AC 24 V; station weight 1.2 kg; iron 95 W (24 V), 31 g with T39-D24 tip; read 2026-12-19",
+    "specs": {
+     "max_power_w": {
+      "value": 100,
+      "unit": "W"
+     },
+     "mass_g": {
+      "value": 1200,
+      "unit": "g"
+     }
+    },
+    "notes": "Station mass 1.2 kg; iron 31 g with T39-D24 tip."
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "hakko-fx-951",
+    "title": "HAKKO FX-951 75 W soldering station, 200-450 C",
+    "category": "soldering",
+    "manufacturer": "HAKKO Corporation",
+    "mpn": "FX-951",
+    "product_url": "https://www.hakko.com/english/products/hakko_fx951.html",
+    "works_with": [
+     "HAKKO T12 tips",
+     "soldering"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.hakko.com/english/products/hakko_fx951_spec.html - spec table: power consumption 75 W; temperature range 200 to 450 C; stability +-5 C; output AC 24 V; station 1.2 kg; iron 70 W (24 V), 30 g with T12-D24; product page notes the model is discontinued and replaced by an upgraded model; read 2026-12-19",
+    "specs": {
+     "max_power_w": {
+      "value": 75,
+      "unit": "W"
+     },
+     "mass_g": {
+      "value": 1200,
+      "unit": "g"
+     }
+    },
+    "notes": "Discontinued per HAKKO page (replaced by upgraded model). Iron 30 g with T12-D24 tip."
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "hakko-fx-600",
+    "title": "HAKKO FX-600 50 W soldering iron with built-in temperature control, 200-500 C",
+    "category": "soldering",
+    "manufacturer": "HAKKO Corporation",
+    "mpn": "FX-600",
+    "product_url": "https://www.hakko.com/english/products/hakko_fx600.html",
+    "works_with": [
+     "HAKKO T18 tips",
+     "soldering"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.hakko.com/english/products/hakko_fx600_spec.html - spec table: power consumption 50 W; temperature range 200 to 500 C; stability +-1 C at idle; weight 61 g with T18-B tip; read 2026-12-19",
+    "specs": {
+     "max_power_w": {
+      "value": 50,
+      "unit": "W"
+     },
+     "mass_g": {
+      "value": 61,
+      "unit": "g"
+     }
+    },
+    "notes": "Mass with T18-B tip, without cord."
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "hakko-fx-838",
+    "title": "HAKKO FX-838 150 W high heat capacity soldering station, 200-500 C",
+    "category": "soldering",
+    "manufacturer": "HAKKO Corporation",
+    "mpn": "FX-838",
+    "product_url": "https://www.hakko.com/english/products/hakko_fx838.html",
+    "works_with": [
+     "HAKKO T20 tips",
+     "soldering",
+     "high thermal mass joints"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.hakko.com/english/products/hakko_fx838_spec.html - spec table: power consumption 158 W; temperature range 200 to 500 C; stability +-5 C; output AC 27 V; station 3.2 kg; iron 150 W (27 V), 31 g with T20-D24; read 2026-12-19",
+    "specs": {
+     "max_power_w": {
+      "value": 158,
+      "unit": "W"
+     },
+     "mass_g": {
+      "value": 3200,
+      "unit": "g"
+     }
+    },
+    "notes": "Station consumption 158 W, iron 150 W. Station mass 3.2 kg."
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "hakko-fx-100",
+    "title": "HAKKO FX-100 induction heating (IH) soldering station, 50 W RF output",
+    "category": "soldering",
+    "manufacturer": "HAKKO Corporation",
+    "mpn": "FX-100",
+    "product_url": "https://www.hakko.com/english/products/hakko_fx100.html",
+    "works_with": [
+     "HAKKO T31 tips",
+     "soldering"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.hakko.com/english/products/hakko_fx100_spec.html - spec table: power consumption 28 W (85 W); tip temperature fixed by series T31-01 450 C, T31-02 400 C, T31-03 350 C; stability +-1.1 C; output power 50 W at 13.56 MHz; station 3 kg; read 2026-12-19",
+    "specs": {
+     "max_power_w": {
+      "value": 85,
+      "unit": "W"
+     },
+     "mass_g": {
+      "value": 3000,
+      "unit": "g"
+     }
+    },
+    "notes": "Power consumption listed as 28 W (85 W); RF output 50 W. Tip temperature set by tip series (350/400/450 C)."
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "hakko-fx-801",
+    "title": "HAKKO FX-801 300 W high-power soldering station, 50-500 C",
+    "category": "soldering",
+    "manufacturer": "HAKKO Corporation",
+    "mpn": "FX-801",
+    "product_url": "https://www.hakko.com/english/products/hakko_fx801.html",
+    "works_with": [
+     "HAKKO T33 tips",
+     "soldering",
+     "heavy ground planes"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.hakko.com/english/products/hakko_fx801_spec.html - spec table: power consumption 300 W; temperature range 50 to 500 C; stability +-5 C; output AC 29 V; station 3.9 kg; iron 260 W (29 V), 50 g with T33-BC4; read 2026-12-19",
+    "specs": {
+     "max_power_w": {
+      "value": 300,
+      "unit": "W"
+     },
+     "mass_g": {
+      "value": 3900,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "hakko-fx-805",
+    "title": "HAKKO FX-805 460 W high-power soldering station, 50-500 C",
+    "category": "soldering",
+    "manufacturer": "HAKKO Corporation",
+    "mpn": "FX-805",
+    "product_url": "https://www.hakko.com/english/products/hakko_fx805.html",
+    "works_with": [
+     "HAKKO T37 tips",
+     "soldering",
+     "heavy ground planes"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.hakko.com/english/products/hakko_fx805_spec.html - spec table: power consumption 460 W; temperature range 50 to 500 C; stability +-5 C; output AC 30 V; station 3.9 kg; iron 390 W (30 V), 54 g with T37-D24; read 2026-12-19",
+    "specs": {
+     "max_power_w": {
+      "value": 460,
+      "unit": "W"
+     },
+     "mass_g": {
+      "value": 3900,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "hakko-fx-889",
+    "title": "HAKKO FX-889 135 W soldering station, 50-480 C",
+    "category": "soldering",
+    "manufacturer": "HAKKO Corporation",
+    "mpn": "FX-889",
+    "product_url": "https://www.hakko.com/english/products/hakko_fx889.html",
+    "works_with": [
+     "HAKKO T18 tips",
+     "soldering"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.hakko.com/english/products/hakko_fx889_spec.html - spec table: power consumption 135 W; temperature range 50 to 480 C; stability +-1 C (200-480 C); output AC 26 V; station 2.1 kg; iron 65 W (26 V), 46 g with T18-B; read 2026-12-19",
+    "specs": {
+     "max_power_w": {
+      "value": 135,
+      "unit": "W"
+     },
+     "mass_g": {
+      "value": 2100,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "hakko-fx-901",
+    "title": "HAKKO FX-901 cordless battery soldering iron (4 x AA)",
+    "category": "soldering",
+    "manufacturer": "HAKKO Corporation",
+    "mpn": "FX-901",
+    "product_url": "https://www.hakko.com/english/products/hakko_fx901.html",
+    "works_with": [
+     "HAKKO T11 tips",
+     "AA batteries",
+     "field soldering"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.hakko.com/english/products/hakko_fx901_spec.html - spec table: 4 x AA; power consumption alkaline 6 V (6 W), NiMH 4.8 V (5 W); continuous use 60 min alkaline / 120 min NiMH; weight 76 g without cap and battery; read 2026-12-19",
+    "specs": {
+     "max_power_w": {
+      "value": 6,
+      "unit": "W"
+     },
+     "max_voltage_v": {
+      "value": 6,
+      "unit": "V"
+     },
+     "mass_g": {
+      "value": 76,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "hakko-fr-301",
+    "title": "HAKKO FR-301 portable desoldering tool, 350-500 C",
+    "category": "soldering",
+    "manufacturer": "HAKKO Corporation",
+    "mpn": "FR-301",
+    "product_url": "https://www.hakko.com/english/products/hakko_fr301.html",
+    "works_with": [
+     "HAKKO N61 nozzles",
+     "through-hole desoldering"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.hakko.com/english/products/hakko_fr301_spec.html - spec table: power consumption 98 W (100 V) to 140 W (120 V); temperature range 350 to 500 C; vacuum 81 kPa; suction 11 L/min; weight 0.52 kg with N61-08 nozzle; read 2026-12-19",
+    "specs": {
+     "max_power_w": {
+      "value": 140,
+      "unit": "W"
+     },
+     "mass_g": {
+      "value": 520,
+      "unit": "g"
+     }
+    },
+    "notes": "Power depends on mains voltage: 98 W at 100 V to 140 W at 120 V."
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "hakko-fr-810b",
+    "title": "HAKKO FR-810B high-power hot air rework station, 50-600 C, 5-115 L/min",
+    "category": "soldering",
+    "manufacturer": "HAKKO Corporation",
+    "mpn": "FR-810B",
+    "product_url": "https://www.hakko.com/english/products/hakko_fr810b.html",
+    "works_with": [
+     "HAKKO N51 nozzles",
+     "SMD rework",
+     "BGA rework"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.hakko.com/english/products/hakko_fr810b_spec.html - spec table: power consumption 700 W (AC100 V) to 1,300 W (AC240 V); temperature 50 to 600 C; air flow 5 to 115 L/min; station 1.5 kg; handpiece 670-1,270 W, 180 g; read 2026-12-19",
+    "specs": {
+     "max_power_w": {
+      "value": 1300,
+      "unit": "W"
+     },
+     "mass_g": {
+      "value": 1500,
+      "unit": "g"
+     }
+    },
+    "notes": "Max power at AC240 V; 700 W at AC100 V. Airflow 5-115 L/min free flowing."
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "hakko-fr-811",
+    "title": "HAKKO FR-811 hot air rework station, 50-600 C, 5-115 L/min",
+    "category": "soldering",
+    "manufacturer": "HAKKO Corporation",
+    "mpn": "FR-811",
+    "product_url": "https://www.hakko.com/english/products/hakko_fr811.html",
+    "works_with": [
+     "SMD rework"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.hakko.com/english/products/hakko_fr811_spec.html - spec table: power consumption 700 W (AC100 V) to 1,300 W (AC240 V); temperature 50 to 600 C; air flow 001-100% (5 to 115 L/min); station 1.5 kg; handpiece 180 g; read 2026-12-19",
+    "specs": {
+     "max_power_w": {
+      "value": 1300,
+      "unit": "W"
+     },
+     "mass_g": {
+      "value": 1500,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "hakko-fr-830",
+    "title": "HAKKO FR-830 PCB preheater (bottom hot air), 150-300 C",
+    "category": "soldering",
+    "manufacturer": "HAKKO Corporation",
+    "mpn": "FR-830",
+    "product_url": "https://www.hakko.com/english/products/hakko_fr830.html",
+    "works_with": [
+     "PCB preheating",
+     "SMD rework"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.hakko.com/english/products/hakko_fr830_spec.html - spec table: power consumption 210 W (100 V) to 470 W (120 V); air flow 0.15 m3/min; temperature 150 to 300 C above outlet; weight 0.75 kg; read 2026-12-19",
+    "specs": {
+     "max_power_w": {
+      "value": 470,
+      "unit": "W"
+     },
+     "mass_g": {
+      "value": 750,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "hakko-fr-702",
+    "title": "HAKKO FR-702 rework system (soldering, desoldering and hot air), 1,030 W",
+    "category": "soldering",
+    "manufacturer": "HAKKO Corporation",
+    "mpn": "FR-702",
+    "product_url": "https://www.hakko.com/english/products/hakko_fr702.html",
+    "works_with": [
+     "HAKKO T18 tips",
+     "HAKKO N61 nozzles",
+     "SMD rework"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.hakko.com/english/products/hakko_fr702_spec.html - spec table: power consumption 1,030 W; station 9 kg; soldering 50-480 C; desoldering 330-450 C, 80 kPa, 15 L/min; hot air 50-600 C, 5-115 L/min, handpiece 670 W; read 2026-12-19",
+    "specs": {
+     "max_power_w": {
+      "value": 1030,
+      "unit": "W"
+     },
+     "mass_g": {
+      "value": 9000,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "weller-we-1010",
+    "title": "Weller WE 1010 digital 1-channel soldering station, 70 W iron, 100-450 C",
+    "category": "soldering",
+    "manufacturer": "Weller (Apex Tool Group)",
+    "mpn": "T0053298599",
+    "product_url": "https://www.weller-tools.com/au/gb/industrial-soldering/products/soldering-stations/we-1010",
+    "works_with": [
+     "Weller WEP 70 iron",
+     "Weller ET tips",
+     "soldering"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.weller-tools.com/au/gb/industrial-soldering/products/soldering-stations/we-1010 - item no. T0053298599; power 85 W; 70 W iron; temperature 100-450 C; accuracy +-5 C; stability +-6 C; voltage 230 V; weight 1.40 kg; read 2026-12-19",
+    "specs": {
+     "max_power_w": {
+      "value": 85,
+      "unit": "W"
+     },
+     "mass_g": {
+      "value": 1400,
+      "unit": "g"
+     }
+    },
+    "notes": "Station power 85 W, iron WEP 70 rated 70 W. 230 V AU/GB item."
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "jbc-cds",
+    "title": "JBC CDS precision soldering station (T210 handle, C210 cartridges), 90-450 C",
+    "category": "soldering",
+    "manufacturer": "JBC Soldering Tools",
+    "mpn": "CD-2SQF",
+    "product_url": "https://www.jbctools.com/cds-2-tool-nano-product-1580.html",
+    "works_with": [
+     "JBC T210 handle",
+     "JBC C210 cartridges",
+     "SMD soldering"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.jbctools.com/cds-2-tool-nano-product-1580.html (page title 'CDS - Precision Soldering Station') - refs CD-9SQF/CD-1SQF/CD-2SQF; peak power (tool) 40 W; 90 to 450 C; control unit 170x176x145 mm / 2.70 kg; read 2026-12-19",
+    "specs": {
+     "max_power_w": {
+      "value": 40,
+      "unit": "W"
+     },
+     "mass_g": {
+      "value": 2700,
+      "unit": "g"
+     }
+    },
+    "notes": "Peak tool power 40 W. Refs by mains: CD-9SQF 100 V, CD-1SQF 120 V, CD-2SQF 230 V."
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "jbc-cdb",
+    "title": "JBC CDB general-purpose soldering station (T245 handle, C245 cartridges), 90-450 C",
+    "category": "soldering",
+    "manufacturer": "JBC Soldering Tools",
+    "mpn": "CD-2BQF",
+    "product_url": "https://www.jbctools.com/cd-bq--product-1605.html",
+    "works_with": [
+     "JBC T245 handle",
+     "JBC C245 cartridges",
+     "soldering"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.jbctools.com/cd-bq--product-1605.html (page title 'CDB - Soldering Station') - nominal power 175 W; peak power (tool) 130 W; 90 - 450 C; control unit 170x176x145 mm / 2.74 kg; read 2026-12-19",
+    "specs": {
+     "max_power_w": {
+      "value": 175,
+      "unit": "W"
+     },
+     "mass_g": {
+      "value": 2740,
+      "unit": "g"
+     }
+    },
+    "notes": "Nominal 175 W, peak tool power 130 W. Refs CD-9BQF / CD-1BQF / CD-2BQF by mains voltage."
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "miniware-ts101",
+    "title": "Miniware TS101 smart soldering iron, DC 9-24 V / USB-C PD up to 28 V, 50-400 C",
+    "category": "soldering",
+    "manufacturer": "Miniware (Shenzhen Miniware Technology)",
+    "mpn": "TS101",
+    "product_url": "https://shop.pimoroni.com/products/ts101-smart-soldering-iron",
+    "works_with": [
+     "TS100/TS101 tips",
+     "USB-C PD power",
+     "DC 5.5x2.5 barrel"
+    ],
+    "source_kind": "supplier",
+    "source_ref": "https://shop.pimoroni.com/products/ts101-smart-soldering-iron - reproduces maker spec: DC 9-24V 9-65W (MAX); PD 9-28V 9-90W (MAX) with PD3.1 after firmware 2.0; temperature range 50-400 C; read 2026-12-19",
+    "specs": {
+     "max_power_w": {
+      "value": 90,
+      "unit": "W"
+     },
+     "max_voltage_v": {
+      "value": 28,
+      "unit": "V"
+     }
+    },
+    "notes": "90 W / 28 V only with PD3.1 28 V supply and firmware APP 2.0+; DC input 9-24 V up to 65 W."
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "miniware-mhp30",
+    "title": "Miniware MHP30 mini hot plate preheater, 30x30 mm, 100-350 C, USB-C PD",
+    "category": "soldering",
+    "manufacturer": "Miniware (Shenzhen Miniware Technology)",
+    "mpn": "MHP30",
+    "product_url": "https://www.sparkfun.com/mini-hot-plate-preheater-mhp30.html",
+    "works_with": [
+     "USB-C PD power",
+     "small PCB reflow",
+     "preheating"
+    ],
+    "source_kind": "supplier",
+    "source_ref": "https://www.sparkfun.com/mini-hot-plate-preheater-mhp30.html - Power: 60W (Max); PD input via USB Type-C; temperature range 100 C~350 C (Max); 30 x 30 mm working surface; read 2026-12-19",
+    "specs": {
+     "max_power_w": {
+      "value": 60,
+      "unit": "W"
+     }
+    },
+    "notes": "30 x 30 mm plate, max 350 C."
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "cnc-kitchen-insert-tip-set-ts100",
+    "title": "CNC Kitchen heat-set insert installation tip set M2-M8 with TS100 adapter",
+    "category": "soldering",
+    "manufacturer": "CNC Kitchen",
+    "product_url": "https://www.prusa3d.com/product/ts100-101-soldering-adapter-tips-set",
+    "works_with": [
+     "Miniware TS100",
+     "Miniware TS101",
+     "PINE64 Pinecil",
+     "M2-M8 heat-set threaded inserts"
+    ],
+    "source_kind": "supplier",
+    "source_ref": "https://www.prusa3d.com/product/ts100-101-soldering-adapter-tips-set - 'ORIGINAL CNC Kitchen' installation tips; compatible with TS100, TS101 & PINECIL; tip sizes M2, M2.5, M3, M4, M5, M6+1/4\", M8; 6 tips + 1 TS100 adapter; read 2026-12-19",
+    "specs": {},
+    "notes": "No numeric limits published; insert sizes M2 to M8."
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "milwaukee-2688-20",
+    "title": "Milwaukee M18 Compact Heat Gun 2688-20 (tool only)",
+    "category": "heat_gun",
+    "manufacturer": "Milwaukee Tool",
+    "mpn": "2688-20",
+    "product_url": "https://www.milwaukeetool.com/products/2688-20",
+    "works_with": [
+     "M18 battery packs",
+     "heat shrink tubing"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.milwaukeetool.com/products/2688-20 - spec list: air volume 6 CFM; battery system M18, voltage 18v; weight 1.7 lb; read 2026-12-19",
+    "specs": {
+     "mass_g": {
+      "value": 771,
+      "unit": "g"
+     }
+    },
+    "notes": "Weight 1.7 lb (771 g) as published; 18 V M18 battery not included; 6 CFM."
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "dewalt-d26960",
+    "title": "DEWALT D26960 corded LCD heat gun",
+    "category": "heat_gun",
+    "manufacturer": "DEWALT (Stanley Black & Decker)",
+    "mpn": "D26960",
+    "product_url": "https://www.dewalt.com/product/d26960/heavy-duty-heat-gun-with-led-display",
+    "works_with": [
+     "heat shrink tubing"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.dewalt.com/product/d26960/heavy-duty-heat-gun-with-led-display - features: temperature adjustable in 50-degree increments; 'weighs only 2.3 lbs'; assembled length 10.0 in; no wattage or temperature range published on page; read 2026-12-19",
+    "specs": {
+     "mass_g": {
+      "value": 1043,
+      "unit": "g"
+     }
+    },
+    "notes": "Weight 2.3 lb (1043 g) as published. Wattage and temperature range not stated on the maker page."
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "wera-7430",
+    "title": "Wera 7430 Kraftform adjustable torque screwdriver 0.10-0.34 Nm, 1/4 in Rapidaptor",
+    "category": "other",
+    "manufacturer": "Wera Werkzeuge GmbH",
+    "mpn": "05074770001",
+    "product_url": "https://www.wera.de/en-nz/tools/series-7400-kraftform-adjustable-torque-screwdrivers-01-30-nm-with-rapidaptor-quick-release-chuck",
+    "works_with": [
+     "1/4 in hex bits",
+     "small screws",
+     "drone frame fasteners"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.wera.de/en-nz/tools/series-7400-kraftform-adjustable-torque-screwdrivers-01-30-nm-with-rapidaptor-quick-release-chuck - facts table: item 7430, part no. 05074770001, main scale measuring range 0.10-0.34 Nm, handle length 89 mm; measurement accuracy +-6 % per DIN EN ISO 6789; read 2026-12-19",
+    "specs": {
+     "max_torque_nm": {
+      "value": 0.34,
+      "unit": "N.m"
+     },
+     "accuracy_pct": {
+      "value": 6,
+      "unit": "%"
+     }
+    },
+    "notes": "Adjustable range 0.10-0.34 Nm."
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "wera-7431",
+    "title": "Wera 7431 Kraftform adjustable torque screwdriver 0.30-1.00 Nm, 1/4 in Rapidaptor",
+    "category": "other",
+    "manufacturer": "Wera Werkzeuge GmbH",
+    "mpn": "05074772001",
+    "product_url": "https://www.wera.de/en-nz/tools/series-7400-kraftform-adjustable-torque-screwdrivers-01-30-nm-with-rapidaptor-quick-release-chuck",
+    "works_with": [
+     "1/4 in hex bits",
+     "small screws",
+     "drone frame fasteners"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.wera.de/en-nz/tools/series-7400-kraftform-adjustable-torque-screwdrivers-01-30-nm-with-rapidaptor-quick-release-chuck - facts table: item 7431, part no. 05074772001, main scale measuring range 0.30-1.00 Nm, handle length 89 mm; measurement accuracy +-6 % per DIN EN ISO 6789; read 2026-12-19",
+    "specs": {
+     "max_torque_nm": {
+      "value": 1.0,
+      "unit": "N.m"
+     },
+     "accuracy_pct": {
+      "value": 6,
+      "unit": "%"
+     }
+    },
+    "notes": "Adjustable range 0.30-1.00 Nm."
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "wera-7432",
+    "title": "Wera 7432 Kraftform adjustable torque screwdriver 0.90-1.50 Nm, 1/4 in Rapidaptor",
+    "category": "other",
+    "manufacturer": "Wera Werkzeuge GmbH",
+    "mpn": "05074774001",
+    "product_url": "https://www.wera.de/en-nz/tools/series-7400-kraftform-adjustable-torque-screwdrivers-01-30-nm-with-rapidaptor-quick-release-chuck",
+    "works_with": [
+     "1/4 in hex bits",
+     "small screws",
+     "drone frame fasteners"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.wera.de/en-nz/tools/series-7400-kraftform-adjustable-torque-screwdrivers-01-30-nm-with-rapidaptor-quick-release-chuck - facts table: item 7432, part no. 05074774001, main scale measuring range 0.90-1.50 Nm, handle length 89 mm; measurement accuracy +-6 % per DIN EN ISO 6789; read 2026-12-19",
+    "specs": {
+     "max_torque_nm": {
+      "value": 1.5,
+      "unit": "N.m"
+     },
+     "accuracy_pct": {
+      "value": 6,
+      "unit": "%"
+     }
+    },
+    "notes": "Adjustable range 0.90-1.50 Nm."
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "wera-7440",
+    "title": "Wera 7440 Kraftform adjustable torque screwdriver 0.3-1.2 Nm, 1/4 in Rapidaptor",
+    "category": "other",
+    "manufacturer": "Wera Werkzeuge GmbH",
+    "mpn": "05074700001",
+    "product_url": "https://www.wera.de/en-nz/tools/series-7400-kraftform-adjustable-torque-screwdrivers-01-30-nm-with-rapidaptor-quick-release-chuck",
+    "works_with": [
+     "1/4 in hex bits",
+     "small screws",
+     "drone frame fasteners"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.wera.de/en-nz/tools/series-7400-kraftform-adjustable-torque-screwdrivers-01-30-nm-with-rapidaptor-quick-release-chuck - facts table: item 7440, part no. 05074700001, main scale measuring range 0.3-1.2 Nm, handle length 105 mm; measurement accuracy +-6 % per DIN EN ISO 6789; read 2026-12-19",
+    "specs": {
+     "max_torque_nm": {
+      "value": 1.2,
+      "unit": "N.m"
+     },
+     "accuracy_pct": {
+      "value": 6,
+      "unit": "%"
+     }
+    },
+    "notes": "Adjustable range 0.3-1.2 Nm."
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "wera-7441",
+    "title": "Wera 7441 Kraftform adjustable torque screwdriver 1.2-3.0 Nm, 1/4 in Rapidaptor",
+    "category": "other",
+    "manufacturer": "Wera Werkzeuge GmbH",
+    "mpn": "05074701001",
+    "product_url": "https://www.wera.de/en-nz/tools/series-7400-kraftform-adjustable-torque-screwdrivers-01-30-nm-with-rapidaptor-quick-release-chuck",
+    "works_with": [
+     "1/4 in hex bits",
+     "small screws",
+     "drone frame fasteners"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.wera.de/en-nz/tools/series-7400-kraftform-adjustable-torque-screwdrivers-01-30-nm-with-rapidaptor-quick-release-chuck - facts table: item 7441, part no. 05074701001, main scale measuring range 1.2-3.0 Nm, handle length 105 mm; measurement accuracy +-6 % per DIN EN ISO 6789; read 2026-12-19",
+    "specs": {
+     "max_torque_nm": {
+      "value": 3.0,
+      "unit": "N.m"
+     },
+     "accuracy_pct": {
+      "value": 6,
+      "unit": "%"
+     }
+    },
+    "notes": "Adjustable range 1.2-3.0 Nm."
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "wiha-28550",
+    "title": "Wiha SoftFinish TorqueVario-S torque handle 0.1-0.6 Nm",
+    "category": "other",
+    "manufacturer": "Wiha Werkzeuge GmbH",
+    "mpn": "28550",
+    "product_url": "https://www.wihatools.com/products/adjustable-torque-vario-s-0-1-0-6nm",
+    "works_with": [
+     "Wiha TorqueVario-S blades",
+     "small screws"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.wihatools.com/products/adjustable-torque-vario-s-0-1-0-6nm - SKU 28550; torque increments 0.1 - 0.6 Nm; +/-10% accuracy tolerance; weight 0.35 lb; EN ISO 6789; read 2026-12-19",
+    "specs": {
+     "max_torque_nm": {
+      "value": 0.6,
+      "unit": "N.m"
+     },
+     "accuracy_pct": {
+      "value": 10,
+      "unit": "%"
+     },
+     "mass_g": {
+      "value": 159,
+      "unit": "g"
+     }
+    },
+    "notes": "Range 0.1-0.6 Nm. Weight 0.35 lb (159 g)."
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "mitutoyo-500-196-30",
+    "title": "Mitutoyo ABSOLUTE Digimatic caliper 500-196-30, 0-6 in (0-150 mm)",
+    "category": "measurement",
+    "manufacturer": "Mitutoyo Corporation",
+    "mpn": "500-196-30",
+    "works_with": [
+     "dimensional inspection",
+     "wire and part measurement"
+    ],
+    "source_kind": "datasheet",
+    "source_ref": "https://www.mitutoyo.com/webfoo/wp-content/uploads/E12047.pdf - Digimatic Calipers datasheet E12047 spec table: 500-196-30 range 0-6 in (0-150 mm), mass 168 g, EMPE 0.001 in / 0.02 mm; inch/metric, without SPC data output; read 2026-12-19",
+    "specs": {
+     "mass_g": {
+      "value": 168,
+      "unit": "g"
+     }
+    },
+    "notes": "Max permissible error EMPE 0.001 in / 0.02 mm (ISO 13385-1:2019); resolution 0.01 mm. inch/metric, without SPC data output."
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "mitutoyo-500-197-30",
+    "title": "Mitutoyo ABSOLUTE Digimatic caliper 500-197-30, 0-8 in (0-200 mm)",
+    "category": "measurement",
+    "manufacturer": "Mitutoyo Corporation",
+    "mpn": "500-197-30",
+    "works_with": [
+     "dimensional inspection",
+     "wire and part measurement"
+    ],
+    "source_kind": "datasheet",
+    "source_ref": "https://www.mitutoyo.com/webfoo/wp-content/uploads/E12047.pdf - Digimatic Calipers datasheet E12047 spec table: 500-197-30 range 0-8 in (0-200 mm), mass 198 g, EMPE 0.001 in / 0.02 mm; inch/metric, without SPC data output; read 2026-12-19",
+    "specs": {
+     "mass_g": {
+      "value": 198,
+      "unit": "g"
+     }
+    },
+    "notes": "Max permissible error EMPE 0.001 in / 0.02 mm (ISO 13385-1:2019); resolution 0.01 mm. inch/metric, without SPC data output."
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "mitutoyo-500-171-30",
+    "title": "Mitutoyo ABSOLUTE Digimatic caliper 500-171-30, 0-6 in (0-150 mm)",
+    "category": "measurement",
+    "manufacturer": "Mitutoyo Corporation",
+    "mpn": "500-171-30",
+    "works_with": [
+     "dimensional inspection",
+     "wire and part measurement"
+    ],
+    "source_kind": "datasheet",
+    "source_ref": "https://www.mitutoyo.com/webfoo/wp-content/uploads/E12047.pdf - Digimatic Calipers datasheet E12047 spec table: 500-171-30 range 0-6 in (0-150 mm), mass 168 g, EMPE 0.001 in / 0.02 mm; inch/metric, with SPC data output; read 2026-12-19",
+    "specs": {
+     "mass_g": {
+      "value": 168,
+      "unit": "g"
+     }
+    },
+    "notes": "Max permissible error EMPE 0.001 in / 0.02 mm (ISO 13385-1:2019); resolution 0.01 mm. inch/metric, with SPC data output."
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "mitutoyo-500-151-30",
+    "title": "Mitutoyo ABSOLUTE Digimatic caliper 500-151-30, 0-150 mm",
+    "category": "measurement",
+    "manufacturer": "Mitutoyo Corporation",
+    "mpn": "500-151-30",
+    "works_with": [
+     "dimensional inspection",
+     "wire and part measurement"
+    ],
+    "source_kind": "datasheet",
+    "source_ref": "https://www.mitutoyo.com/webfoo/wp-content/uploads/E12047.pdf - Digimatic Calipers datasheet E12047 spec table: 500-151-30 range 0-150 mm, mass 168 g, EMPE 0.02 mm; metric, with SPC data output; read 2026-12-19",
+    "specs": {
+     "mass_g": {
+      "value": 168,
+      "unit": "g"
+     }
+    },
+    "notes": "Max permissible error EMPE 0.02 mm (ISO 13385-1:2019); resolution 0.01 mm. metric, with SPC data output."
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "mitutoyo-500-153-30",
+    "title": "Mitutoyo ABSOLUTE Digimatic caliper 500-153-30, 0-300 mm",
+    "category": "measurement",
+    "manufacturer": "Mitutoyo Corporation",
+    "mpn": "500-153-30",
+    "works_with": [
+     "dimensional inspection",
+     "wire and part measurement"
+    ],
+    "source_kind": "datasheet",
+    "source_ref": "https://www.mitutoyo.com/webfoo/wp-content/uploads/E12047.pdf - Digimatic Calipers datasheet E12047 spec table: 500-153-30 range 0-300 mm, mass 350 g, EMPE 0.03 mm; metric; read 2026-12-19",
+    "specs": {
+     "mass_g": {
+      "value": 350,
+      "unit": "g"
+     }
+    },
+    "notes": "Max permissible error EMPE 0.03 mm (ISO 13385-1:2019); resolution 0.01 mm. metric."
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "mitutoyo-500-784",
+    "title": "Mitutoyo Super Caliper solar-powered IP67 500-784, 0-6 in / 0-150 mm",
+    "category": "measurement",
+    "manufacturer": "Mitutoyo Corporation",
+    "mpn": "500-784",
+    "works_with": [
+     "dimensional inspection"
+    ],
+    "source_kind": "datasheet",
+    "source_ref": "https://www.mitutoyo.com/webfoo/wp-content/uploads/D_section.pdf - Super Caliper-Solar Powered: 500-784 0-6 in/0-150 mm, accuracy +-.001 in, resolution .0005 in/0.01 mm, without SPC output, IP67; mass 180 g for 0-150 mm range; read 2026-12-19",
+    "specs": {
+     "mass_g": {
+      "value": 180,
+      "unit": "g"
+     }
+    },
+    "notes": "Accuracy +-0.001 in; IP67; solar cell, no battery."
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "mitutoyo-293-340-30",
+    "title": "Mitutoyo Digimatic outside micrometer 293-340-30, 0-1 in / 0-25.4 mm",
+    "category": "measurement",
+    "manufacturer": "Mitutoyo Corporation",
+    "mpn": "293-340-30",
+    "works_with": [
+     "dimensional inspection",
+     "wire diameter",
+     "sheet thickness"
+    ],
+    "source_kind": "datasheet",
+    "source_ref": "https://www.mitutoyo.com/webfoo/wp-content/uploads/B_section.pdf - Micrometers section B: 293-340-30 range 0-1 in / 0-25.4 mm, resolution 0.001 mm, accuracy +-0.00005 in; inch/metric, without SPC data output; mass 270 g for 0-25 mm frame; read 2026-12-19",
+    "specs": {
+     "mass_g": {
+      "value": 270,
+      "unit": "g"
+     }
+    },
+    "notes": "Accuracy +-0.00005 in (absolute, not %). inch/metric, without SPC data output."
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "mitutoyo-293-330-30",
+    "title": "Mitutoyo Digimatic outside micrometer 293-330-30, 0-1 in / 0-25.4 mm",
+    "category": "measurement",
+    "manufacturer": "Mitutoyo Corporation",
+    "mpn": "293-330-30",
+    "works_with": [
+     "dimensional inspection",
+     "wire diameter",
+     "sheet thickness"
+    ],
+    "source_kind": "datasheet",
+    "source_ref": "https://www.mitutoyo.com/webfoo/wp-content/uploads/B_section.pdf - Micrometers section B: 293-330-30 range 0-1 in / 0-25.4 mm, resolution 0.001 mm, accuracy +-0.00005 in; inch/metric, with SPC data output; mass 270 g for 0-25 mm frame; read 2026-12-19",
+    "specs": {
+     "mass_g": {
+      "value": 270,
+      "unit": "g"
+     }
+    },
+    "notes": "Accuracy +-0.00005 in (absolute, not %). inch/metric, with SPC data output."
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "mitutoyo-293-230-30",
+    "title": "Mitutoyo Digimatic outside micrometer 293-230-30, 0-25 mm",
+    "category": "measurement",
+    "manufacturer": "Mitutoyo Corporation",
+    "mpn": "293-230-30",
+    "works_with": [
+     "dimensional inspection",
+     "wire diameter",
+     "sheet thickness"
+    ],
+    "source_kind": "datasheet",
+    "source_ref": "https://www.mitutoyo.com/webfoo/wp-content/uploads/B_section.pdf - Micrometers section B: 293-230-30 range 0-25 mm, resolution 0.001 mm, accuracy +-1 um; metric, with SPC data output; mass 270 g for 0-25 mm frame; read 2026-12-19",
+    "specs": {
+     "mass_g": {
+      "value": 270,
+      "unit": "g"
+     }
+    },
+    "notes": "Accuracy +-1 um (absolute, not %). metric, with SPC data output."
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "mitutoyo-293-831-30",
+    "title": "Mitutoyo Digimatic outside micrometer 293-831-30, 0-1 in / 0-25.4 mm",
+    "category": "measurement",
+    "manufacturer": "Mitutoyo Corporation",
+    "mpn": "293-831-30",
+    "works_with": [
+     "dimensional inspection",
+     "wire diameter",
+     "sheet thickness"
+    ],
+    "source_kind": "datasheet",
+    "source_ref": "https://www.mitutoyo.com/webfoo/wp-content/uploads/B_section.pdf - Micrometers section B: 293-831-30 range 0-1 in / 0-25.4 mm, resolution 0.001 mm, accuracy +-0.0001 in; MDC-Lite, inch/metric, no data output; read 2026-12-19",
+    "specs": {},
+    "notes": "Accuracy +-0.0001 in (absolute, not %). MDC-Lite, inch/metric, no data output."
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "mitutoyo-293-821-30",
+    "title": "Mitutoyo Digimatic outside micrometer 293-821-30, 0-25 mm",
+    "category": "measurement",
+    "manufacturer": "Mitutoyo Corporation",
+    "mpn": "293-821-30",
+    "works_with": [
+     "dimensional inspection",
+     "wire diameter",
+     "sheet thickness"
+    ],
+    "source_kind": "datasheet",
+    "source_ref": "https://www.mitutoyo.com/webfoo/wp-content/uploads/B_section.pdf - Micrometers section B: 293-821-30 range 0-25 mm, resolution 0.001 mm, accuracy +-2 um; MDC-Lite, metric, no data output; read 2026-12-19",
+    "specs": {},
+    "notes": "Accuracy +-2 um (absolute, not %). MDC-Lite, metric, no data output."
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "raspberrypi-debug-probe",
+    "title": "Raspberry Pi Debug Probe (CMSIS-DAP SWD + USB-UART bridge, JST-SH 3-pin)",
+    "category": "programmer_debugger",
+    "manufacturer": "Raspberry Pi Ltd",
+    "product_url": "https://www.raspberrypi.com/documentation/microcontrollers/debug-probe.html",
+    "works_with": [
+     "SWD",
+     "UART",
+     "CMSIS-DAP",
+     "OpenOCD",
+     "Raspberry Pi Pico",
+     "RP2040",
+     "JST SH 3-pin debug connector"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.raspberrypi.com/documentation/microcontrollers/debug-probe.html - 'The probe operates at 3.3V nominal I/O voltage'; SWD + UART, CMSIS-DAP compatible, read 2026-12-19",
+    "specs": {},
+    "notes": "3.3 V nominal I/O; no maximum SWD clock or baud rate published."
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "segger-j-link-base",
+    "title": "SEGGER J-Link BASE JTAG/SWD debug probe",
+    "category": "programmer_debugger",
+    "manufacturer": "SEGGER Microcontroller GmbH",
+    "mpn": "J-Link BASE",
+    "product_url": "https://www.segger.com/products/debug-probes/j-link/models/j-link-base/",
+    "works_with": [
+     "JTAG",
+     "SWD",
+     "Arm Cortex-M",
+     "20-pin 0.1in JTAG connector"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.segger.com/products/debug-probes/j-link/models/j-link-base/ - technical specifications: Target interface voltage 1.2-5 V; 5 V target supply up to 300 mA; download up to 1.0 MB/s; 70 g Classic / 20 g Compact (without cables)., read 2026-12-19",
+    "specs": {
+     "max_voltage_v": {
+      "value": 5,
+      "unit": "V"
+     },
+     "max_current_a": {
+      "value": 0.3,
+      "unit": "A"
+     },
+     "mass_g": {
+      "value": 70,
+      "unit": "g"
+     }
+    },
+    "notes": "Target interface voltage 1.2-5 V; 5 V target supply up to 300 mA; download up to 1.0 MB/s; 70 g Classic / 20 g Compact (without cables). max_voltage_v = top of target interface voltage range; max_current_a = target supply output."
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "segger-j-link-plus",
+    "title": "SEGGER J-Link PLUS JTAG/SWD debug probe",
+    "category": "programmer_debugger",
+    "manufacturer": "SEGGER Microcontroller GmbH",
+    "mpn": "J-Link PLUS",
+    "product_url": "https://www.segger.com/products/debug-probes/j-link/models/j-link-plus/",
+    "works_with": [
+     "JTAG",
+     "SWD",
+     "Arm Cortex-M",
+     "20-pin 0.1in JTAG connector"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.segger.com/products/debug-probes/j-link/models/j-link-plus/ - technical specifications: VIF 1.2-5 V; 5 V target supply max 300 mA; target interface up to 15 MHz; download 1.0 MByte/s; 70 g Classic / 20 g Compact., read 2026-12-19",
+    "specs": {
+     "max_voltage_v": {
+      "value": 5,
+      "unit": "V"
+     },
+     "max_current_a": {
+      "value": 0.3,
+      "unit": "A"
+     },
+     "mass_g": {
+      "value": 70,
+      "unit": "g"
+     }
+    },
+    "notes": "VIF 1.2-5 V; 5 V target supply max 300 mA; target interface up to 15 MHz; download 1.0 MByte/s; 70 g Classic / 20 g Compact. max_voltage_v = top of target interface voltage range; max_current_a = target supply output."
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "segger-j-link-ultra",
+    "title": "SEGGER J-Link ULTRA+ high-speed JTAG/SWD debug probe",
+    "category": "programmer_debugger",
+    "manufacturer": "SEGGER Microcontroller GmbH",
+    "mpn": "J-Link ULTRA+",
+    "product_url": "https://www.segger.com/products/debug-probes/j-link/models/j-link-ultra/",
+    "works_with": [
+     "JTAG",
+     "SWD",
+     "Arm Cortex-M",
+     "20-pin 0.1in JTAG connector"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.segger.com/products/debug-probes/j-link/models/j-link-ultra/ - technical specifications: Page spec table titled J-Link Ultra: VIF 1.2-5 V; 5 V target supply max 300 mA; target interface up to 50 MHz; 40 g without cables., read 2026-12-19",
+    "specs": {
+     "max_voltage_v": {
+      "value": 5,
+      "unit": "V"
+     },
+     "max_current_a": {
+      "value": 0.3,
+      "unit": "A"
+     },
+     "mass_g": {
+      "value": 40,
+      "unit": "g"
+     }
+    },
+    "notes": "Page spec table titled J-Link Ultra: VIF 1.2-5 V; 5 V target supply max 300 mA; target interface up to 50 MHz; 40 g without cables. max_voltage_v = top of target interface voltage range; max_current_a = target supply output."
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "segger-j-link-pro",
+    "title": "SEGGER J-Link PRO Ethernet/USB JTAG/SWD debug probe",
+    "category": "programmer_debugger",
+    "manufacturer": "SEGGER Microcontroller GmbH",
+    "mpn": "J-Link PRO",
+    "product_url": "https://www.segger.com/products/debug-probes/j-link/models/j-link-pro/",
+    "works_with": [
+     "JTAG",
+     "SWD",
+     "Arm Cortex-M",
+     "20-pin 0.1in JTAG connector"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.segger.com/products/debug-probes/j-link/models/j-link-pro/ - technical specifications: VIF 1.2-5 V; 5 V target supply max 300 mA; target interface up to 50 MHz; download 4.0 MByte/s; 73 g without cables., read 2026-12-19",
+    "specs": {
+     "max_voltage_v": {
+      "value": 5,
+      "unit": "V"
+     },
+     "max_current_a": {
+      "value": 0.3,
+      "unit": "A"
+     },
+     "mass_g": {
+      "value": 73,
+      "unit": "g"
+     }
+    },
+    "notes": "VIF 1.2-5 V; 5 V target supply max 300 mA; target interface up to 50 MHz; download 4.0 MByte/s; 73 g without cables. max_voltage_v = top of target interface voltage range; max_current_a = target supply output."
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "st-st-link-v2",
+    "title": "STMicroelectronics ST-LINK/V2 in-circuit debugger/programmer for STM8 and STM32",
+    "category": "programmer_debugger",
+    "manufacturer": "STMicroelectronics",
+    "mpn": "ST-LINK/V2",
+    "product_url": "https://www.st.com/en/development-tools/st-link-v2.html",
+    "works_with": [
+     "STM8",
+     "STM32",
+     "SWIM",
+     "JTAG",
+     "SWD"
+    ],
+    "source_kind": "datasheet",
+    "source_ref": "https://www.st.com/resource/en/data_brief/st-link-v2.pdf - data brief: '1.65 V to 5.5 V application voltage support on the SWIM interface', '1.65 V to 3.6 V application voltage support on the JTAG/SWD interface and 5 V tolerant inputs', read 2026-12-19",
+    "specs": {
+     "max_voltage_v": {
+      "value": 5.5,
+      "unit": "V"
+     }
+    },
+    "notes": "5.5 V is the SWIM ceiling; JTAG/SWD application voltage is 1.65-3.6 V (5 V tolerant inputs). st.com product page timed out; data brief PDF used."
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "st-stlink-v3set",
+    "title": "STMicroelectronics STLINK-V3SET modular debugger/programmer for STM8 and STM32 with bridge adapter",
+    "category": "programmer_debugger",
+    "manufacturer": "STMicroelectronics",
+    "mpn": "STLINK-V3SET",
+    "product_url": "https://www.st.com/en/development-tools/stlink-v3set.html",
+    "works_with": [
+     "STM8",
+     "STM32",
+     "JTAG",
+     "SWD",
+     "SWV",
+     "SWIM",
+     "VCP UART",
+     "SPI",
+     "I2C",
+     "CAN",
+     "STDC14",
+     "MIPI10",
+     "MIPI20"
+    ],
+    "source_kind": "datasheet",
+    "source_ref": "https://www.st.com/resource/en/data_brief/stlink-v3set.pdf - data brief: JTAG/SWD '3 to 3.6 V application voltage support and 5 V tolerant inputs'; SWIM (MB1440 adapter) '1.65 to 5.5 V'; 'VCP frequency up to 15 MHz', read 2026-12-19",
+    "specs": {
+     "max_voltage_v": {
+      "value": 3.6,
+      "unit": "V"
+     }
+    },
+    "notes": "JTAG/SWD 3-3.6 V; SWIM 1.65-5.5 V only with MB1440 adapter board."
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "st-stlink-v3minie",
+    "title": "STMicroelectronics STLINK-V3MINIE tiny debugger/programmer for STM32 (USB-C, STDC14)",
+    "category": "programmer_debugger",
+    "manufacturer": "STMicroelectronics",
+    "mpn": "STLINK-V3MINIE",
+    "product_url": "https://www.st.com/en/development-tools/stlink-v3minie.html",
+    "works_with": [
+     "STM32",
+     "JTAG",
+     "SWD",
+     "SWV",
+     "VCP UART",
+     "STDC14"
+    ],
+    "source_kind": "datasheet",
+    "source_ref": "https://www.st.com/resource/en/data_brief/stlink-v3minie.pdf - data brief: 'JTAG communication support up to 21 MHz', 'SWD ... up to 24 MHz', 'Virtual COM port (VCP) up to 15 Mbps', '1.65 to 3.60 V application voltage support', 15 mm x 42 mm, read 2026-12-19",
+    "specs": {
+     "max_voltage_v": {
+      "value": 3.6,
+      "unit": "V"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "nxp-mcu-link",
+    "title": "NXP MCU-Link CMSIS-DAP debug probe (SWD, SWO, VCOM)",
+    "category": "programmer_debugger",
+    "manufacturer": "NXP Semiconductors",
+    "mpn": "MCU-LINK",
+    "product_url": "https://www.nxp.com/design/design-center/software/development-software/mcuxpresso-software-and-tools-/mcu-link-debug-probe:MCU-LINK",
+    "works_with": [
+     "CMSIS-DAP",
+     "SWD",
+     "SWO",
+     "VCOM UART",
+     "Arm Cortex-M",
+     "LPC",
+     "i.MX RT",
+     "Kinetis"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.nxp.com/design/design-center/software/development-software/mcuxpresso-software-and-tools-/mcu-link-debug-probe:MCU-LINK - 'supports targets operating at 1.2 V to 5 V'; SWD, SWO, USB-serial VCOM, read 2026-12-19",
+    "specs": {
+     "max_voltage_v": {
+      "value": 5,
+      "unit": "V"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "1bitsquared-black-magic-probe-v2-3",
+    "title": "1BitSquared Black Magic Probe V2.3 (GDB server JTAG/SWD probe with TTL UART)",
+    "category": "programmer_debugger",
+    "manufacturer": "1BitSquared",
+    "mpn": "BLACKMAGIC-PROBE-V2_3",
+    "product_url": "https://www.adafruit.com/product/3839",
+    "works_with": [
+     "JTAG",
+     "SWD",
+     "TTL UART",
+     "GDB",
+     "Arm Cortex-M",
+     "RISC-V"
+    ],
+    "source_kind": "supplier",
+    "source_ref": "https://www.adafruit.com/product/3839 (Adafruit product 3839, linked from black-magic.org 'Getting hardware') - 'Supports 1.7V up to 5V targets', 'Can provide 3.3V to the target (up to 100mA)', '2.7g', 35.0 x 15.0 x 12.0 mm, read 2026-12-19",
+    "specs": {
+     "max_voltage_v": {
+      "value": 5,
+      "unit": "V"
+     },
+     "max_current_a": {
+      "value": 0.1,
+      "unit": "A"
+     },
+     "mass_g": {
+      "value": 2.7,
+      "unit": "g"
+     }
+    },
+    "notes": "black-magic.org itself publishes no electrical limits; Adafruit listing used."
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "adafruit-cp2102n-friend",
+    "title": "Adafruit CP2102N Friend USB-C to serial converter (3.3 V logic, 5 V compliant)",
+    "category": "programmer_debugger",
+    "manufacturer": "Adafruit Industries",
+    "mpn": "5335",
+    "product_url": "https://www.adafruit.com/product/5335",
+    "works_with": [
+     "UART",
+     "CP2102N",
+     "USB-C",
+     "3.3V logic"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.adafruit.com/product/5335 - SiLabs CP2102N, 3.3 V signals 5 V compliant, 'up to 3 Mbps', 30.0 x 18.0 x 5.0 mm, read 2026-12-19",
+    "specs": {}
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "adafruit-usb-ttl-serial-cable",
+    "title": "Adafruit USB to TTL serial cable (debug/console cable for Raspberry Pi, 3.3 V RX/TX)",
+    "category": "programmer_debugger",
+    "manufacturer": "Adafruit Industries",
+    "mpn": "954",
+    "product_url": "https://www.adafruit.com/product/954",
+    "works_with": [
+     "UART",
+     "Raspberry Pi console",
+     "CP2102",
+     "0.1in female header"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.adafruit.com/product/954 - RX/TX 3.3 V; red power wire provides 5 V at 500 mA from USB; 36 in cable; current units SiLabs CP2102, read 2026-12-19",
+    "specs": {
+     "max_current_a": {
+      "value": 0.5,
+      "unit": "A"
+     }
+    },
+    "notes": "max_current_a = 5 V USB power wire output."
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "sparkfun-serial-basic-ch340c-usb-c",
+    "title": "SparkFun Serial Basic Breakout - CH340C and USB-C (3.3 V/5 V selectable logic)",
+    "category": "programmer_debugger",
+    "manufacturer": "SparkFun Electronics",
+    "mpn": "DEV-15096",
+    "product_url": "https://www.sparkfun.com/sparkfun-serial-basic-breakout-ch340c-and-usb-c.html",
+    "works_with": [
+     "UART",
+     "CH340C",
+     "USB-C",
+     "FTDI-style 6-pin header"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.sparkfun.com/sparkfun-serial-basic-breakout-ch340c-and-usb-c.html - CH340C; 3.3 V logic default, jumper to 5 V; 'up to 1.5A' at 5 V over USB-C, read 2026-12-19",
+    "specs": {
+     "max_current_a": {
+      "value": 1.5,
+      "unit": "A"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "sparkfun-ftdi-basic-breakout-3v3",
+    "title": "SparkFun FTDI Basic Breakout - 3.3V (USB to serial, 6-pin FTDI header)",
+    "category": "programmer_debugger",
+    "manufacturer": "SparkFun Electronics",
+    "mpn": "DEV-09873",
+    "product_url": "https://www.sparkfun.com/sparkfun-ftdi-basic-breakout-3-3v.html",
+    "works_with": [
+     "UART",
+     "Arduino Pro Mini",
+     "FTDI 6-pin header",
+     "3.3V logic"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.sparkfun.com/sparkfun-ftdi-basic-breakout-3-3v.html - 3.3 V logic by default, solder jumper to 5 V; SKU DEV-09873, read 2026-12-19",
+    "specs": {},
+    "notes": "Chip, baud and current limits not stated on the page."
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "hobbywing-multifunction-lcd-program-box",
+    "title": "Hobbywing Multifunction LCD Program Box for Platinum, XeRun, EzRun and Seaking Pro ESCs",
+    "category": "programmer_debugger",
+    "manufacturer": "Hobbywing Technology",
+    "mpn": "30502001",
+    "product_url": "https://www.hobbywing.com/en/products/multifunction-lcd-program-box97",
+    "works_with": [
+     "Hobbywing Platinum ESC",
+     "Hobbywing XeRun ESC",
+     "Hobbywing EzRun ESC",
+     "Hobbywing Seaking Pro ESC",
+     "Futaba plug",
+     "USB-C"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.hobbywing.com/en/products/multifunction-lcd-program-box97 - input voltage '5V—12.6V', size 91x51x17 mm, weight '65g', part 30502001, read 2026-12-19",
+    "specs": {
+     "max_voltage_v": {
+      "value": 12.6,
+      "unit": "V"
+     },
+     "mass_g": {
+      "value": 65,
+      "unit": "g"
+     }
+    },
+    "notes": "Needs a separate battery when the ESC has no BEC; PC link for ESC firmware upgrade."
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "isdt-608ac",
+    "title": "ISDT 608AC smart LiPo charger (AC 50 W / DC 200 W, 8 A, 1-6S)",
+    "category": "power_supply",
+    "manufacturer": "ISDT (Shenzhen ISD Technology)",
+    "mpn": "608AC",
+    "works_with": [
+     "LiPo 1-6S",
+     "LiHV 1-6S",
+     "LiFe 1-6S",
+     "Li-ion 1-6S",
+     "NiMH 1-16S",
+     "Pb 1-12S",
+     "XT60"
+    ],
+    "source_kind": "datasheet",
+    "source_ref": "https://www.isdt.co/down/pdf/608AC.pdf - manual: output voltage 1.0-30.0 V, charge current 0.1-8.0 A, max charge power AC 50W / DC 200W, max discharge power 10W, balance current 1A, weight 350g, read 2026-12-19",
+    "specs": {
+     "max_current_a": {
+      "value": 8,
+      "unit": "A"
+     },
+     "max_voltage_v": {
+      "value": 30,
+      "unit": "V"
+     },
+     "max_power_w": {
+      "value": 200,
+      "unit": "W"
+     },
+     "mass_g": {
+      "value": 350,
+      "unit": "g"
+     }
+    },
+    "notes": "200 W on DC input; 50 W on AC input."
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "isdt-q8-max",
+    "title": "ISDT Q8 Max 1000 W 30 A DC smart charger",
+    "category": "power_supply",
+    "manufacturer": "ISDT (Shenzhen ISD Technology)",
+    "mpn": "Q8 Max",
+    "works_with": [
+     "LiPo",
+     "LiHV",
+     "LiFe",
+     "Li-ion",
+     "NiMH",
+     "Pb",
+     "XT60",
+     "XT90"
+    ],
+    "source_kind": "datasheet",
+    "source_ref": "https://www.isdt.co/down/pdf/Q8_Max_EN.pdf - manual: input DC 10-34V, output DC 1-34V, max input current 33A, charging current 0.2-30.0A, max charging power 1000W, max discharging power 30W, balance 1.5A/cell, weight 290g, read 2026-12-19",
+    "specs": {
+     "max_current_a": {
+      "value": 30,
+      "unit": "A"
+     },
+     "max_voltage_v": {
+      "value": 34,
+      "unit": "V"
+     },
+     "max_power_w": {
+      "value": 1000,
+      "unit": "W"
+     },
+     "mass_g": {
+      "value": 290,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "isdt-fd-100",
+    "title": "ISDT FD-100 80 W smart LiPo discharger (2-8S)",
+    "category": "other",
+    "manufacturer": "ISDT (Shenzhen ISD Technology)",
+    "mpn": "FD-100",
+    "works_with": [
+     "LiPo 2-8S",
+     "storage discharge"
+    ],
+    "source_kind": "datasheet",
+    "source_ref": "https://www.isdt.co/down/pdf/FD100-en.pdf - manual product info: max discharging power 80W, min input voltage 6V, max input voltage 35V, 2-8S, weight 295g, read 2026-12-19",
+    "specs": {
+     "max_power_w": {
+      "value": 80,
+      "unit": "W"
+     },
+     "max_voltage_v": {
+      "value": 35,
+      "unit": "V"
+     },
+     "mass_g": {
+      "value": 295,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "toolkitrc-m7",
+    "title": "ToolkitRC M7 200 W 10 A 1-6S DC smart charger",
+    "category": "power_supply",
+    "manufacturer": "ToolkitRC",
+    "mpn": "M7",
+    "product_url": "https://www.toolkitrc.com/m7",
+    "works_with": [
+     "LiPo",
+     "LiHV",
+     "LiFe",
+     "Li-ion",
+     "NiMH",
+     "Pb",
+     "XT60"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.toolkitrc.com/m7 - input 7.0-28.0V max 12A; charge max 10A 200W; discharge 200W max 10A recycle; Lipo/LiHV/LiFe/Li-ion 1-6S; weight 90g, read 2026-12-19",
+    "specs": {
+     "max_current_a": {
+      "value": 10,
+      "unit": "A"
+     },
+     "max_power_w": {
+      "value": 200,
+      "unit": "W"
+     },
+     "mass_g": {
+      "value": 90,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "toolkitrc-m8d",
+    "title": "ToolkitRC M8D dual-channel 1600 W DC smart charger (1-8S)",
+    "category": "power_supply",
+    "manufacturer": "ToolkitRC",
+    "mpn": "M8D",
+    "product_url": "https://www.toolkitrc.com/m8",
+    "works_with": [
+     "LiPo",
+     "LiHV",
+     "LiFe",
+     "Li-ion",
+     "NiMH",
+     "Pb",
+     "XT60"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.toolkitrc.com/m8 - input 10-49V max 60A; charge 800W max 30A x2 async, 1600W max 50A sync; Li 1-8S; weight 450g, read 2026-12-19",
+    "specs": {
+     "max_current_a": {
+      "value": 50,
+      "unit": "A"
+     },
+     "max_power_w": {
+      "value": 1600,
+      "unit": "W"
+     },
+     "mass_g": {
+      "value": 450,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "toolkitrc-m6d",
+    "title": "ToolkitRC M6D dual-channel 500 W DC smart charger (1-6S)",
+    "category": "power_supply",
+    "manufacturer": "ToolkitRC",
+    "mpn": "M6D",
+    "product_url": "https://www.toolkitrc.com/m6d",
+    "works_with": [
+     "LiPo",
+     "LiHV",
+     "LiFe",
+     "Li-ion",
+     "NiMH",
+     "Pb",
+     "XT60"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.toolkitrc.com/m6d - input 7.0-28.0V max 30A; charge 500W max 25A sync, 250W max 15A x2 async; Li 1-6S; weight 220g, read 2026-12-19",
+    "specs": {
+     "max_current_a": {
+      "value": 25,
+      "unit": "A"
+     },
+     "max_power_w": {
+      "value": 500,
+      "unit": "W"
+     },
+     "mass_g": {
+      "value": 220,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "toolkitrc-p200-v2",
+    "title": "ToolkitRC P200 V2 mini desktop power supply (1-30 V, 1-10 A, AC 100 W / DC 200 W)",
+    "category": "power_supply",
+    "manufacturer": "ToolkitRC",
+    "mpn": "P200 V2",
+    "product_url": "https://www.toolkitrc.com/p200",
+    "works_with": [
+     "XT60",
+     "bench supply",
+     "charger supply"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.toolkitrc.com/p200 - output '1.0-30.0V @MAX AC 100W/DC 200W', '1.0-10.0A', input AC 100-240V / DC 7-28V; product weight 425g, read 2026-12-19",
+    "specs": {
+     "max_voltage_v": {
+      "value": 30,
+      "unit": "V"
+     },
+     "max_current_a": {
+      "value": 10,
+      "unit": "A"
+     },
+     "max_power_w": {
+      "value": 200,
+      "unit": "W"
+     },
+     "mass_g": {
+      "value": 425,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "skyrc-b6neo",
+    "title": "SkyRC B6neo smart balance charger DC 200 W / PD 80 W, 10 A, 1-6S",
+    "category": "power_supply",
+    "manufacturer": "SkyRC Technology",
+    "mpn": "SK-100198",
+    "product_url": "https://skyrc.com/b6neo",
+    "works_with": [
+     "LiPo 1-6S",
+     "LiHV",
+     "LiFe",
+     "Li-ion",
+     "NiMH",
+     "Pb",
+     "XT60",
+     "USB-C PD"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://skyrc.com/b6neo - comparison table for SK-100198: charge current up to 10 A, DC charge power 200 W, size 70x50x31mm, weight 82g, read 2026-12-19",
+    "specs": {
+     "max_current_a": {
+      "value": 10,
+      "unit": "A"
+     },
+     "max_power_w": {
+      "value": 200,
+      "unit": "W"
+     },
+     "mass_g": {
+      "value": 82,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "skyrc-b6neo-plus",
+    "title": "SkyRC B6neo+ smart balance charger DC 240 W / PD 126 W, 10 A, 1-6S",
+    "category": "power_supply",
+    "manufacturer": "SkyRC Technology",
+    "mpn": "SK-100211",
+    "product_url": "https://skyrc.com/b6neo",
+    "works_with": [
+     "LiPo 1-6S",
+     "LiHV",
+     "LiFe",
+     "Li-ion",
+     "NiMH",
+     "Pb",
+     "XT60",
+     "USB-C PD"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://skyrc.com/b6neo - comparison table for SK-100211: charge current up to 10 A, DC charge power 240 W, size 70x50x31mm, weight 82g, read 2026-12-19",
+    "specs": {
+     "max_current_a": {
+      "value": 10,
+      "unit": "A"
+     },
+     "max_power_w": {
+      "value": 240,
+      "unit": "W"
+     },
+     "mass_g": {
+      "value": 82,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "skyrc-b6neo-2",
+    "title": "SkyRC B6neo 2 smart balance charger DC 300 W / PD 80 W, 15 A, 1-6S",
+    "category": "power_supply",
+    "manufacturer": "SkyRC Technology",
+    "mpn": "SK-100225",
+    "product_url": "https://skyrc.com/b6neo",
+    "works_with": [
+     "LiPo 1-6S",
+     "LiHV",
+     "LiFe",
+     "Li-ion",
+     "NiMH",
+     "Pb",
+     "XT60",
+     "USB-C PD"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://skyrc.com/b6neo - comparison table for SK-100225: charge current up to 15 A, DC charge power 300 W, size 70x50x31mm, weight 82g, read 2026-12-19",
+    "specs": {
+     "max_current_a": {
+      "value": 15,
+      "unit": "A"
+     },
+     "max_power_w": {
+      "value": 300,
+      "unit": "W"
+     },
+     "mass_g": {
+      "value": 82,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "skyrc-d100neo",
+    "title": "SkyRC D100neo AC/DC smart charger (AC 100 W / DC 200 W, 10 A, 1-6S)",
+    "category": "power_supply",
+    "manufacturer": "SkyRC Technology",
+    "mpn": "SK-100199",
+    "product_url": "https://www.skyrc.com/d100neo",
+    "works_with": [
+     "LiPo 1-6S",
+     "LiHV",
+     "LiFe",
+     "Li-ion",
+     "NiMH 1-15S",
+     "Pb",
+     "XT60"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.skyrc.com/d100neo - DC input 10-30V, AC 100-240V; charge 0.2-10.0A; AC 100W max, DC 200W max; weight 470g; product code SK-100199, read 2026-12-19",
+    "specs": {
+     "max_current_a": {
+      "value": 10,
+      "unit": "A"
+     },
+     "max_power_w": {
+      "value": 200,
+      "unit": "W"
+     },
+     "mass_g": {
+      "value": 470,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "hota-d6-pro",
+    "title": "HOTA D6 Pro dual-channel AC 200 W / DC 650 W 15 A 1-6S smart charger",
+    "category": "power_supply",
+    "manufacturer": "HOTA",
+    "mpn": "D6 Pro",
+    "works_with": [
+     "LiPo 1-6S",
+     "LiHV",
+     "LiFe",
+     "Li-ion",
+     "NiMH 1-16S",
+     "Pb 2-24V",
+     "XT60"
+    ],
+    "source_kind": "supplier",
+    "source_ref": "https://shop.iflight.com/HOTA-D6-Pro-AC200W-DC650W-15A-1-6S-Dual-Channel-Charger-Pro1796 - iFlight listing: input AC100-240V / DC 6.5-30V; charge current 0.1-15A x2; 'DC 325W * 2 (650W)', 'AC 200W', read 2026-12-19",
+    "specs": {
+     "max_current_a": {
+      "value": 15,
+      "unit": "A"
+     },
+     "max_power_w": {
+      "value": 650,
+      "unit": "W"
+     }
+    },
+    "notes": "15 A per channel; 650 W is DC total across two channels. No official HOTA page found."
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "tbs-smoke-stopper",
+    "title": "TBS Smoke Stopper resettable inline fuse (XT30/XT60, 1-14S)",
+    "category": "test_equipment",
+    "manufacturer": "Team BlackSheep (TBS)",
+    "mpn": "TBS Smoke Stopper",
+    "works_with": [
+     "XT30",
+     "XT60",
+     "LiPo 1-14S",
+     "FPV drone first power-up"
+    ],
+    "source_kind": "supplier",
+    "source_ref": "https://kiwiquads.co.nz/product/tbs-smoke-stopper-xt60-xt30 - 'Input voltage: 1-14S (3 – 60V)', 'Trip current: 1.0A', 'Hold current: 0.5A' (same figures as TBS shop, which returned 401), read 2026-12-19",
+    "specs": {
+     "max_voltage_v": {
+      "value": 60,
+      "unit": "V"
+     },
+     "max_current_a": {
+      "value": 1.0,
+      "unit": "A"
+     }
+    },
+    "notes": "max_current_a = trip current; hold current 0.5 A."
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "toolkitrc-wm150",
+    "title": "ToolkitRC WM150 wattmeter / power analyser (1-50 V, 150 A)",
+    "category": "measurement",
+    "manufacturer": "ToolkitRC",
+    "mpn": "WM150",
+    "product_url": "https://www.toolkitrc.com/wm150",
+    "works_with": [
+     "XT60",
+     "XT90",
+     "LiPo",
+     "ESC current draw"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.toolkitrc.com/wm150 - input '1-50V@MAX150A', weight '82g', 80x54x23mm, 2.4in TFT, read 2026-12-19",
+    "specs": {
+     "max_voltage_v": {
+      "value": 50,
+      "unit": "V"
+     },
+     "max_current_a": {
+      "value": 150,
+      "unit": "A"
+     },
+     "mass_g": {
+      "value": 82,
+      "unit": "g"
+     }
+    },
+    "notes": "Accuracy not published."
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "tyto-series-1520",
+    "title": "Tyto Robotics (RCbenchmark) Series 1520 thrust stand (5 kgf, 35 V, 40 A)",
+    "category": "thrust_stand",
+    "manufacturer": "Tyto Robotics (RCbenchmark)",
+    "mpn": "Series 1520",
+    "works_with": [
+     "brushless motor",
+     "propeller up to 5 kgf thrust",
+     "ESC"
+    ],
+    "source_kind": "datasheet",
+    "source_ref": "https://cdn-docs.rcbenchmark.com/datasheets/series-1520/Datasheet-RCbenchmark-Series-1520.pdf - spec table: thrust -5..5 kgf 0.5%, voltage 0-35 V 0.5%, current 0-40 A 1%, 190k eRPM, read 2026-12-19",
+    "specs": {
+     "max_thrust_n": {
+      "value": 49.03,
+      "unit": "N"
+     },
+     "max_voltage_v": {
+      "value": 35,
+      "unit": "V"
+     },
+     "max_current_a": {
+      "value": 40,
+      "unit": "A"
+     },
+     "accuracy_pct": {
+      "value": 0.5,
+      "unit": "%"
+     }
+    },
+    "notes": "5 kgf converted to N (x9.80665). No torque cell."
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "tyto-series-1580",
+    "title": "Tyto Robotics (RCbenchmark) Series 1580 test stand (5 kgf thrust, 2 N.m torque, 50 V, 55 A)",
+    "category": "thrust_stand",
+    "manufacturer": "Tyto Robotics (RCbenchmark)",
+    "mpn": "Series 1580",
+    "works_with": [
+     "brushless motor",
+     "propeller",
+     "ESC",
+     "optical RPM probe"
+    ],
+    "source_kind": "datasheet",
+    "source_ref": "https://cdn.rcbenchmark.com/landing_pages/Manuals/Series%201580%20Datasheet.pdf - spec table: thrust -5..5 kgf 0.5%+-0.005, torque -2..2 Nm, voltage 0-50 V, current 0-55 A 1%, coil resistance 0.003-240 Ohm, read 2026-12-19",
+    "specs": {
+     "max_thrust_n": {
+      "value": 49.03,
+      "unit": "N"
+     },
+     "max_torque_nm": {
+      "value": 2,
+      "unit": "N.m"
+     },
+     "max_voltage_v": {
+      "value": 50,
+      "unit": "V"
+     },
+     "max_current_a": {
+      "value": 55,
+      "unit": "A"
+     },
+     "accuracy_pct": {
+      "value": 0.5,
+      "unit": "%"
+     }
+    },
+    "notes": "Thrust 5 kgf converted to N."
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "tyto-series-1780-25kgf",
+    "title": "Tyto Robotics (RCbenchmark) Series 1780 dynamometer, single-motor 25 kgf / 12 N.m / 100 A",
+    "category": "thrust_stand",
+    "manufacturer": "Tyto Robotics (RCbenchmark)",
+    "mpn": "Series 1780 25 kgf",
+    "works_with": [
+     "brushless motor",
+     "large propeller",
+     "ESC",
+     "coaxial configuration option"
+    ],
+    "source_kind": "datasheet",
+    "source_ref": "https://cdn.rcbenchmark.com/landing_pages/Manuals/Series%201780%20V4%20Datasheet.pdf - single-motor table: thrust -25..25 kgf +-0.5%, torque -12..12 Nm, voltage 0-60 V, current 0-100 A, read 2026-12-19",
+    "specs": {
+     "max_thrust_n": {
+      "value": 245.2,
+      "unit": "N"
+     },
+     "max_torque_nm": {
+      "value": 12,
+      "unit": "N.m"
+     },
+     "max_voltage_v": {
+      "value": 60,
+      "unit": "V"
+     },
+     "max_current_a": {
+      "value": 100,
+      "unit": "A"
+     },
+     "accuracy_pct": {
+      "value": 0.5,
+      "unit": "%"
+     }
+    },
+    "notes": "Tolerance is non-linearity of rated output; coaxial version doubles total. kgf converted to N."
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "tyto-series-1780-40kgf",
+    "title": "Tyto Robotics (RCbenchmark) Series 1780 dynamometer, single-motor 40 kgf / 18 N.m / 150 A",
+    "category": "thrust_stand",
+    "manufacturer": "Tyto Robotics (RCbenchmark)",
+    "mpn": "Series 1780 40 kgf",
+    "works_with": [
+     "brushless motor",
+     "large propeller",
+     "ESC",
+     "coaxial configuration option"
+    ],
+    "source_kind": "datasheet",
+    "source_ref": "https://cdn.rcbenchmark.com/landing_pages/Manuals/Series%201780%20V4%20Datasheet.pdf - single-motor table: thrust -40..40 kgf +-0.5%, torque -18..18 Nm, voltage 0-60 V, current 0-150 A, read 2026-12-19",
+    "specs": {
+     "max_thrust_n": {
+      "value": 392.3,
+      "unit": "N"
+     },
+     "max_torque_nm": {
+      "value": 18,
+      "unit": "N.m"
+     },
+     "max_voltage_v": {
+      "value": 60,
+      "unit": "V"
+     },
+     "max_current_a": {
+      "value": 150,
+      "unit": "A"
+     },
+     "accuracy_pct": {
+      "value": 0.5,
+      "unit": "%"
+     }
+    },
+    "notes": "Tolerance is non-linearity of rated output; coaxial version doubles total. kgf converted to N."
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "tyto-series-1780-75kgf",
+    "title": "Tyto Robotics (RCbenchmark) Series 1780 dynamometer, single-motor 75 kgf / 48 N.m / 500 A",
+    "category": "thrust_stand",
+    "manufacturer": "Tyto Robotics (RCbenchmark)",
+    "mpn": "Series 1780 75 kgf",
+    "works_with": [
+     "brushless motor",
+     "large propeller",
+     "ESC",
+     "coaxial configuration option"
+    ],
+    "source_kind": "datasheet",
+    "source_ref": "https://cdn.rcbenchmark.com/landing_pages/Manuals/Series%201780%20V4%20Datasheet.pdf - single-motor table: thrust -75..75 kgf +-1%, torque -48..48 Nm, voltage 0-100 V, current 0-500 A, read 2026-12-19",
+    "specs": {
+     "max_thrust_n": {
+      "value": 735.5,
+      "unit": "N"
+     },
+     "max_torque_nm": {
+      "value": 48,
+      "unit": "N.m"
+     },
+     "max_voltage_v": {
+      "value": 100,
+      "unit": "V"
+     },
+     "max_current_a": {
+      "value": 500,
+      "unit": "A"
+     },
+     "accuracy_pct": {
+      "value": 1,
+      "unit": "%"
+     }
+    },
+    "notes": "Tolerance is non-linearity of rated output; coaxial version doubles total. kgf converted to N."
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "tyto-flight-stand-500",
+    "title": "Tyto Robotics Flight Stand 500 thrust stand (5,000 N, 1,500 N.m, 1,000 V, 500 A)",
+    "category": "thrust_stand",
+    "manufacturer": "Tyto Robotics",
+    "mpn": "Flight Stand 500",
+    "product_url": "https://www.tytorobotics.com/pages/flight-stand-500",
+    "works_with": [
+     "large UAV motors",
+     "eVTOL propulsion",
+     "propeller",
+     "fiber optic RPM sensor"
+    ],
+    "source_kind": "datasheet",
+    "source_ref": "https://cdn.tytorobotics.com/Documents/Datasheets/Flight-Stand-500-Datasheet.pdf - thrust +-5,000 N (0.75% of reading above 500 N), torque +-1,500 Nm (1% above 150 Nm), voltage up to 1,000 V, current up to 500 A, RPM up to 16,800, net weight 400 kg, read 2026-12-19",
+    "specs": {
+     "max_thrust_n": {
+      "value": 5000,
+      "unit": "N"
+     },
+     "max_torque_nm": {
+      "value": 1500,
+      "unit": "N.m"
+     },
+     "max_voltage_v": {
+      "value": 1000,
+      "unit": "V"
+     },
+     "max_current_a": {
+      "value": 500,
+      "unit": "A"
+     },
+     "accuracy_pct": {
+      "value": 0.75,
+      "unit": "%"
+     },
+     "mass_g": {
+      "value": 400000,
+      "unit": "g"
+     }
+    },
+    "notes": "accuracy_pct = thrust accuracy 500-5,000 N; below 500 N it is +-3.75 N."
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "uni-t-ut372",
+    "title": "UNI-T UT372 non-contact optical tachometer (10-99,999 RPM, USB)",
+    "category": "measurement",
+    "manufacturer": "UNI-T (Uni-Trend Technology)",
+    "mpn": "UT372",
+    "works_with": [
+     "propeller RPM",
+     "motor RPM",
+     "reflective tape"
+    ],
+    "source_kind": "datasheet",
+    "source_ref": "https://meters.uni-trend.com.cn/static/upload/file/20211115/UT371.UT372%E8%8B%B1%E6%96%87%E8%AF%B4%E6%98%8E%E4%B9%A6.pdf - UT371/UT372 manual: RPM range 10-99999, accuracy +-(0.04% + 2), measurement distance 50-200 mm, weight approx 100 g, read 2026-12-19",
+    "specs": {
+     "accuracy_pct": {
+      "value": 0.04,
+      "unit": "%"
+     },
+     "mass_g": {
+      "value": 100,
+      "unit": "g"
+     }
+    },
+    "notes": "Accuracy is +-(0.04% of reading + 2 digits)."
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "skyrc-imax-b6ac-v2",
+    "title": "SkyRC iMAX B6AC V2 AC/DC balance charger/discharger (50 W, 6 A, 1-6S)",
+    "category": "power_supply",
+    "manufacturer": "SkyRC Technology",
+    "mpn": "SK-100008",
+    "product_url": "https://www.skyrc.com/iMAX_B6AC_V2_Charger",
+    "works_with": [
+     "LiPo 1-6S",
+     "LiFe",
+     "Li-ion",
+     "NiMH 1-15S",
+     "Pb"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.skyrc.com/iMAX_B6AC_V2_Charger - AC input 100-240V, DC input 11-18V; 'Max Charge: 50W', 'Max Dischage: 5W'; charge current 0.1-6.0A; LiPo/LiFe/LiIon 1-6S, NiMH/NiCd 1-15S; net weight 632g, read 2026-12-19",
+    "specs": {
+     "max_current_a": {
+      "value": 6,
+      "unit": "A"
+     },
+     "max_power_w": {
+      "value": 50,
+      "unit": "W"
+     },
+     "mass_g": {
+      "value": 632,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "skyrc-imax-b6-v2",
+    "title": "SkyRC iMAX B6 V2 DC balance charger/discharger (60 W, 6 A, 1-6S)",
+    "category": "power_supply",
+    "manufacturer": "SkyRC Technology",
+    "mpn": "SK-100161",
+    "product_url": "https://www.skyrc.com/b6v2",
+    "works_with": [
+     "LiPo 1-6S",
+     "LiFe",
+     "Li-ion",
+     "NiMH 1-15S",
+     "Pb"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.skyrc.com/b6v2 - DC input 11-18V; charge wattage 60W; charge current 0.1-6A; discharge 5W / 0.1-2A; Li 1-6 cells, NiMH/NiCd 1-15 cells; weight 238g, read 2026-12-19",
+    "specs": {
+     "max_current_a": {
+      "value": 6,
+      "unit": "A"
+     },
+     "max_power_w": {
+      "value": 60,
+      "unit": "W"
+     },
+     "mass_g": {
+      "value": 238,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "fluke-87v",
+    "title": "Fluke 87V industrial true-RMS digital multimeter",
+    "category": "test_equipment",
+    "manufacturer": "Fluke Corporation",
+    "mpn": "87V",
+    "product_url": "https://www.fluke.com/en-us/product/electrical-testing/digital-multimeters/fluke-87v",
+    "works_with": [
+     "multimeter probes",
+     "4 mm banana test leads",
+     "battery packs",
+     "wiring harness continuity",
+     "VFD motor drives"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.fluke.com/en-us/product/electrical-testing/digital-multimeters/fluke-87v - specifications tab: DC voltage max 1000 V accuracy ±(0.05% + 1); DC/AC current max 10 A (20 A for 30 s); weight 355 g (624 g with holster); CAT III 1000 V / CAT IV 600 V, read 2026-12-19",
+    "specs": {
+     "max_voltage_v": {
+      "value": 1000,
+      "unit": "V"
+     },
+     "max_current_a": {
+      "value": 10,
+      "unit": "A"
+     },
+     "accuracy_pct": {
+      "value": 0.05,
+      "unit": "%"
+     },
+     "mass_g": {
+      "value": 355,
+      "unit": "g"
+     }
+    },
+    "notes": "accuracy_pct is the best DC-volts figure, % of reading plus 1 count; 20 A for 30 s max"
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "fluke-117",
+    "title": "Fluke 117 electrician's true-RMS multimeter with non-contact voltage",
+    "category": "test_equipment",
+    "manufacturer": "Fluke Corporation",
+    "mpn": "117",
+    "product_url": "https://www.fluke.com/en-us/product/electrical-testing/digital-multimeters/fluke-117",
+    "works_with": [
+     "multimeter probes",
+     "4 mm banana test leads",
+     "battery packs",
+     "wiring harness continuity"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.fluke.com/en-us/product/electrical-testing/digital-multimeters/fluke-117 - specifications: max voltage any terminal to earth 600 V; DC volts accuracy 0.5% + 2; DC amps range 10.00 A (20 A for 30 s); weight 550 g; CAT III 600 V, read 2026-12-19",
+    "specs": {
+     "max_voltage_v": {
+      "value": 600,
+      "unit": "V"
+     },
+     "max_current_a": {
+      "value": 10,
+      "unit": "A"
+     },
+     "accuracy_pct": {
+      "value": 0.5,
+      "unit": "%"
+     },
+     "mass_g": {
+      "value": 550,
+      "unit": "g"
+     }
+    },
+    "notes": "accuracy_pct is DC volts, % of reading plus 2 counts"
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "fluke-17b-plus",
+    "title": "Fluke 17B+ digital multimeter",
+    "category": "test_equipment",
+    "manufacturer": "Fluke Corporation",
+    "mpn": "17B+",
+    "product_url": "https://www.fluke.com/en-us/product/electrical-testing/digital-multimeters/fluke-17b-plus",
+    "works_with": [
+     "multimeter probes",
+     "4 mm banana test leads",
+     "battery packs",
+     "wiring harness continuity"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.fluke.com/en-us/product/electrical-testing/digital-multimeters/fluke-17b-plus - specifications: DC volts ranges to 1000 V accuracy 0.5% + 3; DC current A range 10.00 A; max voltage terminal to earth 1000 V; weight 455 g, read 2026-12-19",
+    "specs": {
+     "max_voltage_v": {
+      "value": 1000,
+      "unit": "V"
+     },
+     "max_current_a": {
+      "value": 10,
+      "unit": "A"
+     },
+     "accuracy_pct": {
+      "value": 0.5,
+      "unit": "%"
+     },
+     "mass_g": {
+      "value": 455,
+      "unit": "g"
+     }
+    },
+    "notes": "accuracy_pct is DC volts, % of reading plus 3 digits"
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "fluke-323",
+    "title": "Fluke 323 true-RMS clamp meter (400 A AC)",
+    "category": "test_equipment",
+    "manufacturer": "Fluke Corporation",
+    "mpn": "323",
+    "product_url": "https://www.fluke.com/en-us/product/electrical-testing/clamp-meters/fluke-323",
+    "works_with": [
+     "AC mains conductors up to 30 mm diameter",
+     "4 mm banana test leads"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.fluke.com/en-us/product/electrical-testing/clamp-meters/fluke-323 - specifications: AC current range 400.0 A accuracy 2% ±5 digits (45-65 Hz); AC/DC voltage 600.0 V (DC 1.0% ±5 digits); max wire diameter 30 mm; weight 265 g; CAT III 600 V, read 2026-12-19",
+    "specs": {
+     "max_voltage_v": {
+      "value": 600,
+      "unit": "V"
+     },
+     "max_current_a": {
+      "value": 400,
+      "unit": "A"
+     },
+     "accuracy_pct": {
+      "value": 1.0,
+      "unit": "%"
+     },
+     "mass_g": {
+      "value": 265,
+      "unit": "g"
+     }
+    },
+    "notes": "no DC current function; accuracy_pct is DC volts"
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "fluke-376-fc",
+    "title": "Fluke 376 FC true-RMS clamp meter with iFlex",
+    "category": "test_equipment",
+    "manufacturer": "Fluke Corporation",
+    "mpn": "376 FC",
+    "product_url": "https://www.fluke.com/en-us/product/electrical-testing/clamp-meters/fluke-376-fc",
+    "works_with": [
+     "DC battery and ESC current",
+     "iFlex i2500 flexible current probes",
+     "Fluke Connect"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.fluke.com/en-us/product/electrical-testing/clamp-meters/fluke-376-fc - specifications: AC/DC current via jaw 999.9 A (2% ±5 digits), via iFlex probe 2500 A AC; AC/DC voltage 1000 V (1% ±5 digits); weight 395 g, read 2026-12-19",
+    "specs": {
+     "max_voltage_v": {
+      "value": 1000,
+      "unit": "V"
+     },
+     "max_current_a": {
+      "value": 999.9,
+      "unit": "A"
+     },
+     "accuracy_pct": {
+      "value": 1.0,
+      "unit": "%"
+     },
+     "mass_g": {
+      "value": 395,
+      "unit": "g"
+     }
+    },
+    "notes": "2500 A AC with iFlex probe; max_current_a is the jaw range (AC/DC)"
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "fluke-1587-fc",
+    "title": "Fluke 1587 FC insulation multimeter (insulation tester + DMM)",
+    "category": "test_equipment",
+    "manufacturer": "Fluke Corporation",
+    "mpn": "1587 FC",
+    "product_url": "https://www.fluke.com/en-us/product/electrical-testing/insulation-testers/fluke-1587-fc",
+    "works_with": [
+     "insulation resistance of wiring harnesses",
+     "motor windings",
+     "4 mm banana test leads"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.fluke.com/en-us/product/electrical-testing/insulation-testers/fluke-1587-fc - specifications: insulation test voltages 50, 100, 250, 500, 1000 V, range 0.01 MOhm to 2 GOhm; DC voltage to 1000 V accuracy ±(0.09% + 2); max voltage any terminal 1000 V; weight 550 g, read 2026-12-19",
+    "specs": {
+     "max_voltage_v": {
+      "value": 1000,
+      "unit": "V"
+     },
+     "accuracy_pct": {
+      "value": 0.09,
+      "unit": "%"
+     },
+     "mass_g": {
+      "value": 550,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "saleae-logic-8",
+    "title": "Saleae Logic 8 USB logic analyser (8 channels)",
+    "category": "test_equipment",
+    "manufacturer": "Saleae",
+    "mpn": "Logic 8",
+    "product_url": "https://www.saleae.com/",
+    "works_with": [
+     "UART",
+     "SPI",
+     "I2C",
+     "CAN",
+     "DShot",
+     "1.2 V to 5 V logic"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://support.saleae.com/user-guide/supported-voltages - Logic 8: fixed threshold VIL 0.6 V / VIH 1.2 V; over-voltage protection provides safety to +/- 25 V, read 2026-12-19",
+    "specs": {
+     "max_voltage_v": {
+      "value": 25,
+      "unit": "V"
+     }
+    },
+    "notes": "max_voltage_v is the input over-voltage protection, not a measurement range"
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "saleae-logic-pro-8",
+    "title": "Saleae Logic Pro 8 USB 3 logic analyser (8 channels)",
+    "category": "test_equipment",
+    "manufacturer": "Saleae",
+    "mpn": "Logic Pro 8",
+    "product_url": "https://www.saleae.com/",
+    "works_with": [
+     "UART",
+     "SPI",
+     "I2C",
+     "CAN",
+     "DShot",
+     "1.2 V to 5 V logic"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://support.saleae.com/user-guide/supported-voltages - Logic Pro 8 and Logic Pro 16: three selectable thresholds; over-voltage protection provides safety to +/- 25 V, read 2026-12-19",
+    "specs": {
+     "max_voltage_v": {
+      "value": 25,
+      "unit": "V"
+     }
+    },
+    "notes": "max_voltage_v is the input over-voltage protection, not a measurement range"
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "saleae-logic-pro-16",
+    "title": "Saleae Logic Pro 16 USB 3 logic analyser (16 channels)",
+    "category": "test_equipment",
+    "manufacturer": "Saleae",
+    "mpn": "Logic Pro 16",
+    "product_url": "https://www.saleae.com/",
+    "works_with": [
+     "UART",
+     "SPI",
+     "I2C",
+     "CAN",
+     "DShot",
+     "1.2 V to 5 V logic"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://support.saleae.com/user-guide/supported-voltages - Logic Pro 8 and Logic Pro 16: three selectable thresholds; over-voltage protection provides safety to +/- 25 V, read 2026-12-19",
+    "specs": {
+     "max_voltage_v": {
+      "value": 25,
+      "unit": "V"
+     }
+    },
+    "notes": "max_voltage_v is the input over-voltage protection, not a measurement range"
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "korad-ka3005p",
+    "title": "KORAD KA3005P programmable single-output linear DC bench power supply, 0-30 V / 0-5 A",
+    "category": "power_supply",
+    "manufacturer": "Dongguan KORAD Technology Co., Ltd.",
+    "mpn": "KA3005P",
+    "product_url": "https://www.koradtechnology.com/product/83.html",
+    "works_with": [
+     "bench power for prototypes",
+     "4 mm banana leads",
+     "current-limited first power-up"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.koradtechnology.com/product/83.html - KA series table: KA3005P voltage range 0-30V, current range 0-5A, voltage setup accuracy <=0.5%+20mV; weight 4.32 kg; USB and RS232 on P models, read 2026-12-19",
+    "specs": {
+     "max_voltage_v": {
+      "value": 30,
+      "unit": "V"
+     },
+     "max_current_a": {
+      "value": 5,
+      "unit": "A"
+     },
+     "accuracy_pct": {
+      "value": 0.5,
+      "unit": "%"
+     },
+     "mass_g": {
+      "value": 4320,
+      "unit": "g"
+     }
+    },
+    "notes": "accuracy_pct is the voltage setup accuracy % term plus a fixed mV term"
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "korad-ka3010p",
+    "title": "KORAD KA3010P programmable single-output linear DC bench power supply, 0-30 V / 0-10 A",
+    "category": "power_supply",
+    "manufacturer": "Dongguan KORAD Technology Co., Ltd.",
+    "mpn": "KA3010P",
+    "product_url": "https://www.koradtechnology.com/product/83.html",
+    "works_with": [
+     "bench power for prototypes",
+     "4 mm banana leads",
+     "current-limited first power-up"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.koradtechnology.com/product/83.html - KA series table: KA3010P voltage range 0-30V, current range 0-10A, voltage setup accuracy <=0.5%+20mV; weight 8.3 kg; USB and RS232 on P models, read 2026-12-19",
+    "specs": {
+     "max_voltage_v": {
+      "value": 30,
+      "unit": "V"
+     },
+     "max_current_a": {
+      "value": 10,
+      "unit": "A"
+     },
+     "accuracy_pct": {
+      "value": 0.5,
+      "unit": "%"
+     },
+     "mass_g": {
+      "value": 8300,
+      "unit": "g"
+     }
+    },
+    "notes": "accuracy_pct is the voltage setup accuracy % term plus a fixed mV term"
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "korad-ka6005p",
+    "title": "KORAD KA6005P programmable single-output linear DC bench power supply, 0-60 V / 0-5 A",
+    "category": "power_supply",
+    "manufacturer": "Dongguan KORAD Technology Co., Ltd.",
+    "mpn": "KA6005P",
+    "product_url": "https://www.koradtechnology.com/product/83.html",
+    "works_with": [
+     "bench power for prototypes",
+     "4 mm banana leads",
+     "current-limited first power-up"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.koradtechnology.com/product/83.html - KA series table: KA6005P voltage range 0-60V, current range 0-5A, voltage setup accuracy <=0.5%+300mV; weight 8 kg; USB and RS232 on P models, read 2026-12-19",
+    "specs": {
+     "max_voltage_v": {
+      "value": 60,
+      "unit": "V"
+     },
+     "max_current_a": {
+      "value": 5,
+      "unit": "A"
+     },
+     "accuracy_pct": {
+      "value": 0.5,
+      "unit": "%"
+     },
+     "mass_g": {
+      "value": 8000,
+      "unit": "g"
+     }
+    },
+    "notes": "accuracy_pct is the voltage setup accuracy % term plus a fixed mV term"
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "korad-kd3005p",
+    "title": "KORAD KD3005P programmable single-output linear DC bench power supply, 0-30 V / 0-5 A",
+    "category": "power_supply",
+    "manufacturer": "Dongguan KORAD Technology Co., Ltd.",
+    "mpn": "KD3005P",
+    "product_url": "https://www.koradtechnology.com/product/84.html",
+    "works_with": [
+     "bench power for prototypes",
+     "4 mm banana leads",
+     "current-limited first power-up"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.koradtechnology.com/product/84.html - KD series table: KD3005P voltage range 0-30V, current range 0-5A, voltage setup accuracy <=0.5%+20mV; weight 4.25 kg; USB and RS232 on P models, read 2026-12-19",
+    "specs": {
+     "max_voltage_v": {
+      "value": 30,
+      "unit": "V"
+     },
+     "max_current_a": {
+      "value": 5,
+      "unit": "A"
+     },
+     "accuracy_pct": {
+      "value": 0.5,
+      "unit": "%"
+     },
+     "mass_g": {
+      "value": 4250,
+      "unit": "g"
+     }
+    },
+    "notes": "accuracy_pct is the voltage setup accuracy % term plus a fixed mV term"
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "korad-kd6005p",
+    "title": "KORAD KD6005P programmable single-output linear DC bench power supply, 0-60 V / 0-5 A",
+    "category": "power_supply",
+    "manufacturer": "Dongguan KORAD Technology Co., Ltd.",
+    "mpn": "KD6005P",
+    "product_url": "https://www.koradtechnology.com/product/84.html",
+    "works_with": [
+     "bench power for prototypes",
+     "4 mm banana leads",
+     "current-limited first power-up"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.koradtechnology.com/product/84.html - KD series table: KD6005P voltage range 0-60V, current range 0-5A, voltage setup accuracy <=0.5%+30mV; weight 7.88 kg; USB and RS232 on P models, read 2026-12-19",
+    "specs": {
+     "max_voltage_v": {
+      "value": 60,
+      "unit": "V"
+     },
+     "max_current_a": {
+      "value": 5,
+      "unit": "A"
+     },
+     "accuracy_pct": {
+      "value": 0.5,
+      "unit": "%"
+     },
+     "mass_g": {
+      "value": 7880,
+      "unit": "g"
+     }
+    },
+    "notes": "accuracy_pct is the voltage setup accuracy % term plus a fixed mV term"
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "rigol-dp832",
+    "title": "RIGOL DP832 triple-output programmable linear DC power supply, 195 W (30 V/3 A x2, 5 V/3 A)",
+    "category": "power_supply",
+    "manufacturer": "RIGOL Technologies",
+    "mpn": "DP832",
+    "product_url": "https://www.batronix.com/shop/power-supplies/DP832.html",
+    "works_with": [
+     "bench power for prototypes",
+     "4 mm banana leads",
+     "current-limited first power-up"
+    ],
+    "source_kind": "supplier",
+    "source_ref": "https://www.batronix.com/shop/power-supplies/DP832.html - distributor spec table: outputs 1 and 2 0-30 V / 0-3 A, output 3 0-5 V / 0-3 A, output power max 195 W, voltage accuracy ±0.05% + 10 mV, weight 9.0 kg, read 2026-12-19",
+    "specs": {
+     "max_voltage_v": {
+      "value": 30,
+      "unit": "V"
+     },
+     "max_current_a": {
+      "value": 3,
+      "unit": "A"
+     },
+     "max_power_w": {
+      "value": 195,
+      "unit": "W"
+     },
+     "accuracy_pct": {
+      "value": 0.05,
+      "unit": "%"
+     },
+     "mass_g": {
+      "value": 9000,
+      "unit": "g"
+     }
+    },
+    "notes": "per-channel limits; listed as discontinued by some distributors in favour of DP932E"
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "siglent-spd3303x",
+    "title": "SIGLENT SPD3303X programmable linear DC power supply, three isolated outputs, 220 W",
+    "category": "power_supply",
+    "manufacturer": "SIGLENT Technologies",
+    "mpn": "SPD3303X",
+    "product_url": "https://siglentna.com/power-supplies/spd3303x-spd3303x-e-series-programmable-dc-power-supply/",
+    "works_with": [
+     "bench power for prototypes",
+     "4 mm banana leads",
+     "current-limited first power-up"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://siglentna.com/power-supplies/spd3303x-spd3303x-e-series-programmable-dc-power-supply/ - two 32 V/3.2 A channels plus 2.5/3.3/5 V 3.2 A, total 220 W; series 60 V max, parallel 6.4 A max; setting and readback accuracy voltage ±(0.03% of reading + 10 mV); 1 mV/1 mA resolution, read 2026-12-19",
+    "specs": {
+     "max_voltage_v": {
+      "value": 32,
+      "unit": "V"
+     },
+     "max_current_a": {
+      "value": 3.2,
+      "unit": "A"
+     },
+     "max_power_w": {
+      "value": 220,
+      "unit": "W"
+     },
+     "accuracy_pct": {
+      "value": 0.03,
+      "unit": "%"
+     }
+    },
+    "notes": "per-channel limits; series mode 60 V, parallel 6.4 A"
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "siglent-spd3303x-e",
+    "title": "SIGLENT SPD3303X-E programmable linear DC power supply, three isolated outputs, 220 W",
+    "category": "power_supply",
+    "manufacturer": "SIGLENT Technologies",
+    "mpn": "SPD3303X-E",
+    "product_url": "https://siglentna.com/power-supplies/spd3303x-spd3303x-e-series-programmable-dc-power-supply/",
+    "works_with": [
+     "bench power for prototypes",
+     "4 mm banana leads",
+     "current-limited first power-up"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://siglentna.com/power-supplies/spd3303x-spd3303x-e-series-programmable-dc-power-supply/ - two 32 V/3.2 A channels plus 2.5/3.3/5 V 3.2 A, total 220 W; setting and readback accuracy voltage ±(0.5% of reading + 2 digits); 10 mV/10 mA resolution, read 2026-12-19",
+    "specs": {
+     "max_voltage_v": {
+      "value": 32,
+      "unit": "V"
+     },
+     "max_current_a": {
+      "value": 3.2,
+      "unit": "A"
+     },
+     "max_power_w": {
+      "value": 220,
+      "unit": "W"
+     },
+     "accuracy_pct": {
+      "value": 0.5,
+      "unit": "%"
+     }
+    },
+    "notes": "per-channel limits; series mode 60 V, parallel 6.4 A"
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "joy-it-jt-rd6006-c",
+    "title": "Joy-iT JT-RD6006-C (Riden RD6006) programmable DC-DC bench power supply module, 60 V / 6 A / 360 W",
+    "category": "power_supply",
+    "manufacturer": "Joy-iT (Simac Electronics) / Hangzhou Ruideng (Riden)",
+    "mpn": "JT-RD6006-C",
+    "product_url": "https://joy-it.net/en/products/JT-RD6006-C",
+    "works_with": [
+     "bench power for prototypes",
+     "4 mm banana leads",
+     "current-limited first power-up",
+     "external DC input supply"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://joy-it.net/en/products/JT-RD6006-C - technical data: output voltage 0-60 V DC, output current 0-6 A, output power 0-360 W, output voltage accuracy ±0.3% + 5 digits, current accuracy ±0.5% + 5 digits, read 2026-12-19",
+    "specs": {
+     "max_voltage_v": {
+      "value": 60,
+      "unit": "V"
+     },
+     "max_current_a": {
+      "value": 6,
+      "unit": "A"
+     },
+     "max_power_w": {
+      "value": 360,
+      "unit": "W"
+     },
+     "accuracy_pct": {
+      "value": 0.3,
+      "unit": "%"
+     }
+    },
+    "notes": "Riden RD6006 sold under Joy-iT brand; needs a separate DC input supply"
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "uni-t-ut61e-plus",
+    "title": "UNI-T UT61E+ 22000-count true-RMS digital multimeter",
+    "category": "test_equipment",
+    "manufacturer": "Uni-Trend Technology (UNI-T)",
+    "mpn": "UT61E+",
+    "product_url": "https://meters.uni-trend.com/product/ut61plus-series/",
+    "works_with": [
+     "multimeter probes",
+     "4 mm banana test leads",
+     "battery packs",
+     "wiring harness continuity"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://meters.uni-trend.com/product/ut61plus-series/ - UT61+ series spec table: UT61E+ DC voltage 1000 V ±(0.05%+5), DC current 10 A ±(0.5%+10); product net weight 350 g, read 2026-12-19",
+    "specs": {
+     "max_voltage_v": {
+      "value": 1000,
+      "unit": "V"
+     },
+     "max_current_a": {
+      "value": 10,
+      "unit": "A"
+     },
+     "accuracy_pct": {
+      "value": 0.05,
+      "unit": "%"
+     },
+     "mass_g": {
+      "value": 350,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "uni-t-ut61d-plus",
+    "title": "UNI-T UT61D+ 6000-count true-RMS digital multimeter",
+    "category": "test_equipment",
+    "manufacturer": "Uni-Trend Technology (UNI-T)",
+    "mpn": "UT61D+",
+    "product_url": "https://meters.uni-trend.com/product/ut61plus-series/",
+    "works_with": [
+     "multimeter probes",
+     "4 mm banana test leads",
+     "battery packs",
+     "wiring harness continuity"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://meters.uni-trend.com/product/ut61plus-series/ - UT61+ series spec table: UT61D+ DC voltage 1000 V ±(0.5%+3), DC current 20 A ±(1%+2); product net weight 350 g, read 2026-12-19",
+    "specs": {
+     "max_voltage_v": {
+      "value": 1000,
+      "unit": "V"
+     },
+     "max_current_a": {
+      "value": 20,
+      "unit": "A"
+     },
+     "accuracy_pct": {
+      "value": 0.5,
+      "unit": "%"
+     },
+     "mass_g": {
+      "value": 350,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "brymen-bm235",
+    "title": "Brymen BM235 true-RMS digital multimeter (AutoV LoZ, VFD)",
+    "category": "test_equipment",
+    "manufacturer": "Brymen Technology Corporation",
+    "mpn": "BM235",
+    "works_with": [
+     "multimeter probes",
+     "4 mm banana test leads",
+     "battery packs",
+     "wiring harness continuity"
+    ],
+    "source_kind": "datasheet",
+    "source_ref": "https://www.welectron.com/mediafiles/datasheets/brymen/Brymen_BM230_Datasheet.pdf - Brymen BM230 series datasheet: DC voltage 60 mV-1000 V accuracy 0.3% + 2d; A ranges to 10.00 A (20 A for 30 s); V overload 1100 V; weight approx. 334 g with holster, read 2026-12-19",
+    "specs": {
+     "max_voltage_v": {
+      "value": 1000,
+      "unit": "V"
+     },
+     "max_current_a": {
+      "value": 10,
+      "unit": "A"
+     },
+     "accuracy_pct": {
+      "value": 0.3,
+      "unit": "%"
+     },
+     "mass_g": {
+      "value": 334,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "rigol-dho804",
+    "title": "RIGOL DHO804 12-bit digital oscilloscope, 70 MHz, 4 channels, 1.25 GSa/s",
+    "category": "test_equipment",
+    "manufacturer": "RIGOL Technologies",
+    "mpn": "DHO804",
+    "product_url": "https://www.rigol.com/intl/products/oscilloscope/DHO800.html",
+    "works_with": [
+     "PWM and DShot signals",
+     "I2C, SPI, RS232, CAN decode",
+     "USB-C power bank supply"
+    ],
+    "source_kind": "datasheet",
+    "source_ref": "https://www.rigol.com/dam/global/downloads/brochures/en/data-sheet/oscilloscopes/DHO800_DataSheet_EN.pdf - DHO800 datasheet: DHO804 70 MHz, 1.25 GSa/s, 25 Mpts, 4CH; maximum input voltage CAT I 300 Vrms, 400 Vpk (DC + Vpeak); DC gain accuracy ±1% (>5 mV/div); weight package excluded 1.78 kg, read 2026-12-19",
+    "specs": {
+     "max_voltage_v": {
+      "value": 400,
+      "unit": "V"
+     },
+     "accuracy_pct": {
+      "value": 1,
+      "unit": "%"
+     },
+     "mass_g": {
+      "value": 1780,
+      "unit": "g"
+     }
+    },
+    "notes": "max_voltage_v is the 400 Vpk input limit (300 Vrms CAT I)"
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "rigol-dho814",
+    "title": "RIGOL DHO814 12-bit digital oscilloscope, 100 MHz, 4 channels, 1.25 GSa/s",
+    "category": "test_equipment",
+    "manufacturer": "RIGOL Technologies",
+    "mpn": "DHO814",
+    "product_url": "https://www.rigol.com/intl/products/oscilloscope/DHO800.html",
+    "works_with": [
+     "PWM and DShot signals",
+     "I2C, SPI, RS232, CAN decode",
+     "USB-C power bank supply"
+    ],
+    "source_kind": "datasheet",
+    "source_ref": "https://www.rigol.com/dam/global/downloads/brochures/en/data-sheet/oscilloscopes/DHO800_DataSheet_EN.pdf - DHO800 datasheet: DHO814 100 MHz, 1.25 GSa/s, 25 Mpts, 4CH; maximum input voltage CAT I 300 Vrms, 400 Vpk (DC + Vpeak); DC gain accuracy ±1% (>5 mV/div); weight package excluded 1.78 kg, read 2026-12-19",
+    "specs": {
+     "max_voltage_v": {
+      "value": 400,
+      "unit": "V"
+     },
+     "accuracy_pct": {
+      "value": 1,
+      "unit": "%"
+     },
+     "mass_g": {
+      "value": 1780,
+      "unit": "g"
+     }
+    },
+    "notes": "max_voltage_v is the 400 Vpk input limit (300 Vrms CAT I)"
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "rigol-dho802",
+    "title": "RIGOL DHO802 12-bit digital oscilloscope, 70 MHz, 2 channels, 1.25 GSa/s",
+    "category": "test_equipment",
+    "manufacturer": "RIGOL Technologies",
+    "mpn": "DHO802",
+    "product_url": "https://www.rigol.com/intl/products/oscilloscope/DHO800.html",
+    "works_with": [
+     "PWM and DShot signals",
+     "I2C, SPI, RS232, CAN decode",
+     "USB-C power bank supply"
+    ],
+    "source_kind": "datasheet",
+    "source_ref": "https://www.rigol.com/dam/global/downloads/brochures/en/data-sheet/oscilloscopes/DHO800_DataSheet_EN.pdf - DHO800 datasheet: DHO802 70 MHz, 1.25 GSa/s, 25 Mpts, 2CH; maximum input voltage CAT I 300 Vrms, 400 Vpk (DC + Vpeak); DC gain accuracy ±1% (>5 mV/div); weight package excluded 1.78 kg, read 2026-12-19",
+    "specs": {
+     "max_voltage_v": {
+      "value": 400,
+      "unit": "V"
+     },
+     "accuracy_pct": {
+      "value": 1,
+      "unit": "%"
+     },
+     "mass_g": {
+      "value": 1780,
+      "unit": "g"
+     }
+    },
+    "notes": "max_voltage_v is the 400 Vpk input limit (300 Vrms CAT I)"
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "owon-hds272s",
+    "title": "OWON HDS272S handheld 70 MHz 2-channel oscilloscope with 20000-count multimeter and 25 MHz generator",
+    "category": "test_equipment",
+    "manufacturer": "OWON Technology (Lilliput)",
+    "mpn": "HDS272S",
+    "works_with": [
+     "field ESC and motor waveforms",
+     "battery and harness voltage checks"
+    ],
+    "source_kind": "datasheet",
+    "source_ref": "https://cdn.shopify.com/s/files/1/0527/2692/3444/files/HDS242_specifications.pdf - OWON HDS242/HDS272 specification sheet: HDS272S 70 MHz; scope max input voltage 400 V (DC+AC, pk-pk); multimeter DC 1000 V ±(0.3%+3) on 2-200 V ranges, max input current 10 A, read 2026-12-19",
+    "specs": {
+     "max_voltage_v": {
+      "value": 1000,
+      "unit": "V"
+     },
+     "max_current_a": {
+      "value": 10,
+      "unit": "A"
+     },
+     "accuracy_pct": {
+      "value": 0.3,
+      "unit": "%"
+     }
+    },
+    "notes": "max_voltage_v/max_current_a are the multimeter limits; scope input limit is 400 V pk-pk"
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "pico-picoscope-2204a",
+    "title": "Pico Technology PicoScope 2204A USB oscilloscope, 2 channels, 10 MHz",
+    "category": "test_equipment",
+    "manufacturer": "Pico Technology",
+    "mpn": "2204A",
+    "product_url": "https://www.picotech.com/oscilloscope/2000/picoscope-2000-specifications",
+    "works_with": [
+     "PC (PicoScope 7)",
+     "serial decode UART/I2C/SPI/CAN"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.picotech.com/oscilloscope/2000/picoscope-2000-specifications - PicoScope 2000 specifications table: 2204A bandwidth 10 MHz; input ranges to ±20 V; DC accuracy ±3% of full scale ±200 uV; overvoltage protection ±100 V (DC + AC peak); weight < 0.2 kg, read 2026-12-19",
+    "specs": {
+     "max_voltage_v": {
+      "value": 100,
+      "unit": "V"
+     },
+     "accuracy_pct": {
+      "value": 3,
+      "unit": "%"
+     }
+    },
+    "notes": "max_voltage_v is the overvoltage protection; measurement input range is ±20 V; weight given only as < 0.2 kg"
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "pico-picoscope-2206b",
+    "title": "Pico Technology PicoScope 2206B USB oscilloscope, 2 channels, 50 MHz",
+    "category": "test_equipment",
+    "manufacturer": "Pico Technology",
+    "mpn": "2206B",
+    "product_url": "https://www.picotech.com/oscilloscope/2000/picoscope-2000-specifications",
+    "works_with": [
+     "PC (PicoScope 7)",
+     "serial decode UART/I2C/SPI/CAN"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.picotech.com/oscilloscope/2000/picoscope-2000-specifications - PicoScope 2000 specifications table: 2206B bandwidth 50 MHz; input ranges to ±20 V; DC accuracy ±3% of full scale ±200 uV; overvoltage protection ±100 V (DC + AC peak); weight < 0.2 kg, read 2026-12-19",
+    "specs": {
+     "max_voltage_v": {
+      "value": 100,
+      "unit": "V"
+     },
+     "accuracy_pct": {
+      "value": 3,
+      "unit": "%"
+     }
+    },
+    "notes": "max_voltage_v is the overvoltage protection; measurement input range is ±20 V; weight given only as < 0.2 kg"
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "pico-picoscope-2208b",
+    "title": "Pico Technology PicoScope 2208B USB oscilloscope, 2 channels, 100 MHz",
+    "category": "test_equipment",
+    "manufacturer": "Pico Technology",
+    "mpn": "2208B",
+    "product_url": "https://www.picotech.com/oscilloscope/2000/picoscope-2000-specifications",
+    "works_with": [
+     "PC (PicoScope 7)",
+     "serial decode UART/I2C/SPI/CAN"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.picotech.com/oscilloscope/2000/picoscope-2000-specifications - PicoScope 2000 specifications table: 2208B bandwidth 100 MHz; input ranges to ±20 V; DC accuracy ±3% of full scale ±200 uV; overvoltage protection ±100 V (DC + AC peak); weight < 0.2 kg, read 2026-12-19",
+    "specs": {
+     "max_voltage_v": {
+      "value": 100,
+      "unit": "V"
+     },
+     "accuracy_pct": {
+      "value": 3,
+      "unit": "%"
+     }
+    },
+    "notes": "max_voltage_v is the overvoltage protection; measurement input range is ±20 V; weight given only as < 0.2 kg"
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "fluke-179",
+    "title": "Fluke 179 true-RMS digital multimeter",
+    "category": "test_equipment",
+    "manufacturer": "Fluke Corporation",
+    "mpn": "179",
+    "product_url": "https://www.fluke.com/en-us/product/electrical-testing/digital-multimeters/fluke-179",
+    "works_with": [
+     "multimeter probes",
+     "4 mm banana test leads",
+     "battery packs",
+     "wiring harness continuity"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.fluke.com/en-us/product/electrical-testing/digital-multimeters/fluke-179 - specifications: voltage DC max 1000 V accuracy ±(0.09% + 2); current DC max 10 A; weight 420 g; 1000 V CAT III / 600 V CAT IV, read 2026-12-19",
+    "specs": {
+     "max_voltage_v": {
+      "value": 1000,
+      "unit": "V"
+     },
+     "max_current_a": {
+      "value": 10,
+      "unit": "A"
+     },
+     "accuracy_pct": {
+      "value": 0.09,
+      "unit": "%"
+     },
+     "mass_g": {
+      "value": 420,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "fluke-289",
+    "title": "Fluke 289 true-RMS data logging multimeter",
+    "category": "test_equipment",
+    "manufacturer": "Fluke Corporation",
+    "mpn": "289",
+    "product_url": "https://www.fluke.com/en-us/product/electrical-testing/digital-multimeters/fluke-289",
+    "works_with": [
+     "multimeter probes",
+     "4 mm banana test leads",
+     "battery packs",
+     "wiring harness continuity",
+     "trend logging of battery discharge"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.fluke.com/en-us/product/electrical-testing/digital-multimeters/fluke-289 - specifications: DC volts to 1000.0 V basic accuracy 0.025%; DC current to 10.000 A; max voltage terminal to earth 1000 V; weight 870.9 g, read 2026-12-19",
+    "specs": {
+     "max_voltage_v": {
+      "value": 1000,
+      "unit": "V"
+     },
+     "max_current_a": {
+      "value": 10,
+      "unit": "A"
+     },
+     "accuracy_pct": {
+      "value": 0.025,
+      "unit": "%"
+     },
+     "mass_g": {
+      "value": 870.9,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "fluke-113",
+    "title": "Fluke 113 utility multimeter",
+    "category": "test_equipment",
+    "manufacturer": "Fluke Corporation",
+    "mpn": "113",
+    "product_url": "https://www.fluke.com/en-us/product/electrical-testing/digital-multimeters/fluke-113",
+    "works_with": [
+     "multimeter probes",
+     "4 mm banana test leads",
+     "battery packs",
+     "wiring harness continuity"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.fluke.com/en-us/product/electrical-testing/digital-multimeters/fluke-113 - specifications: max voltage between any terminal and earth ground 600 V; weight 404 g; CAT IV 600 V, read 2026-12-19",
+    "specs": {
+     "max_voltage_v": {
+      "value": 600,
+      "unit": "V"
+     },
+     "mass_g": {
+      "value": 404,
+      "unit": "g"
+     }
+    },
+    "notes": "no current function"
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "fluke-107",
+    "title": "Fluke 107 pocket digital multimeter",
+    "category": "test_equipment",
+    "manufacturer": "Fluke Corporation",
+    "mpn": "107",
+    "product_url": "https://www.fluke.com/en-us/product/electrical-testing/digital-multimeters/fluke-107",
+    "works_with": [
+     "multimeter probes",
+     "4 mm banana test leads",
+     "battery packs",
+     "wiring harness continuity"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.fluke.com/en-us/product/electrical-testing/digital-multimeters/fluke-107 - specifications: DC voltage ranges to 600.0 V accuracy 0.5 % + 3; AC/DC current to 10.00 A; weight 200 g, read 2026-12-19",
+    "specs": {
+     "max_voltage_v": {
+      "value": 600,
+      "unit": "V"
+     },
+     "max_current_a": {
+      "value": 10,
+      "unit": "A"
+     },
+     "accuracy_pct": {
+      "value": 0.5,
+      "unit": "%"
+     },
+     "mass_g": {
+      "value": 200,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "fluke-325",
+    "title": "Fluke 325 true-RMS AC/DC clamp meter (400 A)",
+    "category": "test_equipment",
+    "manufacturer": "Fluke Corporation",
+    "mpn": "325",
+    "product_url": "https://www.fluke.com/en-us/product/electrical-testing/clamp-meters/fluke-325",
+    "works_with": [
+     "DC battery leads and ESC power wiring",
+     "4 mm banana test leads"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.fluke.com/en-us/product/electrical-testing/clamp-meters/fluke-325 - specifications: AC and DC current 40.00 A / 400.0 A, 2% ±5 digits; DC voltage 600.0 V 1.0% ±5 digits; weight 283 g; CAT III 600 V, read 2026-12-19",
+    "specs": {
+     "max_voltage_v": {
+      "value": 600,
+      "unit": "V"
+     },
+     "max_current_a": {
+      "value": 400,
+      "unit": "A"
+     },
+     "accuracy_pct": {
+      "value": 1.0,
+      "unit": "%"
+     },
+     "mass_g": {
+      "value": 283,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "fluke-374-fc",
+    "title": "Fluke 374 FC true-RMS AC/DC clamp meter with iFlex",
+    "category": "test_equipment",
+    "manufacturer": "Fluke Corporation",
+    "mpn": "374 FC",
+    "product_url": "https://www.fluke.com/en-us/product/electrical-testing/clamp-meters/fluke-374-fc",
+    "works_with": [
+     "DC battery leads and ESC power wiring",
+     "iFlex i2500 flexible current probes",
+     "Fluke Connect"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.fluke.com/en-us/product/electrical-testing/clamp-meters/fluke-374-fc - specifications: AC and DC current via jaw 600.0 A (DC 2% ±5 digits); AC via iFlex 2500 A; DC voltage 1000 V 1% ±5 digits; jaw opening 34 mm; weight 395 g, read 2026-12-19",
+    "specs": {
+     "max_voltage_v": {
+      "value": 1000,
+      "unit": "V"
+     },
+     "max_current_a": {
+      "value": 600,
+      "unit": "A"
+     },
+     "accuracy_pct": {
+      "value": 1.0,
+      "unit": "%"
+     },
+     "mass_g": {
+      "value": 395,
+      "unit": "g"
+     }
+    },
+    "notes": "2500 A AC with iFlex probe"
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "fluke-1507",
+    "title": "Fluke 1507 insulation resistance tester (50-1000 V)",
+    "category": "test_equipment",
+    "manufacturer": "Fluke Corporation",
+    "mpn": "1507",
+    "product_url": "https://www.fluke.com/en-us/product/electrical-testing/insulation-testers/fluke-1507",
+    "works_with": [
+     "insulation resistance of wiring harnesses",
+     "earth bond continuity"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.fluke.com/en-us/product/electrical-testing/insulation-testers/fluke-1507 - specifications: insulation test voltages 50, 100, 250, 500, 1000 V, range 0.01 MOhm to 10 GOhm; earth bond resistance 20 Ohm range with >200 mA; max voltage applied to any terminal 600 V AC rms or DC; weight 550 g, read 2026-12-19",
+    "specs": {
+     "max_voltage_v": {
+      "value": 1000,
+      "unit": "V"
+     },
+     "mass_g": {
+      "value": 550,
+      "unit": "g"
+     }
+    },
+    "notes": "max_voltage_v is the highest insulation test voltage; terminal input limit is 600 V"
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "cirris-ch2",
+    "title": "Cirris CH2 high-voltage cable and wiring harness tester (hipot to 1500 VDC / 1070 VAC)",
+    "category": "test_equipment",
+    "manufacturer": "Cirris Systems Corporation",
+    "mpn": "CH2",
+    "product_url": "https://cirris.com/product/ch2/",
+    "works_with": [
+     "wiring harness continuity and hipot",
+     "backplanes",
+     "Cirris adapters"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://cirris.com/product/ch2/ - specifications: test points up to 800 per box in 160-point increments, 100,000 max; low-voltage 2.5 V max; hipot DC 100 to 1500 VDC ±5%, AC 100 to 1070 VAC ±5%; current limit 10 uA to 2.5 mA; weight 42 lbs (19 kg) fully loaded; replaced by 8250, read 2026-12-19",
+    "specs": {
+     "max_voltage_v": {
+      "value": 1500,
+      "unit": "V"
+     },
+     "mass_g": {
+      "value": 19000,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "cirris-8250",
+    "title": "Cirris 8250 high-voltage cable and harness tester (64 to 100,000+ test points)",
+    "category": "test_equipment",
+    "manufacturer": "Cirris Systems Corporation",
+    "mpn": "8250",
+    "product_url": "https://cirris.com/8250-tester/",
+    "works_with": [
+     "wiring harness continuity and hipot",
+     "backplanes",
+     "active components via flex test points"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://cirris.com/8250-tester/ - specifications: 64 to 100,000+ test points in 64-point increments; hipot 10 to 1500 VDC ±5% ±5 V or 10 to 1070 VAC ±5% ±5 V; current limit 10 uA to 2.5 mA; LV current 0.1 uA to 10 mA, read 2026-12-19",
+    "specs": {
+     "max_voltage_v": {
+      "value": 1500,
+      "unit": "V"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "gw-instek-gpt-9804",
+    "title": "GW Instek GPT-9804 4-in-1 electrical safety tester (AC/DC hipot, insulation resistance, ground bond)",
+    "category": "test_equipment",
+    "manufacturer": "Good Will Instrument Co. (GW Instek)",
+    "mpn": "GPT-9804",
+    "product_url": "https://www.gwinstek.com/en-US/products/detail/GPT-9800",
+    "works_with": [
+     "hipot testing of mains-powered products and harnesses"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.gwinstek.com/en-US/products/detail/GPT-9800 - GPT-9800 series page: AC withstanding 5 kV/40 mA, DC withstanding 6 kV/10 mA, insulation resistance DC 50-1000 V, ground bond AC 30 A max; AC 200 VA output capacity; GPT-9804 is the 4-in-1 model, read 2026-12-19",
+    "specs": {
+     "max_voltage_v": {
+      "value": 6000,
+      "unit": "V"
+     },
+     "max_power_w": {
+      "value": 200,
+      "unit": "W"
+     }
+    },
+    "notes": "max_voltage_v is the DC withstand limit (AC 5 kV); max_power_w is the AC output capacity"
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "gw-instek-gpt-9801",
+    "title": "GW Instek GPT-9801 AC withstanding (hipot) tester, 5 kV",
+    "category": "test_equipment",
+    "manufacturer": "Good Will Instrument Co. (GW Instek)",
+    "mpn": "GPT-9801",
+    "product_url": "https://www.gwinstek.com/en-US/products/detail/GPT-9800",
+    "works_with": [
+     "hipot testing of mains-powered products and harnesses"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.gwinstek.com/en-US/products/detail/GPT-9800 - GPT-9800 series page: GPT-9801 performs AC withstanding test; AC withstanding 5 kV/40 mA; AC 200 VA maximum output capacity, read 2026-12-19",
+    "specs": {
+     "max_voltage_v": {
+      "value": 5000,
+      "unit": "V"
+     },
+     "max_power_w": {
+      "value": 200,
+      "unit": "W"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "uni-t-ut210e",
+    "title": "UNI-T UT210E mini AC/DC clamp meter (100 A)",
+    "category": "test_equipment",
+    "manufacturer": "Uni-Trend Technology (UNI-T)",
+    "mpn": "UT210E",
+    "product_url": "https://meters.uni-trend.com/product/ut210-series/",
+    "works_with": [
+     "DC battery leads and ESC power wiring",
+     "small-gauge harness branches"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://meters.uni-trend.com/product/ut210-series/ - UT210 series spec table: UT210E AC and DC current range 100 A, AC/DC voltage 600 V, jaw opening 17 mm; product net weight UT210C/D/E 170 g, read 2026-12-19",
+    "specs": {
+     "max_voltage_v": {
+      "value": 600,
+      "unit": "V"
+     },
+     "max_current_a": {
+      "value": 100,
+      "unit": "A"
+     },
+     "mass_g": {
+      "value": 170,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "siglent-sds1104x-e",
+    "title": "SIGLENT SDS1104X-E super phosphor digital oscilloscope, 100 MHz, 4 channels, 1 GSa/s",
+    "category": "test_equipment",
+    "manufacturer": "SIGLENT Technologies",
+    "mpn": "SDS1104X-E",
+    "product_url": "https://siglentna.com/digital-oscilloscopes/sds1000x-e-series-super-phosphor-oscilloscopes/",
+    "works_with": [
+     "PWM and DShot signals",
+     "serial decode"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://siglentna.com/digital-oscilloscopes/sds1000x-e-series-super-phosphor-oscilloscopes/ - SDS1000X-E series comparison table: SDS1104X-E 100 MHz, 4 channels, 1 GSa/s, 7 Mpts/CH (14 Mpts interleaved); 500 uV/div to 10 V/div, read 2026-12-19",
+    "specs": {},
+    "notes": "input voltage limit and weight not on the product page; the linked datasheet PDF returned 404"
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "siglent-sds1202x-e",
+    "title": "SIGLENT SDS1202X-E super phosphor digital oscilloscope, 200 MHz, 2+EXT channels, 1 GSa/s",
+    "category": "test_equipment",
+    "manufacturer": "SIGLENT Technologies",
+    "mpn": "SDS1202X-E",
+    "product_url": "https://siglentna.com/digital-oscilloscopes/sds1000x-e-series-super-phosphor-oscilloscopes/",
+    "works_with": [
+     "PWM and DShot signals",
+     "serial decode"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://siglentna.com/digital-oscilloscopes/sds1000x-e-series-super-phosphor-oscilloscopes/ - SDS1000X-E series comparison table: SDS1202X-E 200 MHz, 2+EXT channels, 1 GSa/s, 7 Mpts/CH (14 Mpts interleaved); 500 uV/div to 10 V/div, read 2026-12-19",
+    "specs": {},
+    "notes": "input voltage limit and weight not on the product page; the linked datasheet PDF returned 404"
+   }
+  }
+ ]
+}

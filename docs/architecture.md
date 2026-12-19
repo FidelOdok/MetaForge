@@ -959,7 +959,7 @@ rest of the library, searched by `library.search`, and served at
 with the
 `library.list_*`, `get_*`, `register_*` and `update_*` tools. A seed in
 `twin_core/library/data/reference/` (`reference_seed.py`) adds what the
-library lacks by kind and name and never overwrites. It holds 1,287 entries,
+library lacks by kind and name and never overwrites. It holds 1,474 entries,
 each read from its maker's, publisher's, regulator's or repository's own page
 on the day recorded: 859 drone software projects from the MetaForge drone
 software survey (licence, last commit and activity read from each
@@ -968,9 +968,11 @@ recorded as such); 384 stock forms (carbon fibre tube, rod and plate
 from four makers, G10/FR4, 6061, 6082 and 7075 aluminium, stainless,
 brass and titanium, hardened shaft, PTFE and silicone wire by AWG, heat
 shrink and braided sleeving, PORON foam, polycarbonate and acrylic sheet,
-graphite sheet, and 1.75 mm filaments from four makers); 22 tools (JST's crimp
-tools and applicators by contact, hobby crimpers, thrust stands, soldering
-irons, a multimeter, a debug probe); and 22 standards and regulations (FAA
+graphite sheet, and 1.75 mm filaments from four makers); 209 tools (crimpers by contact
+family from JST, Molex, TE, Engineer, IWISS and HOZAN, strippers, soldering
+and rework, debug probes, USB-UART adapters, chargers, bench supplies,
+meters, oscilloscopes, logic analysers, harness and hipot testers, thrust
+stands, calipers and torque drivers); and 22 standards and regulations (FAA
 Parts 107, 89 and the proposed 108, ASTM F3411 and F3548, EU 2019/945 and
 2019/947, UK class marks and CAP 722, IPC/WHMA-A-620F, DO-160G, MIL-STD-810H,
 ETSI EN 300 328 and EN 301 893, IEC 62133-2, ISO 21384-3 and others). Paid
