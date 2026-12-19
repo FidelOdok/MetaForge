@@ -48,6 +48,12 @@ it (the entry's source), how open it is, and the lower-case words a
 component's interface ``bus`` may use for it. :func:`protocol_for_bus` reads a
 component's interface bus as one of them.
 
+FORGE-445 adds four reference kinds that share one schema-driven shape
+(``twin_core.library.reference_kinds``): **stock** (raw material forms in buyable
+sizes), **standard** (standards and regulations with clause summaries), **software**
+(firmware and software with its SPDX licence) and **tool** (tools and fixtures with
+what they work with and their sourced limits).
+
 Layer: stdlib and structlog (twin_core may import nothing above it).
 """
 
@@ -302,6 +308,16 @@ COMPONENT_SPECS: dict[str, str] = {
     "transmit_power_mw": "mW",
     "range_km": "km",
     "range_accuracy_mm": "mm",
+    # Connectors, contacts and wire (FORGE-938): what a harness is built from.
+    "rated_current_a": "A",
+    "rated_voltage_v": "V",
+    "contact_resistance_mohm": "mohm",
+    "pin_count": "count",
+    "mating_cycles": "cycles",
+    # A wire range as the maker prints it: min is the lower AWG number (thickest wire).
+    "wire_min_awg": "AWG",
+    "wire_max_awg": "AWG",
+    "conductor_strands": "count",
 }
 #: Specs that may be zero or below (a minimum operating temperature of -40 C).
 SIGNED_SPECS: frozenset[str] = frozenset({"operating_temp_min_c", "operating_temp_max_c"})
@@ -309,6 +325,7 @@ SIGNED_SPECS: frozenset[str] = frozenset({"operating_temp_min_c", "operating_tem
 SPEC_RANGES: tuple[tuple[str, str], ...] = (
     ("input_voltage_min_v", "input_voltage_max_v"),
     ("operating_temp_min_c", "operating_temp_max_c"),
+    ("wire_min_awg", "wire_max_awg"),
 )
 
 #: FORGE-631: how a surface is finished.
@@ -838,6 +855,13 @@ def parse_stock(raw: Any) -> list[dict[str, Any]]:
         size.update(source_kind=kind, source_ref=ref, needs_review=kind == "assumption")
         out.append(size)
     return out
+
+
+def _reference() -> Any:
+    """``twin_core.library.reference_kinds``, imported late: it imports this module."""
+    from twin_core.library import reference_kinds
+
+    return reference_kinds
 
 
 def _performance() -> Any:
@@ -1423,6 +1447,8 @@ class SqliteCatalog:
             return ErgonomicLimitEntry(**body)
         if body.get("kind") == "protocol":
             return ProtocolEntry(**body)
+        if body.get("kind") in _reference().REFERENCE_KINDS:
+            return _reference().ReferenceEntry(**body)
         if body.get("kind") == "organisation":
             return OrganisationEntry(**body)
         if body.get("kind") == "appearance":
@@ -1747,10 +1773,20 @@ class SqliteCatalog:
                 **fields,
             )
             self._check_org_keys(entry, owner)
+        elif kind in _reference().REFERENCE_KINDS:
+            ref = _reference()
+            entry = ref.ReferenceEntry(  # type: ignore[assignment]
+                id=f"{ref.KIND_SCHEMAS[kind].prefix}_{uuid.uuid4().hex[:12]}",
+                name=_name(data.get("name")),
+                kind=kind,
+                notes=str(data.get("notes") or ""),
+                updated_at=now,
+                **ref.parse_reference(kind, data),
+            )
         else:
             raise CatalogError(
                 "kind must be process, material, component, appearance, ergonomic_limit, "
-                "protocol or organisation"
+                "protocol, organisation, stock, standard, software or tool"
             )
         if isinstance(entry, ComponentEntry):
             self._link_component(entry, data.get("manufacturer_org"), owner)
@@ -1814,6 +1850,17 @@ class SqliteCatalog:
             raise CatalogPermissionError(
                 f"{entry.name} is shared library data; register your own {entry.kind} instead"
             )
+        if entry.kind in _reference().REFERENCE_KINDS:
+            ref = _reference()
+            parsed = ref.parse_reference(entry.kind, ref.merge_for_update(entry, changes))
+            for key, value in parsed.items():
+                setattr(entry, key, value)
+            if "notes" in changes:
+                entry.notes = str(changes["notes"] or "")
+            entry.version += 1
+            entry.updated_at = self._clock()
+            self._save(entry, by, new=False)
+            return entry
         if isinstance(entry, ProcessEntry):
             allowed = {"title", "machine_kinds", "material_families", "rules", "notes"}
         elif isinstance(entry, OrganisationEntry):

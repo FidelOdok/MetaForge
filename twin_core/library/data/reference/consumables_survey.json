@@ -1,0 +1,4527 @@
+{
+ "checked": "2026-12-19",
+ "source": "Makers' product pages and technical data sheets (MG Chemicals, Henkel LOCTITE/BERGQUIST, Kester, AIM, Indium, Dow, DuPont MOLYKOTE, tesa, ARCTIC, Thermal Grizzly, Laird, t-Global, Permatex, Permabond, Clariant, Desiccare, Avery Dennison, J-B Weld, Techspray, Super Lube), read 2026-12-19; values only, no estimates",
+ "entries": [
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "mg-chemicals-419e-acrylic-conformal-coating",
+    "title": "MG Chemicals 419E premium acrylic conformal coating, UL 746E and IPC-CC-830C",
+    "family": "conformal_coating",
+    "manufacturer": "MG Chemicals",
+    "mpn": "419E-1L",
+    "product_url": "https://mgchemicals.com/products/conformal-coatings/acrylic-conformal-coatings/pcb-coating/",
+    "datasheet_url": "https://mgchemicals.com/downloads/tds/tds-419e-l.pdf",
+    "chemistry": "acrylic",
+    "package": "945 mL can",
+    "source_kind": "datasheet",
+    "source_ref": "MG Chemicals 419E Liquid TDS ver. 3.0 (read 2026-12-19)",
+    "specs": {
+     "viscosity_cps": {
+      "value": 160,
+      "unit": "cP"
+     },
+     "temp_min_c": {
+      "value": -65,
+      "unit": "C"
+     },
+     "temp_max_c": {
+      "value": 130,
+      "unit": "C"
+     },
+     "dielectric_strength_kv_mm": {
+      "value": 43.3,
+      "unit": "kV/mm"
+     },
+     "cure_time_min": {
+      "value": 1440,
+      "unit": "min"
+     },
+     "volume_ml": {
+      "value": 945,
+      "unit": "ml"
+     },
+     "mass_g": {
+      "value": 830,
+      "unit": "g"
+     }
+    },
+    "notes": "cure time = room-temperature dry (24 h); dielectric strength converted from the TDS value in V/mil (1 100 V/mil)"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "mg-chemicals-422c-silicone-conformal-coating",
+    "title": "MG Chemicals 422C silicone conformal coating, liquid",
+    "family": "conformal_coating",
+    "manufacturer": "MG Chemicals",
+    "mpn": "422C-945ML",
+    "product_url": "https://mgchemicals.com/products/conformal-coatings/silicone-conformal-coatings/flexible-silicone-coating/",
+    "datasheet_url": "https://mgchemicals.com/downloads/tds/tds-422c-l.pdf",
+    "chemistry": "silicone",
+    "package": "945 mL can",
+    "source_kind": "datasheet",
+    "source_ref": "MG Chemicals 422C Liquid TDS (read 2026-12-19)",
+    "specs": {
+     "viscosity_cps": {
+      "value": 14,
+      "unit": "cP"
+     },
+     "temp_min_c": {
+      "value": -40,
+      "unit": "C"
+     },
+     "temp_max_c": {
+      "value": 200,
+      "unit": "C"
+     },
+     "cure_time_min": {
+      "value": 1440,
+      "unit": "min"
+     },
+     "volume_ml": {
+      "value": 945,
+      "unit": "ml"
+     },
+     "mass_g": {
+      "value": 871,
+      "unit": "g"
+     }
+    },
+    "notes": "cure time = room-temperature cure (24 h)"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "mg-chemicals-4223f-polyurethane-conformal-coating",
+    "title": "MG Chemicals 4223F premium polyurethane conformal coating, liquid",
+    "family": "conformal_coating",
+    "manufacturer": "MG Chemicals",
+    "mpn": "4223F-1L",
+    "datasheet_url": "https://mgchemicals.com/downloads/tds/tds-4223f-l.pdf",
+    "chemistry": "polyurethane",
+    "package": "945 mL can",
+    "source_kind": "datasheet",
+    "source_ref": "MG Chemicals 4223F Liquid TDS (read 2026-12-19)",
+    "specs": {
+     "viscosity_cps": {
+      "value": 290,
+      "unit": "cP"
+     },
+     "temp_min_c": {
+      "value": -65,
+      "unit": "C"
+     },
+     "temp_max_c": {
+      "value": 125,
+      "unit": "C"
+     },
+     "dielectric_strength_kv_mm": {
+      "value": 39.4,
+      "unit": "kV/mm"
+     },
+     "volume_ml": {
+      "value": 945,
+      "unit": "ml"
+     },
+     "mass_g": {
+      "value": 841,
+      "unit": "g"
+     }
+    },
+    "notes": "dielectric strength converted from the TDS value in V/mil (1 000 V/mil)"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "mg-chemicals-4200uv-uv-curable-conformal-coating",
+    "title": "MG Chemicals 4200UV UV-curable conformal coating with secondary moisture cure",
+    "family": "conformal_coating",
+    "manufacturer": "MG Chemicals",
+    "mpn": "4200UV-945ML",
+    "datasheet_url": "https://mgchemicals.com/downloads/tds/tds-4200uv-l.pdf",
+    "chemistry": "UV-cure (acrylated), secondary moisture cure",
+    "package": "945 mL can",
+    "source_kind": "datasheet",
+    "source_ref": "MG Chemicals 4200UV TDS (read 2026-12-19)",
+    "specs": {
+     "viscosity_cps": {
+      "value": 160,
+      "unit": "cP"
+     },
+     "temp_min_c": {
+      "value": -65,
+      "unit": "C"
+     },
+     "temp_max_c": {
+      "value": 150,
+      "unit": "C"
+     },
+     "dielectric_strength_kv_mm": {
+      "value": 39.4,
+      "unit": "kV/mm"
+     },
+     "volume_ml": {
+      "value": 945,
+      "unit": "ml"
+     },
+     "mass_g": {
+      "value": 1000,
+      "unit": "g"
+     }
+    },
+    "notes": "dielectric strength converted from the TDS value in V/mil (1 000 V/mil)"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "mg-chemicals-832ht-potting-compound",
+    "title": "MG Chemicals 832HT high-temperature epoxy potting and encapsulating compound",
+    "family": "potting",
+    "manufacturer": "MG Chemicals",
+    "mpn": "832HT-375ML",
+    "product_url": "https://mgchemicals.com/products/potting-compounds/epoxy-potting/high-temperature-epoxy/",
+    "datasheet_url": "https://mgchemicals.com/downloads/tds/tds-832ht-2parts.pdf",
+    "chemistry": "epoxy, 2-part 1.6:1 by volume",
+    "package": "2-bottle kit 340 mL",
+    "source_kind": "datasheet",
+    "source_ref": "MG Chemicals 832HT TDS (read 2026-12-19)",
+    "specs": {
+     "viscosity_cps": {
+      "value": 22000,
+      "unit": "cP"
+     },
+     "working_time_min": {
+      "value": 60,
+      "unit": "min"
+     },
+     "cure_time_min": {
+      "value": 1440,
+      "unit": "min"
+     },
+     "temp_min_c": {
+      "value": -40,
+      "unit": "C"
+     },
+     "temp_max_c": {
+      "value": 225,
+      "unit": "C"
+     },
+     "thermal_conductivity_w_mk": {
+      "value": 0.3,
+      "unit": "W/m.K"
+     },
+     "dielectric_strength_kv_mm": {
+      "value": 17.1,
+      "unit": "kV/mm"
+     },
+     "shear_strength_mpa": {
+      "value": 15,
+      "unit": "MPa"
+     },
+     "volume_ml": {
+      "value": 340,
+      "unit": "ml"
+     },
+     "mass_g": {
+      "value": 376,
+      "unit": "g"
+     }
+    },
+    "notes": "viscosity is mixed; cure time = room-temperature cure; lap shear on stainless steel; dielectric strength converted from the TDS value in V/mil (435 V/mil at 3.175 mm)"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "mg-chemicals-832tc-potting-compound",
+    "title": "MG Chemicals 832TC thermally conductive epoxy potting compound",
+    "family": "potting",
+    "manufacturer": "MG Chemicals",
+    "mpn": "832TC-450ML",
+    "product_url": "https://mgchemicals.com/products/potting-compounds/epoxy-potting/thermally-conductive-epoxy/",
+    "datasheet_url": "https://mgchemicals.com/downloads/tds/tds-832tc-2parts.pdf",
+    "chemistry": "epoxy, 2-part 1:1 by volume",
+    "package": "2-bottle kit 450 mL",
+    "source_kind": "datasheet",
+    "source_ref": "MG Chemicals 832TC TDS (read 2026-12-19)",
+    "specs": {
+     "viscosity_cps": {
+      "value": 27000,
+      "unit": "cP"
+     },
+     "working_time_min": {
+      "value": 120,
+      "unit": "min"
+     },
+     "cure_time_min": {
+      "value": 5760,
+      "unit": "min"
+     },
+     "temp_min_c": {
+      "value": -30,
+      "unit": "C"
+     },
+     "temp_max_c": {
+      "value": 175,
+      "unit": "C"
+     },
+     "thermal_conductivity_w_mk": {
+      "value": 0.7,
+      "unit": "W/m.K"
+     },
+     "dielectric_strength_kv_mm": {
+      "value": 15.2,
+      "unit": "kV/mm"
+     },
+     "shear_strength_mpa": {
+      "value": 13,
+      "unit": "MPa"
+     },
+     "volume_ml": {
+      "value": 450,
+      "unit": "ml"
+     },
+     "mass_g": {
+      "value": 751,
+      "unit": "g"
+     }
+    },
+    "notes": "viscosity is mixed; cure time = room-temperature cure; lap shear on stainless steel; dielectric strength converted from the TDS value in V/mil (386 V/mil at 3.175 mm)"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "mg-chemicals-832hd-potting-compound",
+    "title": "MG Chemicals 832HD low-viscosity epoxy potting compound for PCBs",
+    "family": "potting",
+    "manufacturer": "MG Chemicals",
+    "mpn": "832HD-50ML",
+    "product_url": "https://mgchemicals.com/products/potting-compounds/epoxy-potting/pcb-potting/",
+    "datasheet_url": "https://mgchemicals.com/downloads/tds/tds-832hd-2parts.pdf",
+    "chemistry": "epoxy, 2-part 1:1 by volume",
+    "package": "dual cartridge 46 mL",
+    "source_kind": "datasheet",
+    "source_ref": "MG Chemicals 832HD TDS (read 2026-12-19)",
+    "specs": {
+     "viscosity_cps": {
+      "value": 4100,
+      "unit": "cP"
+     },
+     "working_time_min": {
+      "value": 45,
+      "unit": "min"
+     },
+     "cure_time_min": {
+      "value": 1440,
+      "unit": "min"
+     },
+     "temp_min_c": {
+      "value": -40,
+      "unit": "C"
+     },
+     "temp_max_c": {
+      "value": 150,
+      "unit": "C"
+     },
+     "thermal_conductivity_w_mk": {
+      "value": 0.3,
+      "unit": "W/m.K"
+     },
+     "dielectric_strength_kv_mm": {
+      "value": 14.4,
+      "unit": "kV/mm"
+     },
+     "shear_strength_mpa": {
+      "value": 21,
+      "unit": "MPa"
+     },
+     "volume_ml": {
+      "value": 46,
+      "unit": "ml"
+     },
+     "mass_g": {
+      "value": 48.3,
+      "unit": "g"
+     }
+    },
+    "notes": "viscosity is mixed; cure time = room-temperature cure; lap shear on stainless steel; dielectric strength converted from the TDS value in V/mil (365 V/mil at 3.175 mm)"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "mg-chemicals-832b-potting-compound",
+    "title": "MG Chemicals 832B black epoxy potting and encapsulating compound",
+    "family": "potting",
+    "manufacturer": "MG Chemicals",
+    "mpn": "832B-450ML",
+    "product_url": "https://mgchemicals.com/products/potting-compounds/epoxy-potting/black-epoxy/",
+    "datasheet_url": "https://mgchemicals.com/downloads/tds/tds-832b-2parts.pdf",
+    "chemistry": "epoxy, 2-part 2:1 by volume",
+    "package": "dual cartridge 450 mL",
+    "source_kind": "datasheet",
+    "source_ref": "MG Chemicals 832B TDS (read 2026-12-19)",
+    "specs": {
+     "viscosity_cps": {
+      "value": 3300,
+      "unit": "cP"
+     },
+     "working_time_min": {
+      "value": 195,
+      "unit": "min"
+     },
+     "cure_time_min": {
+      "value": 1440,
+      "unit": "min"
+     },
+     "temp_min_c": {
+      "value": -40,
+      "unit": "C"
+     },
+     "temp_max_c": {
+      "value": 140,
+      "unit": "C"
+     },
+     "thermal_conductivity_w_mk": {
+      "value": 0.3,
+      "unit": "W/m.K"
+     },
+     "dielectric_strength_kv_mm": {
+      "value": 17.3,
+      "unit": "kV/mm"
+     },
+     "shear_strength_mpa": {
+      "value": 17,
+      "unit": "MPa"
+     },
+     "volume_ml": {
+      "value": 450,
+      "unit": "ml"
+     },
+     "mass_g": {
+      "value": 484,
+      "unit": "g"
+     }
+    },
+    "notes": "viscosity is mixed; cure time = room-temperature cure; lap shear on stainless steel; dielectric strength converted from the TDS value in V/mil (440 V/mil at 3.175 mm)"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "mg-chemicals-832c-potting-compound",
+    "title": "MG Chemicals 832C clear epoxy potting and encapsulating compound",
+    "family": "potting",
+    "manufacturer": "MG Chemicals",
+    "mpn": "832C-375ML",
+    "product_url": "https://mgchemicals.com/products/potting-compounds/epoxy-potting/clear-epoxy/",
+    "datasheet_url": "https://mgchemicals.com/downloads/tds/tds-832c-2parts.pdf",
+    "chemistry": "epoxy, 2-part 2:1 by volume",
+    "package": "2-bottle kit 375 mL",
+    "source_kind": "datasheet",
+    "source_ref": "MG Chemicals 832C TDS (read 2026-12-19)",
+    "specs": {
+     "viscosity_cps": {
+      "value": 2700,
+      "unit": "cP"
+     },
+     "working_time_min": {
+      "value": 195,
+      "unit": "min"
+     },
+     "cure_time_min": {
+      "value": 1440,
+      "unit": "min"
+     },
+     "temp_min_c": {
+      "value": -40,
+      "unit": "C"
+     },
+     "temp_max_c": {
+      "value": 140,
+      "unit": "C"
+     },
+     "thermal_conductivity_w_mk": {
+      "value": 0.3,
+      "unit": "W/m.K"
+     },
+     "dielectric_strength_kv_mm": {
+      "value": 19.0,
+      "unit": "kV/mm"
+     },
+     "shear_strength_mpa": {
+      "value": 17,
+      "unit": "MPa"
+     },
+     "volume_ml": {
+      "value": 375,
+      "unit": "ml"
+     },
+     "mass_g": {
+      "value": 402,
+      "unit": "g"
+     }
+    },
+    "notes": "viscosity is mixed; cure time = room-temperature cure; lap shear on stainless steel; dielectric strength converted from the TDS value in V/mil (483 V/mil at 3.175 mm)"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "mg-chemicals-8820-potting-compound",
+    "title": "MG Chemicals 8820 black polyurethane potting compound",
+    "family": "potting",
+    "manufacturer": "MG Chemicals",
+    "mpn": "8820-2.55L",
+    "product_url": "https://mgchemicals.com/products/potting-compounds/polyurethane-resins/black-potting-compound/",
+    "datasheet_url": "https://mgchemicals.com/downloads/tds/tds-8820-2parts.pdf",
+    "chemistry": "polyurethane, 2-part 2:1 by volume",
+    "package": "3-can kit 2.55 L",
+    "source_kind": "datasheet",
+    "source_ref": "MG Chemicals 8820 TDS (read 2026-12-19)",
+    "specs": {
+     "viscosity_cps": {
+      "value": 3820,
+      "unit": "cP"
+     },
+     "working_time_min": {
+      "value": 15,
+      "unit": "min"
+     },
+     "cure_time_min": {
+      "value": 2880,
+      "unit": "min"
+     },
+     "temp_min_c": {
+      "value": -50,
+      "unit": "C"
+     },
+     "temp_max_c": {
+      "value": 150,
+      "unit": "C"
+     },
+     "thermal_conductivity_w_mk": {
+      "value": 0.3,
+      "unit": "W/m.K"
+     },
+     "dielectric_strength_kv_mm": {
+      "value": 18.9,
+      "unit": "kV/mm"
+     },
+     "shear_strength_mpa": {
+      "value": 13,
+      "unit": "MPa"
+     },
+     "volume_ml": {
+      "value": 2550,
+      "unit": "ml"
+     },
+     "mass_g": {
+      "value": 3000,
+      "unit": "g"
+     }
+    },
+    "notes": "viscosity is mixed; cure time = room-temperature cure; lap shear on stainless steel; dielectric strength converted from the TDS value in V/mil (480 V/mil at 3.175 mm)"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "mg-chemicals-832fx-flexible-epoxy-potting-compound",
+    "title": "MG Chemicals 832FX black flexible epoxy potting compound",
+    "family": "potting",
+    "manufacturer": "MG Chemicals",
+    "mpn": "832FX-450ML",
+    "datasheet_url": "https://mgchemicals.com/downloads/tds/tds-832fx-2parts.pdf",
+    "chemistry": "flexible epoxy, 2-part",
+    "package": "2-bottle kit 450 mL",
+    "source_kind": "datasheet",
+    "source_ref": "MG Chemicals 832FX TDS (read 2026-12-19)",
+    "specs": {
+     "viscosity_cps": {
+      "value": 700,
+      "unit": "cP"
+     },
+     "working_time_min": {
+      "value": 120,
+      "unit": "min"
+     },
+     "cure_time_min": {
+      "value": 2880,
+      "unit": "min"
+     },
+     "temp_min_c": {
+      "value": -40,
+      "unit": "C"
+     },
+     "temp_max_c": {
+      "value": 140,
+      "unit": "C"
+     },
+     "thermal_conductivity_w_mk": {
+      "value": 0.3,
+      "unit": "W/m.K"
+     },
+     "dielectric_strength_kv_mm": {
+      "value": 13.0,
+      "unit": "kV/mm"
+     },
+     "shear_strength_mpa": {
+      "value": 2.5,
+      "unit": "MPa"
+     },
+     "volume_ml": {
+      "value": 450,
+      "unit": "ml"
+     },
+     "mass_g": {
+      "value": 475,
+      "unit": "g"
+     }
+    },
+    "notes": "viscosity is mixed; lap shear on stainless steel; dielectric strength converted from the TDS value in V/mil (330 V/mil at 3.175 mm)"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "mg-chemicals-8329tfs-thermally-conductive-epoxy-adhesive",
+    "title": "MG Chemicals 8329TFS thermally conductive epoxy adhesive, heat cure, long working time",
+    "family": "adhesive",
+    "manufacturer": "MG Chemicals",
+    "mpn": "8329TFS-25ML",
+    "product_url": "https://mgchemicals.com/products/adhesives/thermally-conductive-adhesives/thermally-conductive-adhesive/",
+    "datasheet_url": "https://mgchemicals.com/downloads/tds/tds-8329tfs-2parts.pdf",
+    "chemistry": "epoxy, 2-part 1:1, thermally conductive",
+    "package": "25 mL dual syringe",
+    "source_kind": "datasheet",
+    "source_ref": "MG Chemicals 8329TFS TDS (read 2026-12-19)",
+    "specs": {
+     "working_time_min": {
+      "value": 240,
+      "unit": "min"
+     },
+     "temp_min_c": {
+      "value": -40,
+      "unit": "C"
+     },
+     "temp_max_c": {
+      "value": 150,
+      "unit": "C"
+     },
+     "thermal_conductivity_w_mk": {
+      "value": 1.2,
+      "unit": "W/m.K"
+     },
+     "shear_strength_mpa": {
+      "value": 5.0,
+      "unit": "MPa"
+     },
+     "volume_ml": {
+      "value": 25,
+      "unit": "ml"
+     },
+     "mass_g": {
+      "value": 52.2,
+      "unit": "g"
+     },
+     "viscosity_cps": {
+      "value": 130000,
+      "unit": "cP"
+     }
+    },
+    "notes": "heat cure only; viscosity is part A; lap shear on stainless steel (6.3 MPa on aluminium)"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "mg-chemicals-8616-super-thermal-grease-ii",
+    "title": "MG Chemicals 8616 Super Thermal Grease II thermal compound",
+    "family": "thermal_interface",
+    "manufacturer": "MG Chemicals",
+    "mpn": "8616-3ML",
+    "datasheet_url": "https://mgchemicals.com/downloads/tds/tds-8616.pdf",
+    "chemistry": "thermal grease",
+    "package": "3 mL syringe",
+    "source_kind": "datasheet",
+    "source_ref": "MG Chemicals 8616 TDS (read 2026-12-19)",
+    "specs": {
+     "thermal_conductivity_w_mk": {
+      "value": 2.0,
+      "unit": "W/m.K"
+     },
+     "viscosity_cps": {
+      "value": 365000,
+      "unit": "cP"
+     },
+     "dielectric_strength_kv_mm": {
+      "value": 13.0,
+      "unit": "kV/mm"
+     },
+     "temp_min_c": {
+      "value": -70,
+      "unit": "C"
+     },
+     "temp_max_c": {
+      "value": 165,
+      "unit": "C"
+     },
+     "volume_ml": {
+      "value": 3,
+      "unit": "ml"
+     },
+     "mass_g": {
+      "value": 8.06,
+      "unit": "g"
+     }
+    },
+    "notes": "viscosity converted from 365 Pa.s; dielectric strength converted from the TDS value in V/mil (330 V/mil)"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "mg-chemicals-4860p-sn63-solder-paste",
+    "title": "MG Chemicals 4860P Sn63/Pb37 no-clean solder paste, type 3",
+    "family": "solder",
+    "manufacturer": "MG Chemicals",
+    "mpn": "4860P-35G",
+    "product_url": "https://mgchemicals.com/products/soldering-supplies/solder-paste/sn63-solder-paste/",
+    "datasheet_url": "https://mgchemicals.com/downloads/tds/tds-4860p.pdf",
+    "chemistry": "Sn63/Pb37, REL0 no-clean flux",
+    "package": "35 g syringe",
+    "source_kind": "datasheet",
+    "source_ref": "MG Chemicals 4860P TDS (read 2026-12-19)",
+    "specs": {
+     "volume_ml": {
+      "value": 4.21,
+      "unit": "ml"
+     },
+     "mass_g": {
+      "value": 35,
+      "unit": "g"
+     }
+    },
+    "notes": "type 3 powder (25-45 um), 88% metal loading"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "mg-chemicals-4900-solder-wire",
+    "title": "MG Chemicals 4900 SAC305 no-clean solder wire",
+    "family": "solder",
+    "manufacturer": "MG Chemicals",
+    "mpn": "4900-454G",
+    "product_url": "https://mgchemicals.com/products/soldering-supplies/solder-wire/lead-free-solder/",
+    "datasheet_url": "https://mgchemicals.com/downloads/tds/tds-4900.pdf",
+    "chemistry": "SAC305, REL0 no-clean resin flux core",
+    "package": "454 g spool, 21 gauge 0.032\"",
+    "source_kind": "datasheet",
+    "source_ref": "MG Chemicals 4900 TDS (read 2026-12-19)",
+    "specs": {
+     "diameter_mm": {
+      "value": 0.81,
+      "unit": "mm"
+     },
+     "mass_g": {
+      "value": 454,
+      "unit": "g"
+     }
+    },
+    "notes": "diameter converted from 0.032\""
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "mg-chemicals-4885-solder-wire",
+    "title": "MG Chemicals 4885 Sn63/Pb37 RA (rosin activated) solder wire",
+    "family": "solder",
+    "manufacturer": "MG Chemicals",
+    "mpn": "4885-454G",
+    "product_url": "https://mgchemicals.com/products/soldering-supplies/solder-wire/63-37-solder/",
+    "datasheet_url": "https://mgchemicals.com/downloads/tds/tds-4880-4888.pdf",
+    "chemistry": "Sn63/Pb37, ROM1 rosin flux core",
+    "package": "454 g spool, 21 gauge 0.032\"",
+    "source_kind": "datasheet",
+    "source_ref": "MG Chemicals 4885 TDS (read 2026-12-19)",
+    "specs": {
+     "diameter_mm": {
+      "value": 0.81,
+      "unit": "mm"
+     },
+     "mass_g": {
+      "value": 454,
+      "unit": "g"
+     }
+    },
+    "notes": "diameter converted from 0.032\""
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "mg-chemicals-4865-solder-wire",
+    "title": "MG Chemicals 4865 Sn63/Pb37 no-clean solder wire",
+    "family": "solder",
+    "manufacturer": "MG Chemicals",
+    "mpn": "4865-454G",
+    "product_url": "https://mgchemicals.com/products/soldering-supplies/solder-wire/no-clean-solder/",
+    "datasheet_url": "https://mgchemicals.com/downloads/tds/tds-4860-4865.pdf",
+    "chemistry": "Sn63/Pb37, REL0 no-clean resin flux core",
+    "package": "454 g spool, 21 gauge 0.032\"",
+    "source_kind": "datasheet",
+    "source_ref": "MG Chemicals 4865 TDS (read 2026-12-19)",
+    "specs": {
+     "diameter_mm": {
+      "value": 0.81,
+      "unit": "mm"
+     },
+     "mass_g": {
+      "value": 454,
+      "unit": "g"
+     }
+    },
+    "notes": "diameter converted from 0.032\""
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "mg-chemicals-49500ws-solder-wire",
+    "title": "MG Chemicals 49500WS Sn100e (Sn99.5/Cu0.5 + Co) water-soluble solder wire",
+    "family": "solder",
+    "manufacturer": "MG Chemicals",
+    "mpn": "49500WS-454G",
+    "product_url": "https://mgchemicals.com/products/soldering-supplies/solder-wire/water-soluble-solder/",
+    "datasheet_url": "https://mgchemicals.com/downloads/tds/tds-49500ws.pdf",
+    "chemistry": "Sn99.5/Cu0.5 with cobalt, ORH1 water-soluble flux core",
+    "package": "454 g spool, 21 gauge 0.032\"",
+    "source_kind": "datasheet",
+    "source_ref": "MG Chemicals 49500WS TDS (read 2026-12-19)",
+    "specs": {
+     "diameter_mm": {
+      "value": 0.81,
+      "unit": "mm"
+     },
+     "mass_g": {
+      "value": 454,
+      "unit": "g"
+     }
+    },
+    "notes": "diameter converted from 0.032\""
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "mg-chemicals-837lfws-water-soluble-flux",
+    "title": "MG Chemicals 837LFWS lead-free water-soluble liquid flux",
+    "family": "flux",
+    "manufacturer": "MG Chemicals",
+    "mpn": "837LFWS-1L",
+    "product_url": "https://mgchemicals.com/products/soldering-supplies/soldering-flux/water-soluble-flux/",
+    "datasheet_url": "https://mgchemicals.com/downloads/tds/tds-837lfws-l.pdf",
+    "chemistry": "organic acid, ORH1 water-soluble",
+    "package": "1 L bottle",
+    "source_kind": "datasheet",
+    "source_ref": "MG Chemicals 837LFWS TDS (read 2026-12-19)",
+    "specs": {
+     "volume_ml": {
+      "value": 1000,
+      "unit": "ml"
+     },
+     "mass_g": {
+      "value": 846,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "mg-chemicals-835-rosin-flux-pen",
+    "title": "MG Chemicals 835-P rosin flux pen, ROM1",
+    "family": "flux",
+    "manufacturer": "MG Chemicals",
+    "mpn": "835-P",
+    "product_url": "https://mgchemicals.com/products/soldering-supplies/flux-pens/rosin-flux-pen/",
+    "datasheet_url": "https://mgchemicals.com/downloads/tds/tds-835-p.pdf",
+    "chemistry": "rosin (WW gum rosin), ROM1",
+    "package": "10 mL pen",
+    "source_kind": "datasheet",
+    "source_ref": "MG Chemicals 835 Pen TDS (read 2026-12-19)",
+    "specs": {
+     "volume_ml": {
+      "value": 10,
+      "unit": "ml"
+     },
+     "mass_g": {
+      "value": 9.3,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "mg-chemicals-836lfnc-no-clean-flux-pen",
+    "title": "MG Chemicals 836LFNC-P lead-free no-clean flux pen, ORL0 halogen-free",
+    "family": "flux",
+    "manufacturer": "MG Chemicals",
+    "mpn": "836LFNC-P",
+    "product_url": "https://mgchemicals.com/products/soldering-supplies/flux-pens/lead-free-flux-pen/",
+    "datasheet_url": "https://mgchemicals.com/downloads/tds/tds-836lfnc-p.pdf",
+    "chemistry": "organic, ORL0 no-clean",
+    "package": "10 mL pen",
+    "source_kind": "datasheet",
+    "source_ref": "MG Chemicals 836LFNC Pen TDS (read 2026-12-19)",
+    "specs": {
+     "volume_ml": {
+      "value": 10,
+      "unit": "ml"
+     },
+     "mass_g": {
+      "value": 8.1,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "mg-chemicals-8341-no-clean-flux-paste",
+    "title": "MG Chemicals 8341 no-clean flux paste for lead-free alloys",
+    "family": "flux",
+    "manufacturer": "MG Chemicals",
+    "mpn": "8341-10ML",
+    "datasheet_url": "https://mgchemicals.com/downloads/tds/tds-8341.pdf",
+    "chemistry": "no-clean paste flux",
+    "package": "10 mL syringe",
+    "source_kind": "datasheet",
+    "source_ref": "MG Chemicals 8341 TDS (read 2026-12-19)",
+    "specs": {
+     "volume_ml": {
+      "value": 10,
+      "unit": "ml"
+     },
+     "mass_g": {
+      "value": 9.8,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "mg-chemicals-824-isopropyl-alcohol-99-9",
+    "title": "MG Chemicals 824 99.9% isopropyl alcohol",
+    "family": "cleaner",
+    "manufacturer": "MG Chemicals",
+    "mpn": "824-1L",
+    "product_url": "https://mgchemicals.com/products/electronics-maintenance/isopropyl-alcohol/99-9-isopropyl-alcohol/",
+    "datasheet_url": "https://mgchemicals.com/downloads/tds/tds-824.pdf",
+    "chemistry": "isopropyl alcohol >99.8%",
+    "package": "945 mL bottle",
+    "source_kind": "datasheet",
+    "source_ref": "MG Chemicals 824 TDS (read 2026-12-19)",
+    "specs": {
+     "viscosity_cps": {
+      "value": 3.4,
+      "unit": "cP"
+     },
+     "volume_ml": {
+      "value": 945,
+      "unit": "ml"
+     },
+     "mass_g": {
+      "value": 742,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "mg-chemicals-824-w-ipa-wipes",
+    "title": "MG Chemicals 824-W 99.9% isopropyl alcohol wipes",
+    "family": "cleaner",
+    "manufacturer": "MG Chemicals",
+    "mpn": "824-WX50",
+    "product_url": "https://mgchemicals.com/products/electronics-maintenance/alcohol-wipes/99-9-isopropyl-alcohol-wipes/",
+    "datasheet_url": "https://mgchemicals.com/downloads/tds/tds-824-w.pdf",
+    "chemistry": "isopropyl alcohol on wood-pulp/polyester wipe",
+    "package": "50 wipes",
+    "source_kind": "datasheet",
+    "source_ref": "MG Chemicals 824-W TDS (read 2026-12-19)",
+    "specs": {
+     "volume_ml": {
+      "value": 95,
+      "unit": "ml"
+     },
+     "mass_g": {
+      "value": 75,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "mg-chemicals-4140-flux-remover",
+    "title": "MG Chemicals 4140 flux remover for PC boards, aerosol",
+    "family": "cleaner",
+    "manufacturer": "MG Chemicals",
+    "mpn": "4140-400G",
+    "product_url": "https://mgchemicals.com/products/soldering-supplies/flux-removers/flux-remover-for-pc-boards/",
+    "datasheet_url": "https://mgchemicals.com/downloads/tds/tds-4140-a.pdf",
+    "chemistry": "solvent flux remover",
+    "package": "400 g aerosol",
+    "source_kind": "datasheet",
+    "source_ref": "MG Chemicals 4140 TDS (read 2026-12-19)",
+    "specs": {
+     "volume_ml": {
+      "value": 453,
+      "unit": "ml"
+     },
+     "mass_g": {
+      "value": 400,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "mg-chemicals-413b-heavy-duty-flux-remover",
+    "title": "MG Chemicals 413B heavy duty flux remover, aerosol",
+    "family": "cleaner",
+    "manufacturer": "MG Chemicals",
+    "mpn": "413B-425G",
+    "product_url": "https://mgchemicals.com/products/soldering-supplies/flux-removers/heavy-duty-flux-remover/",
+    "datasheet_url": "https://mgchemicals.com/downloads/tds/tds-413b-a.pdf",
+    "chemistry": "solvent flux remover",
+    "package": "425 g aerosol",
+    "source_kind": "datasheet",
+    "source_ref": "MG Chemicals 413B TDS (read 2026-12-19)",
+    "specs": {
+     "volume_ml": {
+      "value": 498,
+      "unit": "ml"
+     },
+     "mass_g": {
+      "value": 425,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "mg-chemicals-406b-super-wash",
+    "title": "MG Chemicals 406B Super Wash cleaner/degreaser, aerosol",
+    "family": "cleaner",
+    "manufacturer": "MG Chemicals",
+    "mpn": "406B-425G",
+    "product_url": "https://mgchemicals.com/products/electronics-maintenance/electronics-cleaners/super-wash/",
+    "datasheet_url": "https://mgchemicals.com/downloads/tds/tds-406b-a.pdf",
+    "chemistry": "fast-drying solvent cleaner",
+    "package": "425 g aerosol",
+    "source_kind": "datasheet",
+    "source_ref": "MG Chemicals 406B TDS (read 2026-12-19)",
+    "specs": {
+     "volume_ml": {
+      "value": 590,
+      "unit": "ml"
+     },
+     "mass_g": {
+      "value": 425,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "mg-chemicals-846-carbon-conductive-grease",
+    "title": "MG Chemicals 846 carbon conductive grease",
+    "family": "lubricant",
+    "manufacturer": "MG Chemicals",
+    "mpn": "846-80G",
+    "product_url": "https://mgchemicals.com/products/grease-for-electronics/electrically-conductive-grease/carbon-conductive-grease/",
+    "datasheet_url": "https://mgchemicals.com/downloads/tds/tds-846.pdf",
+    "chemistry": "carbon-filled grease",
+    "package": "80 g tube",
+    "source_kind": "datasheet",
+    "source_ref": "MG Chemicals 846 TDS (read 2026-12-19)",
+    "specs": {
+     "viscosity_cps": {
+      "value": 81000,
+      "unit": "cP"
+     },
+     "temp_min_c": {
+      "value": -50,
+      "unit": "C"
+     },
+     "temp_max_c": {
+      "value": 200,
+      "unit": "C"
+     },
+     "volume_ml": {
+      "value": 76.2,
+      "unit": "ml"
+     },
+     "mass_g": {
+      "value": 80,
+      "unit": "g"
+     }
+    },
+    "notes": "viscosity converted from 81 Pa.s"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "loctite-222",
+    "title": "LOCTITE 222 low-strength purple threadlocker for small and adjustment screws",
+    "family": "threadlocker",
+    "manufacturer": "Henkel (LOCTITE)",
+    "mpn": "LOCTITE 222",
+    "datasheet_url": "https://datasheets.tdx.henkel.com/LOCTITE-222-en_GL.pdf",
+    "chemistry": "dimethacrylate ester, anaerobic",
+    "source_kind": "datasheet",
+    "source_ref": "Henkel TDS LOCTITE 222  (read 2026-12-19)",
+    "specs": {
+     "breakaway_torque_nm": {
+      "value": 6,
+      "unit": "N.m"
+     },
+     "viscosity_cps": {
+      "value": 135,
+      "unit": "cP"
+     },
+     "thermal_conductivity_w_mk": {
+      "value": 0.1,
+      "unit": "W/m.K"
+     },
+     "shear_strength_mpa": {
+      "value": 2.5,
+      "unit": "MPa"
+     }
+    },
+    "notes": "breakaway torque on M10 steel nuts/bolts after 24 h @ 22 C (ISO 10964); viscosity is EN 12092 at 277 1/s (Brookfield 900-1 500 cP); compressive shear is the printed minimum (>=2.5)"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "loctite-243",
+    "title": "LOCTITE 243 medium-strength oil-tolerant blue threadlocker",
+    "family": "threadlocker",
+    "manufacturer": "Henkel (LOCTITE)",
+    "mpn": "LOCTITE 243",
+    "datasheet_url": "https://datasheets.tdx.henkel.com/LOCTITE-243-en_GL.pdf",
+    "chemistry": "dimethacrylate ester, anaerobic",
+    "source_kind": "datasheet",
+    "source_ref": "Henkel TDS LOCTITE 243 April 2025 (read 2026-12-19)",
+    "specs": {
+     "breakaway_torque_nm": {
+      "value": 22,
+      "unit": "N.m"
+     },
+     "viscosity_cps": {
+      "value": 350,
+      "unit": "cP"
+     },
+     "temp_min_c": {
+      "value": -75,
+      "unit": "C"
+     },
+     "shear_strength_mpa": {
+      "value": 7.6,
+      "unit": "MPa"
+     }
+    },
+    "notes": "breakaway torque M10 black oxide bolt/mild steel nut, unseated, 24 h @ 23 C; viscosity cone & plate at 129 1/s (Brookfield 1 300-3 000 cP); -75 C is the cold-strength test temperature; compressive shear printed as >7.6"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "loctite-262",
+    "title": "LOCTITE 262 medium-to-high strength threadlocker",
+    "family": "threadlocker",
+    "manufacturer": "Henkel (LOCTITE)",
+    "mpn": "LOCTITE 262",
+    "datasheet_url": "https://datasheets.tdx.henkel.com/LOCTITE-262-en_GL.pdf",
+    "chemistry": "dimethacrylate ester, anaerobic",
+    "source_kind": "datasheet",
+    "source_ref": "Henkel TDS LOCTITE 262 February 2022 (read 2026-12-19)",
+    "specs": {
+     "breakaway_torque_nm": {
+      "value": 22,
+      "unit": "N.m"
+     },
+     "shear_strength_mpa": {
+      "value": 10,
+      "unit": "MPa"
+     }
+    },
+    "notes": "breakaway torque M10 steel, 24 h @ 22 C; Brookfield viscosity 1 200-1 400 cP; compressive shear printed minimum >=10"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "loctite-270",
+    "title": "LOCTITE 270 high-strength green threadlocker",
+    "family": "threadlocker",
+    "manufacturer": "Henkel (LOCTITE)",
+    "mpn": "LOCTITE 270",
+    "datasheet_url": "https://datasheets.tdx.henkel.com/LOCTITE-270-en_GL.pdf",
+    "chemistry": "dimethacrylate ester, anaerobic",
+    "source_kind": "datasheet",
+    "source_ref": "Henkel TDS LOCTITE 270 November 2024 (read 2026-12-19)",
+    "specs": {
+     "breakaway_torque_nm": {
+      "value": 33,
+      "unit": "N.m"
+     },
+     "viscosity_cps": {
+      "value": 500,
+      "unit": "cP"
+     }
+    },
+    "notes": "breakaway torque M10 steel, unseated (ISO 10964); viscosity Brookfield RVT spindle 2 at 20 rpm"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "loctite-290",
+    "title": "LOCTITE 290 wicking-grade medium-to-high strength threadlocker",
+    "family": "threadlocker",
+    "manufacturer": "Henkel (LOCTITE)",
+    "mpn": "LOCTITE 290",
+    "datasheet_url": "https://datasheets.tdx.henkel.com/LOCTITE-290-en_GL.pdf",
+    "chemistry": "dimethacrylate ester, anaerobic",
+    "source_kind": "datasheet",
+    "source_ref": "Henkel TDS LOCTITE 290  (read 2026-12-19)",
+    "specs": {
+     "breakaway_torque_nm": {
+      "value": 10,
+      "unit": "N.m"
+     },
+     "shear_strength_mpa": {
+      "value": 5.4,
+      "unit": "MPa"
+     }
+    },
+    "notes": "breakaway torque M10 steel, 24 h @ 22 C (first listed condition); Brookfield viscosity 20-55 cP; compressive shear printed minimum >=5.4"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "loctite-638",
+    "title": "LOCTITE 638 high-strength retaining compound for cylindrical assemblies",
+    "family": "threadlocker",
+    "manufacturer": "Henkel (LOCTITE)",
+    "mpn": "LOCTITE 638",
+    "datasheet_url": "https://datasheets.tdx.henkel.com/LOCTITE-638-en_GL.pdf",
+    "chemistry": "urethane methacrylate, anaerobic",
+    "source_kind": "datasheet",
+    "source_ref": "Henkel TDS LOCTITE 638 May 2024 (read 2026-12-19)",
+    "specs": {
+     "viscosity_cps": {
+      "value": 2500,
+      "unit": "cP"
+     },
+     "shear_strength_mpa": {
+      "value": 29,
+      "unit": "MPa"
+     }
+    },
+    "notes": "retaining compound; compressive shear on steel pins and collars cured 72 h @ 23 C (ISO 10123); viscosity Brookfield RVT spindle 3 at 20 rpm"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "loctite-603",
+    "title": "LOCTITE 603 oil-tolerant high-strength low-viscosity retaining compound",
+    "family": "threadlocker",
+    "manufacturer": "Henkel (LOCTITE)",
+    "mpn": "LOCTITE 603",
+    "datasheet_url": "https://datasheets.tdx.henkel.com/LOCTITE-603-en_GL.pdf",
+    "chemistry": "urethane methacrylate, anaerobic",
+    "source_kind": "datasheet",
+    "source_ref": "Henkel TDS LOCTITE 603  (read 2026-12-19)",
+    "specs": {
+     "shear_strength_mpa": {
+      "value": 22.5,
+      "unit": "MPa"
+     }
+    },
+    "notes": "retaining compound; compressive shear printed minimum >=22.5 on steel pins and collars (ISO 10123); Brookfield viscosity 100-150 cP"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "loctite-401",
+    "title": "LOCTITE 401 instant adhesive (ethyl cyanoacrylate)",
+    "family": "adhesive",
+    "manufacturer": "Henkel (LOCTITE)",
+    "mpn": "LOCTITE 401",
+    "datasheet_url": "https://datasheets.tdx.henkel.com/LOCTITE-401-en_GL.pdf",
+    "chemistry": "ethyl cyanoacrylate",
+    "source_kind": "datasheet",
+    "source_ref": "Henkel TDS LOCTITE 401 (read 2026-12-19)",
+    "specs": {
+     "shear_strength_mpa": {
+      "value": 20,
+      "unit": "MPa"
+     }
+    },
+    "notes": "lap shear on grit-blasted steel; viscosity range 100-120 cP Brookfield; fixture time on steel <5 s"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "loctite-406",
+    "title": "LOCTITE 406 low-viscosity instant adhesive for plastics and rubbers (cyanoacrylate)",
+    "family": "adhesive",
+    "manufacturer": "Henkel (LOCTITE)",
+    "mpn": "LOCTITE 406",
+    "datasheet_url": "https://datasheets.tdx.henkel.com/LOCTITE-406-en_GL.pdf",
+    "chemistry": "ethyl cyanoacrylate",
+    "source_kind": "datasheet",
+    "source_ref": "Henkel TDS LOCTITE 406 (read 2026-12-19)",
+    "specs": {
+     "shear_strength_mpa": {
+      "value": 15.5,
+      "unit": "MPa"
+     }
+    },
+    "notes": "lap shear on grit-blasted steel (ISO 4587); Brookfield viscosity 15-25 cP"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "loctite-480",
+    "title": "LOCTITE 480 black rubber-toughened instant adhesive (cyanoacrylate)",
+    "family": "adhesive",
+    "manufacturer": "Henkel (LOCTITE)",
+    "mpn": "LOCTITE 480",
+    "datasheet_url": "https://datasheets.tdx.henkel.com/LOCTITE-480-en_GL.pdf",
+    "chemistry": "ethyl cyanoacrylate",
+    "source_kind": "datasheet",
+    "source_ref": "Henkel TDS LOCTITE 480 (read 2026-12-19)",
+    "specs": {
+     "shear_strength_mpa": {
+      "value": 18.0,
+      "unit": "MPa"
+     }
+    },
+    "notes": "lap shear on grit-blasted steel printed as a minimum (>=18.0, ISO 4587); Brookfield viscosity 100-200 cP"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "loctite-454",
+    "title": "LOCTITE 454 instant adhesive gel (ethyl cyanoacrylate)",
+    "family": "adhesive",
+    "manufacturer": "Henkel (LOCTITE)",
+    "mpn": "LOCTITE 454",
+    "datasheet_url": "https://datasheets.tdx.henkel.com/LOCTITE-454-en_GL.pdf",
+    "chemistry": "ethyl cyanoacrylate",
+    "source_kind": "datasheet",
+    "source_ref": "Henkel TDS LOCTITE 454 (read 2026-12-19)",
+    "specs": {
+     "shear_strength_mpa": {
+      "value": 20.9,
+      "unit": "MPa"
+     }
+    },
+    "notes": "lap shear on grit-blasted steel (ISO 4587); gel, Casson viscosity 150-450 cP"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "loctite-aa-3926",
+    "title": "LOCTITE AA 3926 UV/visible light-cure acrylic adhesive",
+    "family": "adhesive",
+    "manufacturer": "Henkel (LOCTITE)",
+    "mpn": "LOCTITE AA 3926",
+    "datasheet_url": "https://datasheets.tdx.henkel.com/LOCTITE-AA-3926-en_GL.pdf",
+    "chemistry": "UV-cure acrylic",
+    "source_kind": "datasheet",
+    "source_ref": "Henkel TDS LOCTITE AA 3926 (read 2026-12-19)",
+    "specs": {
+     "viscosity_cps": {
+      "value": 5500,
+      "unit": "cP"
+     }
+    },
+    "notes": "UV fixture time on glass 5 s at 100 mW/cm2 (365 or 405 nm LED)"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "loctite-aa-3321",
+    "title": "LOCTITE AA 3321 UV/visible light-cure acrylated urethane adhesive for medical devices",
+    "family": "adhesive",
+    "manufacturer": "Henkel (LOCTITE)",
+    "mpn": "LOCTITE AA 3321",
+    "datasheet_url": "https://datasheets.tdx.henkel.com/LOCTITE-AA-3321-en_GL.pdf",
+    "chemistry": "UV-cure acrylated urethane",
+    "source_kind": "datasheet",
+    "source_ref": "Henkel TDS LOCTITE AA 3321 (read 2026-12-19)",
+    "specs": {
+     "shear_strength_mpa": {
+      "value": 5.2,
+      "unit": "MPa"
+     }
+    },
+    "notes": "lap shear on polycarbonate with substrate failure; Brookfield viscosity 3 500-7 500 cP"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "loctite-aa-330",
+    "title": "LOCTITE AA 330 structural acrylic adhesive (used with activator)",
+    "family": "adhesive",
+    "manufacturer": "Henkel (LOCTITE)",
+    "mpn": "LOCTITE AA 330",
+    "datasheet_url": "https://datasheets.tdx.henkel.com/LOCTITE-AA-330-en_GL.pdf",
+    "chemistry": "urethane methacrylate ester (structural acrylic)",
+    "source_kind": "datasheet",
+    "source_ref": "Henkel TDS LOCTITE AA 330 (read 2026-12-19)",
+    "specs": {
+     "temp_min_c": {
+      "value": -25,
+      "unit": "C"
+     },
+     "temp_max_c": {
+      "value": 100,
+      "unit": "C"
+     },
+     "shear_strength_mpa": {
+      "value": 16.5,
+      "unit": "MPa"
+     }
+    },
+    "notes": "lap shear on grit-blasted mild steel printed as a minimum (>=16.5); temperature range as printed in the TDS"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "loctite-aa-h8000",
+    "title": "LOCTITE AA H8000 two-part fast-fixturing methacrylate structural adhesive",
+    "family": "adhesive",
+    "manufacturer": "Henkel (LOCTITE)",
+    "mpn": "LOCTITE AA H8000",
+    "datasheet_url": "https://datasheets.tdx.henkel.com/LOCTITE-AA-H8000-en_GL.pdf",
+    "chemistry": "methacrylate structural acrylic, 2-part",
+    "source_kind": "datasheet",
+    "source_ref": "Henkel TDS LOCTITE AA H8000 (read 2026-12-19)",
+    "specs": {
+     "shear_strength_mpa": {
+      "value": 24,
+      "unit": "MPa"
+     },
+     "viscosity_cps": {
+      "value": 6700,
+      "unit": "cP"
+     }
+    },
+    "notes": "lap shear on grit-blasted mild steel; viscosity is part A cone & plate at 50 1/s; fixture 25-30 min on steel"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "loctite-ea-9460",
+    "title": "LOCTITE EA 9460 two-part epoxy adhesive, extended working life",
+    "family": "adhesive",
+    "manufacturer": "Henkel (LOCTITE)",
+    "mpn": "LOCTITE EA 9460",
+    "datasheet_url": "https://datasheets.tdx.henkel.com/LOCTITE-EA-9460-en_GL.pdf",
+    "chemistry": "epoxy, 2-part",
+    "source_kind": "datasheet",
+    "source_ref": "Henkel TDS LOCTITE EA 9460 (read 2026-12-19)",
+    "specs": {
+     "shear_strength_mpa": {
+      "value": 20.7,
+      "unit": "MPa"
+     }
+    },
+    "notes": "lap shear on etched aluminium at 0.125 mm gap tested @ -53 C; pot life 40-65 min"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "loctite-ea-e-30cl",
+    "title": "LOCTITE EA E-30CL clear two-part epoxy adhesive",
+    "family": "adhesive",
+    "manufacturer": "Henkel (LOCTITE)",
+    "mpn": "LOCTITE EA E 30CL",
+    "datasheet_url": "https://datasheets.tdx.henkel.com/LOCTITE-EA-E-30CL-en_GL.pdf",
+    "chemistry": "epoxy, 2-part 2:1",
+    "source_kind": "datasheet",
+    "source_ref": "Henkel TDS LOCTITE EA E 30CL (read 2026-12-19)",
+    "specs": {
+     "working_time_min": {
+      "value": 30,
+      "unit": "min"
+     },
+     "shear_strength_mpa": {
+      "value": 21,
+      "unit": "MPa"
+     },
+     "viscosity_cps": {
+      "value": 10500,
+      "unit": "cP"
+     }
+    },
+    "notes": "lap shear on grit-blasted steel; viscosity is resin part; mix 2:1 by volume"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "loctite-ea-9466",
+    "title": "LOCTITE EA 9466 toughened two-part epoxy adhesive",
+    "family": "adhesive",
+    "manufacturer": "Henkel (LOCTITE)",
+    "mpn": "LOCTITE EA 9466",
+    "datasheet_url": "https://datasheets.tdx.henkel.com/LOCTITE-EA-9466-en_GL.pdf",
+    "chemistry": "epoxy, 2-part 2:1",
+    "source_kind": "datasheet",
+    "source_ref": "Henkel TDS LOCTITE EA 9466 (read 2026-12-19)",
+    "specs": {
+     "working_time_min": {
+      "value": 60,
+      "unit": "min"
+     },
+     "cure_time_min": {
+      "value": 180,
+      "unit": "min"
+     },
+     "shear_strength_mpa": {
+      "value": 37.0,
+      "unit": "MPa"
+     }
+    },
+    "notes": "cure_time_min is the printed fixture time on grit-blasted steel (180 min), not full cure; lap shear grit-blasted steel (ISO 4587); mix 2:1 by volume"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "loctite-hhd-3542",
+    "title": "LOCTITE HHD 3542 reactive polyurethane (PUR) hot melt adhesive",
+    "family": "adhesive",
+    "manufacturer": "Henkel (LOCTITE)",
+    "mpn": "LOCTITE HHD 3542",
+    "datasheet_url": "https://datasheets.tdx.henkel.com/LOCTITE-HHD-3542-en_GL.pdf",
+    "chemistry": "polyurethane reactive hot melt",
+    "source_kind": "datasheet",
+    "source_ref": "Henkel TDS LOCTITE HHD 3542 (read 2026-12-19)",
+    "specs": {
+     "thermal_conductivity_w_mk": {
+      "value": 0.21,
+      "unit": "W/m.K"
+     },
+     "working_time_min": {
+      "value": 4,
+      "unit": "min"
+     },
+     "cure_time_min": {
+      "value": 1440,
+      "unit": "min"
+     }
+    },
+    "notes": "working time is the printed open time (<4 min, 1 mm bead @ 25 C); application temperature 90-110 C; cure_time_min is the 24 h @ 22 C to high strength"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "loctite-si-5699",
+    "title": "LOCTITE SI 5699 grey oxime RTV silicone sealant",
+    "family": "sealant",
+    "manufacturer": "Henkel (LOCTITE)",
+    "mpn": "LOCTITE SI 5699",
+    "datasheet_url": "https://datasheets.tdx.henkel.com/LOCTITE-SI-5699-en_GL.pdf",
+    "chemistry": "oxime silicone RTV",
+    "source_kind": "datasheet",
+    "source_ref": "Henkel TDS LOCTITE SI 5699 (read 2026-12-19)",
+    "specs": {
+     "cure_time_min": {
+      "value": 30,
+      "unit": "min"
+     }
+    },
+    "notes": "cure_time_min is the printed tack-free time (<=30 min @ 25 C / 50% RH)"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "loctite-si-5910",
+    "title": "LOCTITE SI 5910 black oxime RTV silicone sealant",
+    "family": "sealant",
+    "manufacturer": "Henkel (LOCTITE)",
+    "mpn": "LOCTITE SI 5910",
+    "datasheet_url": "https://datasheets.tdx.henkel.com/LOCTITE-SI-5910-en_GL.pdf",
+    "chemistry": "oxime silicone RTV",
+    "source_kind": "datasheet",
+    "source_ref": "Henkel TDS LOCTITE SI 5910 (read 2026-12-19)",
+    "specs": {
+     "cure_time_min": {
+      "value": 40,
+      "unit": "min"
+     }
+    },
+    "notes": "cure_time_min is the printed tack-free time (<=40 min @ 25 C / 50% RH); lap shear on mild steel 0.9-1.4 MPa"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "loctite-si-5145",
+    "title": "LOCTITE SI 5145 RTV silicone adhesive sealant for electronics",
+    "family": "sealant",
+    "manufacturer": "Henkel (LOCTITE)",
+    "mpn": "LOCTITE SI 5145",
+    "datasheet_url": "https://datasheets.tdx.henkel.com/LOCTITE-SI-5145-en_GL.pdf",
+    "chemistry": "silicone RTV",
+    "source_kind": "datasheet",
+    "source_ref": "Henkel TDS LOCTITE SI 5145 (read 2026-12-19)",
+    "specs": {
+     "cure_time_min": {
+      "value": 300,
+      "unit": "min"
+     },
+     "thermal_conductivity_w_mk": {
+      "value": 0.2,
+      "unit": "W/m.K"
+     }
+    },
+    "notes": "cure_time_min is the printed tack-free time (<=5 h @ 25 C / 50% RH)"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "loctite-stycast-2651-cat-9",
+    "title": "LOCTITE STYCAST 2651 epoxy encapsulant with LOCTITE CAT 9 catalyst",
+    "family": "potting",
+    "manufacturer": "Henkel (LOCTITE)",
+    "mpn": "LOCTITE STYCAST 2651 / CAT 9",
+    "datasheet_url": "https://datasheets.tdx.henkel.com/LOCTITE-STYCAST-2651-en_GL.pdf",
+    "chemistry": "epoxy, 2-part",
+    "source_kind": "datasheet",
+    "source_ref": "Henkel TDS LOCTITE STYCAST 2651 (read 2026-12-19)",
+    "specs": {
+     "thermal_conductivity_w_mk": {
+      "value": 0.66,
+      "unit": "W/m.K"
+     },
+     "temp_min_c": {
+      "value": -40,
+      "unit": "C"
+     },
+     "temp_max_c": {
+      "value": 130,
+      "unit": "C"
+     },
+     "dielectric_strength_kv_mm": {
+      "value": 17.7,
+      "unit": "kV/mm"
+     }
+    },
+    "notes": "values for the CAT 9 cured system; other catalysts (CAT 11, CAT 23LV) give different ranges"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "bergquist-gap-pad-tgp-1500",
+    "title": "BERGQUIST GAP PAD TGP 1500 thermally conductive gap pad, 1.5 W/m.K",
+    "family": "thermal_interface",
+    "manufacturer": "Henkel (BERGQUIST)",
+    "mpn": "BERGQUIST GAP PAD TGP 1500",
+    "datasheet_url": "https://datasheets.tdx.henkel.com/BERGQUIST-GAP-PAD-TGP-1500-en_GL.pdf",
+    "chemistry": "silicone elastomer",
+    "source_kind": "datasheet",
+    "source_ref": "Henkel TDS BERGQUIST GAP PAD TGP 1500 (read 2026-12-19)",
+    "specs": {
+     "thermal_conductivity_w_mk": {
+      "value": 1.5,
+      "unit": "W/m.K"
+     },
+     "temp_max_c": {
+      "value": 200,
+      "unit": "C"
+     },
+     "temp_min_c": {
+      "value": -60,
+      "unit": "C"
+     }
+    },
+    "notes": "sheet thickness range 0.508-5.08 mm"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "bergquist-gap-pad-tgp-3000",
+    "title": "BERGQUIST GAP PAD TGP 3000 thermally conductive gap pad, 3.0 W/m.K",
+    "family": "thermal_interface",
+    "manufacturer": "Henkel (BERGQUIST)",
+    "mpn": "BERGQUIST GAP PAD TGP 3000",
+    "datasheet_url": "https://datasheets.tdx.henkel.com/BERGQUIST-GAP-PAD-TGP-3000-en_GL.pdf",
+    "chemistry": "silicone elastomer",
+    "source_kind": "datasheet",
+    "source_ref": "Henkel TDS BERGQUIST GAP PAD TGP 3000 (read 2026-12-19)",
+    "specs": {
+     "thermal_conductivity_w_mk": {
+      "value": 3.0,
+      "unit": "W/m.K"
+     },
+     "temp_max_c": {
+      "value": 200,
+      "unit": "C"
+     },
+     "temp_min_c": {
+      "value": -60,
+      "unit": "C"
+     }
+    },
+    "notes": "sheet thickness range 0.254-3.175 mm"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "bergquist-gap-pad-tgp-3500ulm",
+    "title": "BERGQUIST GAP PAD TGP 3500ULM ultra-low-modulus fiberglass-reinforced gap pad, 3.5 W/m.K",
+    "family": "thermal_interface",
+    "manufacturer": "Henkel (BERGQUIST)",
+    "mpn": "BERGQUIST GAP PAD TGP 3500ULM",
+    "datasheet_url": "https://datasheets.tdx.henkel.com/BERGQUIST-GAP-PAD-TGP-3500ULM-en_GL.pdf",
+    "chemistry": "silicone elastomer",
+    "source_kind": "datasheet",
+    "source_ref": "Henkel TDS BERGQUIST GAP PAD TGP 3500ULM (read 2026-12-19)",
+    "specs": {
+     "thermal_conductivity_w_mk": {
+      "value": 3.5,
+      "unit": "W/m.K"
+     },
+     "temp_max_c": {
+      "value": 200,
+      "unit": "C"
+     },
+     "temp_min_c": {
+      "value": -60,
+      "unit": "C"
+     }
+    },
+    "notes": "sheet thickness range 0.508-3.175 mm"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "bergquist-sil-pad-tsp-900",
+    "title": "BERGQUIST SIL PAD TSP 900 thermally conductive insulator",
+    "family": "thermal_interface",
+    "manufacturer": "Henkel (BERGQUIST)",
+    "mpn": "BERGQUIST SIL PAD TSP 900",
+    "datasheet_url": "https://datasheets.tdx.henkel.com/BERGQUIST-SIL-PAD-TSP-900-en_GL.pdf",
+    "chemistry": "silicone elastomer",
+    "source_kind": "datasheet",
+    "source_ref": "Henkel TDS BERGQUIST SIL PAD TSP 900 (read 2026-12-19)",
+    "specs": {
+     "thermal_conductivity_w_mk": {
+      "value": 0.9,
+      "unit": "W/m.K"
+     },
+     "temp_max_c": {
+      "value": 180,
+      "unit": "C"
+     },
+     "temp_min_c": {
+      "value": -60,
+      "unit": "C"
+     }
+    },
+    "notes": "thicknesses 0.178 and 0.229 mm; breakdown 3 500-4 500 VAC"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "bergquist-sil-pad-tsp-1600",
+    "title": "BERGQUIST SIL PAD TSP 1600 thermally conductive insulator",
+    "family": "thermal_interface",
+    "manufacturer": "Henkel (BERGQUIST)",
+    "mpn": "BERGQUIST SIL PAD TSP 1600",
+    "datasheet_url": "https://datasheets.tdx.henkel.com/BERGQUIST-SIL-PAD-TSP-1600-en_GL.pdf",
+    "chemistry": "silicone elastomer",
+    "source_kind": "datasheet",
+    "source_ref": "Henkel TDS BERGQUIST SIL PAD TSP 1600 (read 2026-12-19)",
+    "specs": {
+     "thermal_conductivity_w_mk": {
+      "value": 1.6,
+      "unit": "W/m.K"
+     },
+     "temp_max_c": {
+      "value": 180,
+      "unit": "C"
+     },
+     "temp_min_c": {
+      "value": -60,
+      "unit": "C"
+     },
+     "thickness_mm": {
+      "value": 0.127,
+      "unit": "mm"
+     }
+    },
+    "notes": "breakdown 3 000 VAC"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "bergquist-hi-flow-thf-1600g",
+    "title": "BERGQUIST HI-FLOW THF 1600G phase-change thermal interface",
+    "family": "thermal_interface",
+    "manufacturer": "Henkel (BERGQUIST)",
+    "mpn": "BERGQUIST HI-FLOW THF 1600G",
+    "datasheet_url": "https://datasheets.tdx.henkel.com/BERGQUIST-HI-FLOW-THF-1600G-en_GL.pdf",
+    "chemistry": "phase-change coating on carrier",
+    "source_kind": "datasheet",
+    "source_ref": "Henkel TDS BERGQUIST HI-FLOW THF 1600G (read 2026-12-19)",
+    "specs": {
+     "thermal_conductivity_w_mk": {
+      "value": 1.6,
+      "unit": "W/m.K"
+     },
+     "temp_max_c": {
+      "value": 100,
+      "unit": "C"
+     },
+     "thickness_mm": {
+      "value": 0.127,
+      "unit": "mm"
+     }
+    },
+    "notes": "conductivity is of the phase-change coating layer; 100 C is the printed operating temperature"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "bergquist-gap-filler-tgf-3600",
+    "title": "BERGQUIST GAP FILLER TGF 3600 two-part liquid gap filler, 3.6 W/m.K",
+    "family": "thermal_interface",
+    "manufacturer": "Henkel (BERGQUIST)",
+    "mpn": "BERGQUIST GAP FILLER TGF 3600",
+    "datasheet_url": "https://datasheets.tdx.henkel.com/BERGQUIST-GAP-FILLER-TGF-3600-en_GL.pdf",
+    "chemistry": "silicone, 2-part liquid",
+    "source_kind": "datasheet",
+    "source_ref": "Henkel TDS BERGQUIST GAP FILLER TGF 3600 (read 2026-12-19)",
+    "specs": {
+     "thermal_conductivity_w_mk": {
+      "value": 3.6,
+      "unit": "W/m.K"
+     },
+     "temp_max_c": {
+      "value": 200,
+      "unit": "C"
+     },
+     "temp_min_c": {
+      "value": -60,
+      "unit": "C"
+     },
+     "viscosity_cps": {
+      "value": 150000,
+      "unit": "cP"
+     },
+     "working_time_min": {
+      "value": 60,
+      "unit": "min"
+     }
+    },
+    "notes": "viscosity is mixed (Brookfield Helipath); working time is the printed pot life (time to double viscosity @ 25 C)"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "kester-275-sn63pb37-0-031-1lb",
+    "title": "Kester 275 no-clean flux-cored solder wire, Sn63Pb37, 1.1% core, 0.031 in, 1 lb spool",
+    "family": "solder",
+    "manufacturer": "Kester",
+    "mpn": "2463377600",
+    "product_url": "https://www.kester.com/products/product/275-flux-cored-wire",
+    "chemistry": "Sn63Pb37, 275 no-clean (ROL0) flux core",
+    "package": "1 lb spool, 0.031\" (0.8 mm)",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "Kester product page 275-flux-cored-wire part table and 275 TDS 17 May 2021 (read 2026-12-19)",
+    "specs": {
+     "diameter_mm": {
+      "value": 0.8,
+      "unit": "mm"
+     },
+     "melting_point_c": {
+      "value": 183,
+      "unit": "C"
+     }
+    },
+    "notes": "flux core 1.1% (core 50); diameter 0.8 mm as printed in the part table; melting point from Kester Alloy Temperature Chart (https://www.kester.com/knowledge-base/alloy-temperature-chart)"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "kester-275-sac305-0-031-1lb",
+    "title": "Kester 275 no-clean flux-cored solder wire, SAC305 (Sn96.5Ag3.0Cu0.5), 1.1% core, 0.031 in, 1 lb spool",
+    "family": "solder",
+    "manufacturer": "Kester",
+    "mpn": "2470687600",
+    "product_url": "https://www.kester.com/products/product/275-flux-cored-wire",
+    "chemistry": "SAC305 (Sn96.5Ag3.0Cu0.5), 275 no-clean (ROL0) flux core",
+    "package": "1 lb spool, 0.031\" (0.8 mm)",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "Kester product page 275-flux-cored-wire part table and 275 TDS 17 May 2021 (read 2026-12-19)",
+    "specs": {
+     "diameter_mm": {
+      "value": 0.8,
+      "unit": "mm"
+     },
+     "melting_point_c": {
+      "value": 217,
+      "unit": "C"
+     }
+    },
+    "notes": "flux core 1.1% (core 50); diameter 0.8 mm as printed in the part table; melting point from Kester Alloy Temperature Chart (https://www.kester.com/knowledge-base/alloy-temperature-chart); 217 C is the solidus of the printed 217-220 C range"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "kester-275-k100ld-0-031-1lb",
+    "title": "Kester 275 no-clean flux-cored solder wire, K100LD, 3.3% core, 0.031 in, 1 lb spool",
+    "family": "solder",
+    "manufacturer": "Kester",
+    "mpn": "2495747618",
+    "product_url": "https://www.kester.com/products/product/275-flux-cored-wire",
+    "chemistry": "K100LD lead-free, 275 no-clean flux core",
+    "package": "1 lb spool, 0.031\" (0.8 mm)",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "Kester product page 275-flux-cored-wire part table (read 2026-12-19)",
+    "specs": {
+     "diameter_mm": {
+      "value": 0.8,
+      "unit": "mm"
+     },
+     "melting_point_c": {
+      "value": 227,
+      "unit": "C"
+     }
+    },
+    "notes": "flux core 3.3% (core 66); diameter 0.8 mm as printed in the part table; melting point from Kester Alloy Temperature Chart (https://www.kester.com/knowledge-base/alloy-temperature-chart)"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "kester-44-sn63pb37-0-031-1lb",
+    "title": "Kester 44 rosin flux-cored solder wire, Sn63Pb37, 3.3% core, 0.031 in, 1 lb spool",
+    "family": "solder",
+    "manufacturer": "Kester",
+    "mpn": "2463370027",
+    "product_url": "https://www.kester.com/products/product/44-flux-cored-wire",
+    "chemistry": "Sn63Pb37, 44 rosin flux core",
+    "package": "1 lb spool, 0.031\" (0.8 mm)",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "Kester product page 44-flux-cored-wire part table (read 2026-12-19)",
+    "specs": {
+     "diameter_mm": {
+      "value": 0.8,
+      "unit": "mm"
+     },
+     "melting_point_c": {
+      "value": 183,
+      "unit": "C"
+     }
+    },
+    "notes": "flux core 3.3% (core 66); diameter 0.8 mm as printed in the part table; melting point from Kester Alloy Temperature Chart (https://www.kester.com/knowledge-base/alloy-temperature-chart)"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "kester-44-sn60pb40-0-031-1lb",
+    "title": "Kester 44 rosin flux-cored solder wire, Sn60Pb40, 2.2% core, 0.031 in, 1 lb spool",
+    "family": "solder",
+    "manufacturer": "Kester",
+    "mpn": "2460400026",
+    "product_url": "https://www.kester.com/products/product/44-flux-cored-wire",
+    "chemistry": "Sn60Pb40, 44 rosin flux core",
+    "package": "1 lb spool, 0.031\" (0.8 mm)",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "Kester product page 44-flux-cored-wire part table (read 2026-12-19)",
+    "specs": {
+     "diameter_mm": {
+      "value": 0.8,
+      "unit": "mm"
+     },
+     "melting_point_c": {
+      "value": 183,
+      "unit": "C"
+     }
+    },
+    "notes": "flux core 2.2% (core 58); diameter 0.8 mm as printed in the part table; melting point from Kester Alloy Temperature Chart (https://www.kester.com/knowledge-base/alloy-temperature-chart); 183 C is the solidus of the printed 183-190 C range"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "kester-331-sac305-0-031-1lb",
+    "title": "Kester 331 water-soluble flux-cored solder wire, SAC305, 3.3% core, 0.031 in, 1 lb spool",
+    "family": "solder",
+    "manufacturer": "Kester",
+    "mpn": "2470686403",
+    "product_url": "https://www.kester.com/products/product/331-flux-cored-wire",
+    "chemistry": "SAC305, 331 water-soluble organic flux core",
+    "package": "1 lb spool, 0.031\" (0.8 mm)",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "Kester product page 331-flux-cored-wire part table (read 2026-12-19)",
+    "specs": {
+     "diameter_mm": {
+      "value": 0.8,
+      "unit": "mm"
+     },
+     "melting_point_c": {
+      "value": 217,
+      "unit": "C"
+     }
+    },
+    "notes": "flux core 3.3% (core 66); diameter 0.8 mm as printed in the part table; melting point from Kester Alloy Temperature Chart (https://www.kester.com/knowledge-base/alloy-temperature-chart); 217 C is the solidus of the printed 217-220 C range"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "kester-285-sn63pb37-0-031-1lb",
+    "title": "Kester 285 rosin flux-cored solder wire, Sn63Pb37, 2.2% core, 0.031 in, 1 lb spool",
+    "family": "solder",
+    "manufacturer": "Kester",
+    "mpn": "2463379713",
+    "product_url": "https://www.kester.com/products/product/285-flux-cored-wire",
+    "chemistry": "Sn63Pb37, 285 rosin flux core",
+    "package": "1 lb spool, 0.031\" (0.8 mm)",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "Kester product page 285-flux-cored-wire part table (read 2026-12-19)",
+    "specs": {
+     "diameter_mm": {
+      "value": 0.8,
+      "unit": "mm"
+     },
+     "melting_point_c": {
+      "value": 183,
+      "unit": "C"
+     }
+    },
+    "notes": "flux core 2.2% (core 58); diameter 0.8 mm as printed in the part table; melting point from Kester Alloy Temperature Chart (https://www.kester.com/knowledge-base/alloy-temperature-chart)"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "kester-np505-lt-sn42bi57ag1-solder-paste",
+    "title": "Kester NP505-LT low-temperature no-clean solder paste, Sn42Bi57Ag1",
+    "family": "solder",
+    "manufacturer": "Kester",
+    "mpn": "NP505-LT",
+    "product_url": "https://www.kester.com/products/product/np505-lt-solder-paste",
+    "chemistry": "Sn42Bi57Ag1 low-temperature, no-clean",
+    "source_kind": "datasheet",
+    "source_ref": "Kester NP505-LT TDS 07 Jan 2021 (linked from product page) and Kester Alloy Temperature Chart (read 2026-12-19)",
+    "specs": {
+     "melting_point_c": {
+      "value": 138,
+      "unit": "C"
+     }
+    },
+    "notes": "TDS lists peak reflow 175-190 C and viscosity 1 400 poise (T4); melting point 138 C from Kester Alloy Temperature Chart"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "kester-951-no-clean-liquid-flux",
+    "title": "Kester 951 zero-halogen low-solids (2.0%) no-clean liquid flux",
+    "family": "flux",
+    "manufacturer": "Kester",
+    "mpn": "6300000951",
+    "product_url": "https://www.kester.com/products/product/951-soldering-flux",
+    "chemistry": "alcohol-based organic acid, no-clean, zero-halogen",
+    "package": "1 gal",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "Kester 951 product page part table (read 2026-12-19)",
+    "specs": {},
+    "notes": "2.0% solids as printed on the product page"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "kester-186-flux-pen",
+    "title": "Kester 186 Flux-Pen, RMA rosin flux for rework",
+    "family": "flux",
+    "manufacturer": "Kester",
+    "mpn": "8310000186",
+    "product_url": "https://www.kester.com/products/product/186-flux-pen",
+    "chemistry": "rosin, RMA (MIL-F-14256)",
+    "package": "flux pen, carton of 20",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "Kester 186 Flux-Pen product page part table (read 2026-12-19)",
+    "specs": {}
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "aim-sac305-electropure-alloy",
+    "title": "AIM SAC305 Electropure lead-free solder alloy (Sn96.5Ag3.0Cu0.5)",
+    "family": "solder",
+    "manufacturer": "AIM Solder",
+    "mpn": "SAC305",
+    "product_url": "https://www.aimsolder.com/products/sac305-lead-free-solder-alloy/",
+    "datasheet_url": "https://www.aimsolder.com/wp-content/uploads/alloy_sac305_tds.pdf",
+    "chemistry": "SAC305 (Sn96.5Ag3.0Cu0.5)",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "AIM SAC305 product page (read 2026-12-19)",
+    "specs": {
+     "melting_point_c": {
+      "value": 217,
+      "unit": "C"
+     }
+    },
+    "notes": "printed melting range 217-220 C (217 = solidus); peak reflow 240-250 C"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "aim-sn63-pb37-electropure-alloy",
+    "title": "AIM Sn63/Pb37 Electropure eutectic leaded solder alloy",
+    "family": "solder",
+    "manufacturer": "AIM Solder",
+    "mpn": "Sn63/Pb37",
+    "product_url": "https://www.aimsolder.com/products/sn63-pb37-leaded-solder-alloy/",
+    "datasheet_url": "https://www.aimsolder.com/wp-content/uploads/alloy_sn63-pb37_tds.pdf",
+    "chemistry": "Sn63/Pb37",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "AIM Sn63/Pb37 product page (read 2026-12-19)",
+    "specs": {
+     "melting_point_c": {
+      "value": 183,
+      "unit": "C"
+     }
+    },
+    "notes": "peak reflow 205-215 C"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "aim-sn42-bi57-ag1-low-temp-alloy",
+    "title": "AIM Sn42/Bi57/Ag1 low-temperature solder alloy",
+    "family": "solder",
+    "manufacturer": "AIM Solder",
+    "mpn": "Sn42/Bi57/Ag1",
+    "product_url": "https://www.aimsolder.com/products/sn42-bi57-ag1-low-temperature-solder-alloy/",
+    "datasheet_url": "https://www.aimsolder.com/wp-content/uploads/alloy_sn42-bi57-ag1_tds.pdf",
+    "chemistry": "Sn42/Bi57/Ag1 low-temperature",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "AIM Sn42/Bi57/Ag1 product page (read 2026-12-19)",
+    "specs": {
+     "melting_point_c": {
+      "value": 138,
+      "unit": "C"
+     }
+    },
+    "notes": "peak reflow 235 C as printed"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "aim-m8-sac305-no-clean-solder-paste",
+    "title": "AIM M8 no-clean solder paste, SAC305",
+    "family": "solder",
+    "manufacturer": "AIM Solder",
+    "mpn": "M8 SAC305",
+    "product_url": "https://www.aimsolder.com/products/solder-paste-m8-no-clean-solder-paste/",
+    "datasheet_url": "https://www.aimsolder.com/wp-content/uploads/m8_solder_paste_tds.pdf",
+    "chemistry": "SAC305, ROL0 no-clean",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "AIM M8 product page and TDS (read 2026-12-19)",
+    "specs": {
+     "melting_point_c": {
+      "value": 217,
+      "unit": "C"
+     }
+    },
+    "notes": "printed melting range 217-220 C (217 = solidus); peak reflow 230-260 C"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "aim-nc273lt-sn42-bi58-low-temp-solder-paste",
+    "title": "AIM NC273LT low-temperature no-clean solder paste, Sn42/Bi58",
+    "family": "solder",
+    "manufacturer": "AIM Solder",
+    "mpn": "NC273LT Sn42/Bi58",
+    "product_url": "https://www.aimsolder.com/products/nc273lt-low-temperature-solder-paste/",
+    "datasheet_url": "https://www.aimsolder.com/wp-content/uploads/nc273lt_solder_paste_tds.pdf",
+    "chemistry": "Sn42/Bi58 low-temperature, no-clean",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "AIM NC273LT product page (read 2026-12-19)",
+    "specs": {
+     "melting_point_c": {
+      "value": 138,
+      "unit": "C"
+     }
+    },
+    "notes": "peak reflow 163-188 C; also offered in Sn42/Bi57/Ag1"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "aim-cx18-sac305-no-clean-cored-wire",
+    "title": "AIM CX18 no-clean flux-cored solder wire, SAC305",
+    "family": "solder",
+    "manufacturer": "AIM Solder",
+    "mpn": "CX18 SAC305",
+    "product_url": "https://www.aimsolder.com/products/cx18-no-clean-cored-wire-solder/",
+    "datasheet_url": "https://www.aimsolder.com/wp-content/uploads/cx18_wire_tds.pdf",
+    "chemistry": "SAC305, ROL0/ROL1 no-clean flux core",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "AIM CX18 product page and wire TDS (read 2026-12-19)",
+    "specs": {
+     "melting_point_c": {
+      "value": 217,
+      "unit": "C"
+     }
+    },
+    "notes": "printed melting range 217-220 C (217 = solidus)"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "aim-fx16-no-clean-liquid-flux",
+    "title": "AIM FX16 no-clean liquid flux, ROL0",
+    "family": "flux",
+    "manufacturer": "AIM Solder",
+    "mpn": "FX16",
+    "product_url": "https://www.aimsolder.com/products/fx16-no-clean-liquid-flux/",
+    "datasheet_url": "https://www.aimsolder.com/wp-content/uploads/fx16_liquid_flux_tds.pdf",
+    "chemistry": "rosin, ROL0 no-clean",
+    "source_kind": "datasheet",
+    "source_ref": "AIM FX16 TDS (read 2026-12-19)",
+    "specs": {},
+    "notes": "TDS gives J-STD-004 classification only; no numeric specs from the allowed set"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "aim-nc275b-no-clean-liquid-flux",
+    "title": "AIM NC275B alcohol-based medium-solids no-clean liquid flux, ORL0",
+    "family": "flux",
+    "manufacturer": "AIM Solder",
+    "mpn": "NC275B",
+    "product_url": "https://www.aimsolder.com/products/nc275b-no-clean-liquid-flux/",
+    "datasheet_url": "https://www.aimsolder.com/wp-content/uploads/nc275b_tds.pdf",
+    "chemistry": "organic, ORL0 no-clean",
+    "source_kind": "datasheet",
+    "source_ref": "AIM NC275B TDS (read 2026-12-19)",
+    "specs": {},
+    "notes": "TDS gives J-STD-004 classification only; no numeric specs from the allowed set"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "aim-ws716-water-soluble-liquid-flux",
+    "title": "AIM WS716 water-soluble liquid flux, ORH0",
+    "family": "flux",
+    "manufacturer": "AIM Solder",
+    "mpn": "WS716",
+    "product_url": "https://www.aimsolder.com/products/ws716-water-soluble-liquid-flux/",
+    "datasheet_url": "https://www.aimsolder.com/wp-content/uploads/ws716_liquid_flux_tds.pdf",
+    "chemistry": "organic, ORH0 water-soluble",
+    "source_kind": "datasheet",
+    "source_ref": "AIM WS716 TDS (read 2026-12-19)",
+    "specs": {},
+    "notes": "TDS gives J-STD-004 classification only; no numeric specs from the allowed set"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "aim-rma202-25-rosin-mildly-activated-liquid-flux",
+    "title": "AIM RMA202-25 IPA-based rosin mildly activated liquid flux, ROL0",
+    "family": "flux",
+    "manufacturer": "AIM Solder",
+    "mpn": "RMA202-25",
+    "product_url": "https://www.aimsolder.com/products/rma202-25-rosin-mildly-activated-liquid-flux/",
+    "datasheet_url": "https://www.aimsolder.com/wp-content/uploads/rma202-25_liquid_flux_tds.pdf",
+    "chemistry": "rosin RMA, ROL0",
+    "source_kind": "datasheet",
+    "source_ref": "AIM RMA202 TDS (read 2026-12-19)",
+    "specs": {},
+    "notes": "TDS gives J-STD-004 classification only; no numeric specs from the allowed set"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "indium-nc-smq230-pb-free-solder-paste",
+    "title": "Indium NC-SMQ230 Pb-free no-clean solder paste (SAC alloys)",
+    "family": "solder",
+    "manufacturer": "Indium Corporation",
+    "mpn": "NC-SMQ230",
+    "product_url": "https://www.indium.com/products/solder-paste/pcba-assembly/lead-free/",
+    "datasheet_url": "https://www.indium.com/wp-content/uploads/2025/03/NC-SMQ230-Pb-Free-Solder-Paste-PDS-97722-R18-1.pdf",
+    "chemistry": "Pb-free (SnAgCu, SnAg), no-clean",
+    "package": "4 oz jar or 6/12 oz cartridge; 10/30 cc syringe",
+    "source_kind": "datasheet",
+    "source_ref": "Indium PDS 97722 R18 (read 2026-12-19)",
+    "specs": {},
+    "notes": "minimum peak reflow 229 C; shelf life 6 months below 10 C"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "indium-indium9-0a-pb-free-solder-paste",
+    "title": "Indium9.0A Pb-free no-clean solder paste, SAC305/SAC387",
+    "family": "solder",
+    "manufacturer": "Indium Corporation",
+    "mpn": "Indium9.0A",
+    "product_url": "https://www.indium.com/products/solder-paste/pcba-assembly/lead-free/",
+    "datasheet_url": "https://www.indium.com/wp-content/uploads/2025/01/Indium9.0A-Pb-Free-Solder-Paste-PDS-98545-R4.pdf",
+    "chemistry": "SAC305 or SAC387, no-clean",
+    "package": "500 g jar or 600 g cartridge",
+    "source_kind": "datasheet",
+    "source_ref": "Indium PDS 98545 R4 (read 2026-12-19)",
+    "specs": {
+     "mass_g": {
+      "value": 500,
+      "unit": "g"
+     }
+    },
+    "notes": "type 3 and type 4 powder standard"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "indium-indium5-7lt-1-low-temp-solder-paste",
+    "title": "Indium5.7LT-1 low-temperature no-clean solder paste with Indalloy 281/282/283 (SnBi)",
+    "family": "solder",
+    "manufacturer": "Indium Corporation",
+    "mpn": "Indium5.7LT-1",
+    "product_url": "https://www.indium.com/products/solder-paste/pcba-assembly/low-temperature-solder-pastes/",
+    "datasheet_url": "https://www.indium.com/wp-content/uploads/2025/01/Indium5.7LT-1-Low-Temp-Solder-Paste-PDS-99375-R5.pdf",
+    "chemistry": "58Bi/42Sn (Indalloy 281), 57Bi/42Sn/1Ag (282) or 57.6Bi/42Sn/0.4Ag (283)",
+    "source_kind": "datasheet",
+    "source_ref": "Indium PDS 99375 R5 (read 2026-12-19)",
+    "specs": {},
+    "notes": "metal load 89-90% printing, 84% dispensing; type 3 or type 4"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "indium-tacflux-057-rework-flux",
+    "title": "Indium TACFlux 057 tacky rework flux for SnBi and SnBiAg alloys",
+    "family": "flux",
+    "manufacturer": "Indium Corporation",
+    "mpn": "TACFlux 057",
+    "product_url": "https://www.indium.com/products/fluxes/pcba-fluxes/rework-flux/",
+    "datasheet_url": "https://www.indium.com/wp-content/uploads/2025/03/TACFlux-057-PDS-98753-R1-1.pdf",
+    "chemistry": "tacky paste flux, low-temperature activation",
+    "package": "10 or 30 cc syringe, 100 g jar",
+    "source_kind": "datasheet",
+    "source_ref": "Indium PDS 98753 R1 (read 2026-12-19)",
+    "specs": {
+     "viscosity_cps": {
+      "value": 13000,
+      "unit": "cP"
+     }
+    },
+    "notes": "viscosity is cone & plate (13.0 kcps @ 5 min); tack 115 g"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "indium-indalloy-227-cored-wire",
+    "title": "Indium Indalloy 227 indium-containing flux-cored solder wire, 187 C melting point",
+    "family": "solder",
+    "manufacturer": "Indium Corporation",
+    "mpn": "Indalloy 227",
+    "product_url": "https://www.indium.com/products/solder-wire/",
+    "chemistry": "indium-containing alloy, flux-cored",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "Indium solder wire product page (read 2026-12-19)",
+    "specs": {
+     "melting_point_c": {
+      "value": 187,
+      "unit": "C"
+     }
+    }
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "dow-sylgard-184-silicone-elastomer-kit",
+    "title": "SYLGARD 184 two-part 10:1 transparent silicone elastomer kit for potting and encapsulation",
+    "family": "potting",
+    "manufacturer": "Dow",
+    "mpn": "SYLGARD 184",
+    "product_url": "https://www.dow.com/en-us/pdp.sylgard-184-silicone-elastomer-kit.01064291z.html",
+    "chemistry": "silicone (PDMS), 2-part 10:1 addition cure",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "Dow product page SYLGARD 184 (read 2026-12-19)",
+    "specs": {
+     "viscosity_cps": {
+      "value": 3500,
+      "unit": "cP"
+     },
+     "working_time_min": {
+      "value": 78,
+      "unit": "min"
+     },
+     "cure_time_min": {
+      "value": 2880,
+      "unit": "min"
+     },
+     "dielectric_strength_kv_mm": {
+      "value": 17.7,
+      "unit": "kV/mm"
+     },
+     "thermal_conductivity_w_mk": {
+      "value": 0.27,
+      "unit": "W/m.K"
+     }
+    },
+    "notes": "cure time = 48 h room-temperature cure; heat cure 35 min @ 100 C / 10 min @ 150 C; 43 Shore A"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "dow-sylgard-527-silicone-dielectric-gel",
+    "title": "SYLGARD 527 A&B two-part silicone dielectric gel",
+    "family": "potting",
+    "manufacturer": "Dow",
+    "mpn": "SYLGARD 527",
+    "product_url": "https://www.dow.com/en-us/pdp.sylgard-527-ab-silicone-dielectric-gel.01512269z.html",
+    "chemistry": "silicone gel, 2-part",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "Dow product page SYLGARD 527 (read 2026-12-19)",
+    "specs": {
+     "viscosity_cps": {
+      "value": 465,
+      "unit": "cP"
+     },
+     "working_time_min": {
+      "value": 120,
+      "unit": "min"
+     },
+     "dielectric_strength_kv_mm": {
+      "value": 16.7,
+      "unit": "kV/mm"
+     },
+     "thermal_conductivity_w_mk": {
+      "value": 0.2,
+      "unit": "W/m.K"
+     }
+    },
+    "notes": "room-temperature cure printed as 0.5-4 h; heat cure 35 min @ 150 C"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "dow-dowsil-ee-3200-silicone-encapsulant",
+    "title": "DOWSIL EE-3200 low-stress two-part silicone encapsulant",
+    "family": "potting",
+    "manufacturer": "Dow",
+    "mpn": "DOWSIL EE-3200",
+    "product_url": "https://www.dow.com/en-us/pdp.dowsil-ee-3200-low-stress-silicone-encapsulant.04109565z.html",
+    "chemistry": "silicone, 2-part",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "Dow product page DOWSIL EE-3200 (read 2026-12-19)",
+    "specs": {
+     "viscosity_cps": {
+      "value": 1700,
+      "unit": "cP"
+     },
+     "working_time_min": {
+      "value": 30,
+      "unit": "min"
+     },
+     "cure_time_min": {
+      "value": 180,
+      "unit": "min"
+     },
+     "dielectric_strength_kv_mm": {
+      "value": 13.8,
+      "unit": "kV/mm"
+     },
+     "thermal_conductivity_w_mk": {
+      "value": 0.5,
+      "unit": "W/m.K"
+     }
+    },
+    "notes": "cure time = 3 h room-temperature cure; heat cure 20 min @ 50 C"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "dow-dowsil-1-2577-conformal-coating",
+    "title": "DOWSIL 1-2577 one-part solvent-borne silicone conformal coating, moisture cure",
+    "family": "conformal_coating",
+    "manufacturer": "Dow",
+    "mpn": "DOWSIL 1-2577",
+    "product_url": "https://www.dow.com/en-us/pdp.dowsil-1-2577-conformal-coating.01592424z.html",
+    "chemistry": "silicone, moisture cure, solvent-borne",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "Dow product page DOWSIL 1-2577 (read 2026-12-19)",
+    "specs": {
+     "viscosity_cps": {
+      "value": 950,
+      "unit": "cP"
+     },
+     "cure_time_min": {
+      "value": 7,
+      "unit": "min"
+     }
+    },
+    "notes": "cure_time_min is the printed tack-free time at 50% RH; 72% non-volatile; 80 Shore A"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "dow-dowsil-3-1953-conformal-coating",
+    "title": "DOWSIL 3-1953 solventless silicone conformal coating, moisture cure",
+    "family": "conformal_coating",
+    "manufacturer": "Dow",
+    "mpn": "DOWSIL 3-1953",
+    "product_url": "https://www.dow.com/en-us/pdp.dowsil-3-1953-conformal-coating.04000066z.html",
+    "chemistry": "silicone, moisture cure, solventless",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "Dow product page DOWSIL 3-1953 (read 2026-12-19)",
+    "specs": {
+     "viscosity_cps": {
+      "value": 350,
+      "unit": "cP"
+     },
+     "cure_time_min": {
+      "value": 8,
+      "unit": "min"
+     }
+    },
+    "notes": "cure_time_min is the printed tack-free time at 50% RH; 99% non-volatile"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "dow-dowsil-cc-8030-uv-conformal-coating",
+    "title": "DOWSIL CC-8030 UV and dual moisture-cure silicone conformal coating",
+    "family": "conformal_coating",
+    "manufacturer": "Dow",
+    "mpn": "DOWSIL CC-8030",
+    "product_url": "https://www.dow.com/en-us/pdp.dowsil-cc-8030-uv-and-dual-moisture-cure-conformal-coating.495453z.html",
+    "chemistry": "silicone, UV/LED cure with secondary moisture cure",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "Dow product page DOWSIL CC-8030 (read 2026-12-19)",
+    "specs": {
+     "viscosity_cps": {
+      "value": 520,
+      "unit": "cP"
+     }
+    },
+    "notes": "97% non-volatile, no added solvent; 30 Shore A"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "dupont-molykote-111-compound",
+    "title": "MOLYKOTE 111 Compound silicone valve lubricant and sealant, NLGI 3-4",
+    "family": "lubricant",
+    "manufacturer": "DuPont (MOLYKOTE)",
+    "product_url": "https://www.dupont.com/products/molykote-111-compound.html",
+    "chemistry": "silicone compound, silica thickener",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "DuPont MOLYKOTE product page molykote-111-compound (read 2026-12-19)",
+    "specs": {
+     "temp_max_c": {
+      "value": 200,
+      "unit": "C"
+     },
+     "temp_min_c": {
+      "value": -40,
+      "unit": "C"
+     }
+    }
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "dupont-molykote-55-o-ring-grease",
+    "title": "MOLYKOTE 55 O-Ring Grease, silicone, lithium-thickened, NLGI 2",
+    "family": "lubricant",
+    "manufacturer": "DuPont (MOLYKOTE)",
+    "product_url": "https://www.dupont.com/products/molykote-55-o-ring-grease.html",
+    "chemistry": "silicone grease, lithium thickener",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "DuPont MOLYKOTE product page molykote-55-o-ring-grease (read 2026-12-19)",
+    "specs": {
+     "temp_max_c": {
+      "value": 175,
+      "unit": "C"
+     },
+     "temp_min_c": {
+      "value": -65,
+      "unit": "C"
+     }
+    },
+    "notes": "base oil viscosity 76 cSt at 40 C"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "dupont-molykote-4-electrical-insulating-compound",
+    "title": "MOLYKOTE 4 Electrical Insulating Compound, moisture-proof seal for connectors, NLGI 2-3",
+    "family": "lubricant",
+    "manufacturer": "DuPont (MOLYKOTE)",
+    "product_url": "https://www.dupont.com/products/molykote-4-electrical-insulating-compound.html",
+    "chemistry": "silicone compound",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "DuPont MOLYKOTE product page molykote-4-electrical-insulating-compound (read 2026-12-19)",
+    "specs": {
+     "temp_max_c": {
+      "value": 200,
+      "unit": "C"
+     },
+     "temp_min_c": {
+      "value": -54,
+      "unit": "C"
+     }
+    }
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "dupont-molykote-1000-paste",
+    "title": "MOLYKOTE 1000 anti-seize paste with copper and graphite for bolted joints",
+    "family": "lubricant",
+    "manufacturer": "DuPont (MOLYKOTE)",
+    "product_url": "https://www.dupont.com/products/molykote-1000-paste.html",
+    "chemistry": "mineral oil with copper, graphite and white solids",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "DuPont MOLYKOTE product page molykote-1000-paste (read 2026-12-19)",
+    "specs": {
+     "temp_max_c": {
+      "value": 650,
+      "unit": "C"
+     },
+     "temp_min_c": {
+      "value": -30,
+      "unit": "C"
+     }
+    }
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "tesa-51408",
+    "title": "tesa 51408 premium grade polyimide tape, silicone adhesive, 260 C",
+    "family": "tape",
+    "manufacturer": "tesa SE",
+    "mpn": "tesa 51408",
+    "product_url": "https://www.tesa.com/en/industry/tesa-51408.html",
+    "chemistry": "polyimide backing, silicone adhesive",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "tesa product page tesa 51408 (read 2026-12-19)",
+    "specs": {
+     "thickness_mm": {
+      "value": 0.065,
+      "unit": "mm"
+     },
+     "temp_max_c": {
+      "value": 260,
+      "unit": "C"
+     }
+    },
+    "notes": "total thickness converted from 65 um; dielectric breakdown voltage 6 000 V; for wave-soldering masking"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "tesa-50575",
+    "title": "tesa 50575 80 um aluminium foil tape, acrylic adhesive",
+    "family": "tape",
+    "manufacturer": "tesa SE",
+    "mpn": "tesa 50575",
+    "product_url": "https://www.tesa.com/en/industry/tesa-50575.html",
+    "chemistry": "aluminium foil backing, acrylic adhesive",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "tesa product page tesa 50575 (read 2026-12-19)",
+    "specs": {
+     "thickness_mm": {
+      "value": 0.12,
+      "unit": "mm"
+     },
+     "temp_min_c": {
+      "value": -50,
+      "unit": "C"
+     },
+     "temp_max_c": {
+      "value": 150,
+      "unit": "C"
+     }
+    },
+    "notes": "total thickness converted from 120 um; operation temperature -50 to 150 C; separate minimum temperature resistance -40 C"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "tesa-50565",
+    "title": "tesa 50565 50 um aluminium foil tape, acrylic adhesive",
+    "family": "tape",
+    "manufacturer": "tesa SE",
+    "mpn": "tesa 50565",
+    "product_url": "https://www.tesa.com/en/industry/tesa-50565.html",
+    "chemistry": "aluminium foil backing, acrylic adhesive",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "tesa product page tesa 50565 (read 2026-12-19)",
+    "specs": {
+     "thickness_mm": {
+      "value": 0.09,
+      "unit": "mm"
+     },
+     "temp_min_c": {
+      "value": -40,
+      "unit": "C"
+     }
+    },
+    "notes": "total thickness converted from 90 um"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "tesa-60650",
+    "title": "tesa 60650 universal aluminium tape, 50 um foil, acrylic adhesive",
+    "family": "tape",
+    "manufacturer": "tesa SE",
+    "mpn": "tesa 60650",
+    "product_url": "https://www.tesa.com/en/industry/tesa-60650.html",
+    "chemistry": "aluminium foil backing, acrylic adhesive",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "tesa product page tesa 60650 (read 2026-12-19)",
+    "specs": {
+     "thickness_mm": {
+      "value": 0.09,
+      "unit": "mm"
+     },
+     "temp_min_c": {
+      "value": -40,
+      "unit": "C"
+     }
+    },
+    "notes": "total thickness converted from 90 um"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "tesa-51026",
+    "title": "tesa 51026 PET cloth wire-harness tape for high abrasion protection",
+    "family": "tape",
+    "manufacturer": "tesa SE",
+    "mpn": "tesa 51026",
+    "product_url": "https://www.tesa.com/en/industry/tesa-51026.html",
+    "chemistry": "PET cloth backing, acrylic adhesive",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "tesa product page tesa 51026 (read 2026-12-19)",
+    "specs": {
+     "thickness_mm": {
+      "value": 0.26,
+      "unit": "mm"
+     },
+     "temp_min_c": {
+      "value": -40,
+      "unit": "C"
+     },
+     "temp_max_c": {
+      "value": 150,
+      "unit": "C"
+     }
+    },
+    "notes": "total thickness converted from 260 um"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "tesa-4651",
+    "title": "tesa 4651 premium acrylic-coated cloth tape",
+    "family": "tape",
+    "manufacturer": "tesa SE",
+    "mpn": "tesa 4651",
+    "product_url": "https://www.tesa.com/en/industry/tesa-4651.html",
+    "chemistry": "acrylic-coated cloth backing, natural rubber adhesive",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "tesa product page tesa 4651 (read 2026-12-19)",
+    "specs": {
+     "thickness_mm": {
+      "value": 0.31,
+      "unit": "mm"
+     },
+     "temp_max_c": {
+      "value": 130,
+      "unit": "C"
+     }
+    },
+    "notes": "total thickness converted from 310 um; 130 C is the 30-minute temperature resistance"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "tesa-4657",
+    "title": "tesa 4657 temperature-resistant acrylic-coated cloth tape",
+    "family": "tape",
+    "manufacturer": "tesa SE",
+    "mpn": "tesa 4657",
+    "product_url": "https://www.tesa.com/en/industry/tesa-4657.html",
+    "chemistry": "acrylic-coated cloth backing, thermosetting natural rubber adhesive",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "tesa product page tesa 4657 (read 2026-12-19)",
+    "specs": {
+     "thickness_mm": {
+      "value": 0.29,
+      "unit": "mm"
+     },
+     "temp_max_c": {
+      "value": 180,
+      "unit": "C"
+     }
+    },
+    "notes": "total thickness converted from 290 um; 180 C is the 30-minute temperature resistance"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "tesa-4965",
+    "title": "tesa 4965 Original Next Gen double-sided transparent PET mounting tape",
+    "family": "tape",
+    "manufacturer": "tesa SE",
+    "mpn": "tesa 4965",
+    "product_url": "https://www.tesa.com/en/industry/tesa-4965.html",
+    "chemistry": "recycled PET backing, tackified acrylic adhesive",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "tesa product page tesa 4965 (read 2026-12-19)",
+    "specs": {
+     "thickness_mm": {
+      "value": 0.205,
+      "unit": "mm"
+     },
+     "temp_min_c": {
+      "value": -40,
+      "unit": "C"
+     },
+     "temp_max_c": {
+      "value": 100,
+      "unit": "C"
+     }
+    },
+    "notes": "total thickness converted from 205 um; 100 C long term, 200 C short term"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "tesa-62932",
+    "title": "tesa 62932 500 um double-sided PE foam tape",
+    "family": "tape",
+    "manufacturer": "tesa SE",
+    "mpn": "tesa 62932",
+    "product_url": "https://www.tesa.com/en/industry/tesa-62932.html",
+    "chemistry": "PE foam backing, tackified acrylic adhesive",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "tesa product page tesa 62932 (read 2026-12-19)",
+    "specs": {
+     "thickness_mm": {
+      "value": 0.5,
+      "unit": "mm"
+     },
+     "temp_max_c": {
+      "value": 80,
+      "unit": "C"
+     }
+    },
+    "notes": "total thickness converted from 500 um; 80 C long and short term"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "tesa-4957",
+    "title": "tesa 4957 1100 um double-sided PE foam tape",
+    "family": "tape",
+    "manufacturer": "tesa SE",
+    "mpn": "tesa 4957",
+    "product_url": "https://www.tesa.com/en/industry/tesa-4957.html",
+    "chemistry": "PE foam backing, tackified acrylic adhesive",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "tesa product page tesa 4957 (read 2026-12-19)",
+    "specs": {
+     "thickness_mm": {
+      "value": 1.1,
+      "unit": "mm"
+     },
+     "temp_max_c": {
+      "value": 80,
+      "unit": "C"
+     }
+    },
+    "notes": "total thickness converted from 1100 um; 80 C long and short term"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "tesa-64958",
+    "title": "tesa 64958 1050 um double-sided PE foam tape, synthetic rubber adhesive",
+    "family": "tape",
+    "manufacturer": "tesa SE",
+    "mpn": "tesa 64958",
+    "product_url": "https://www.tesa.com/en/industry/tesa-64958.html",
+    "chemistry": "PE foam backing, synthetic rubber adhesive",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "tesa product page tesa 64958 (read 2026-12-19)",
+    "specs": {
+     "thickness_mm": {
+      "value": 1.05,
+      "unit": "mm"
+     },
+     "temp_max_c": {
+      "value": 40,
+      "unit": "C"
+     }
+    },
+    "notes": "total thickness converted from 1050 um; 40 C long term, 60 C short term"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "tesa-51970",
+    "title": "tesa 51970 220 um double-sided transparent PP film tape",
+    "family": "tape",
+    "manufacturer": "tesa SE",
+    "mpn": "tesa 51970",
+    "product_url": "https://www.tesa.com/en/industry/tesa-51970.html",
+    "chemistry": "PP film backing, tackified acrylic adhesive",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "tesa product page tesa 51970 (read 2026-12-19)",
+    "specs": {
+     "thickness_mm": {
+      "value": 0.22,
+      "unit": "mm"
+     },
+     "temp_min_c": {
+      "value": -40,
+      "unit": "C"
+     },
+     "temp_max_c": {
+      "value": 80,
+      "unit": "C"
+     }
+    },
+    "notes": "total thickness converted from 220 um; 80 C long term, 130 C short term"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "tesa-4970",
+    "title": "tesa 4970 225 um double-sided white PVC film tape",
+    "family": "tape",
+    "manufacturer": "tesa SE",
+    "mpn": "tesa 4970",
+    "product_url": "https://www.tesa.com/en/industry/tesa-4970.html",
+    "chemistry": "PVC film backing, tackified acrylic adhesive",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "tesa product page tesa 4970 (read 2026-12-19)",
+    "specs": {
+     "thickness_mm": {
+      "value": 0.225,
+      "unit": "mm"
+     },
+     "temp_min_c": {
+      "value": -40,
+      "unit": "C"
+     },
+     "temp_max_c": {
+      "value": 60,
+      "unit": "C"
+     }
+    },
+    "notes": "total thickness converted from 225 um; 60 C long term, 70 C short term"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "tesa-4943",
+    "title": "tesa 4943 double-sided non-woven tape",
+    "family": "tape",
+    "manufacturer": "tesa SE",
+    "mpn": "tesa 4943",
+    "product_url": "https://www.tesa.com/en/industry/tesa-4943.html",
+    "chemistry": "non-woven backing, tackified acrylic adhesive",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "tesa product page tesa 4943 (read 2026-12-19)",
+    "specs": {
+     "thickness_mm": {
+      "value": 0.1,
+      "unit": "mm"
+     },
+     "temp_max_c": {
+      "value": 70,
+      "unit": "C"
+     }
+    },
+    "notes": "total thickness converted from 100 um; 70 C long term, 100 C short term"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "tesa-61395",
+    "title": "tesa 61395 200 um double-sided black PET mounting tape",
+    "family": "tape",
+    "manufacturer": "tesa SE",
+    "mpn": "tesa 61395",
+    "product_url": "https://www.tesa.com/en/industry/tesa-61395.html",
+    "chemistry": "PET film backing, tackified acrylic adhesive",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "tesa product page tesa 61395 (read 2026-12-19)",
+    "specs": {
+     "thickness_mm": {
+      "value": 0.2,
+      "unit": "mm"
+     },
+     "temp_max_c": {
+      "value": 100,
+      "unit": "C"
+     }
+    },
+    "notes": "total thickness converted from 200 um; 100 C long term, 200 C short term"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "tesa-4982",
+    "title": "tesa 4982 100 um double-sided transparent filmic tape",
+    "family": "tape",
+    "manufacturer": "tesa SE",
+    "mpn": "tesa 4982",
+    "product_url": "https://www.tesa.com/en/industry/tesa-4982.html",
+    "chemistry": "PET film backing, tackified acrylic adhesive",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "tesa product page tesa 4982 (read 2026-12-19)",
+    "specs": {
+     "thickness_mm": {
+      "value": 0.1,
+      "unit": "mm"
+     },
+     "temp_max_c": {
+      "value": 100,
+      "unit": "C"
+     }
+    },
+    "notes": "total thickness converted from 100 um; 100 C long term, 200 C short term"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "tesa-4900",
+    "title": "tesa 4900 50 um acrylic transfer tape (no backing)",
+    "family": "tape",
+    "manufacturer": "tesa SE",
+    "mpn": "tesa 4900",
+    "product_url": "https://www.tesa.com/en/industry/tesa-4900.html",
+    "chemistry": "acrylic adhesive transfer film",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "tesa product page tesa 4900 (read 2026-12-19)",
+    "specs": {
+     "thickness_mm": {
+      "value": 0.05,
+      "unit": "mm"
+     },
+     "temp_max_c": {
+      "value": 80,
+      "unit": "C"
+     }
+    },
+    "notes": "total thickness converted from 50 um; 80 C long term, 200 C short term"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "arctic-mx-4-thermal-paste",
+    "title": "ARCTIC MX-4 metal-free, non-conductive thermal compound",
+    "family": "thermal_interface",
+    "manufacturer": "ARCTIC",
+    "mpn": "ACTCP00002B",
+    "product_url": "https://www.arctic.de/en/MX-4/ACTCP00002B",
+    "datasheet_url": "https://www.arctic.de/media/a9/32/c4/1690273569/Spec_Sheet_MX-4_EN.pdf",
+    "chemistry": "metal-free thermal paste",
+    "package": "4 g syringe",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "ARCTIC MX-4 product page (read 2026-12-19)",
+    "specs": {
+     "temp_min_c": {
+      "value": -50,
+      "unit": "C"
+     },
+     "temp_max_c": {
+      "value": 150,
+      "unit": "C"
+     },
+     "mass_g": {
+      "value": 4,
+      "unit": "g"
+     }
+    },
+    "notes": "ARCTIC does not publish a thermal conductivity value; continuous use temperature -50 to 150 C; offered 2-45 g"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "arctic-mx-6-thermal-paste",
+    "title": "ARCTIC MX-6 thermal compound",
+    "family": "thermal_interface",
+    "manufacturer": "ARCTIC",
+    "mpn": "ACTCP00084A",
+    "product_url": "https://www.arctic.de/en/MX-6/ACTCP00084A",
+    "chemistry": "thermal paste",
+    "package": "4 g syringe",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "ARCTIC MX-6 product page (read 2026-12-19)",
+    "specs": {
+     "temp_min_c": {
+      "value": -50,
+      "unit": "C"
+     },
+     "temp_max_c": {
+      "value": 150,
+      "unit": "C"
+     },
+     "dielectric_strength_kv_mm": {
+      "value": 7.5,
+      "unit": "kV/mm"
+     },
+     "mass_g": {
+      "value": 4,
+      "unit": "g"
+     }
+    },
+    "notes": "dielectric value is the printed breakdown voltage 7.5 kV/mm; no thermal conductivity published"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "arctic-tp-2-thermal-pad-1mm",
+    "title": "ARCTIC TP-2 (APT2560) thermal pad, 1 mm, 145 x 145 mm",
+    "family": "thermal_interface",
+    "manufacturer": "ARCTIC",
+    "mpn": "ACTPD00005A",
+    "product_url": "https://www.arctic.de/en/TP-2-APT2560/ACTPD00005A",
+    "chemistry": "APT2560 thermal pad",
+    "package": "145 x 145 mm sheet",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "ARCTIC TP-2 product page (read 2026-12-19)",
+    "specs": {
+     "temp_min_c": {
+      "value": -40,
+      "unit": "C"
+     },
+     "temp_max_c": {
+      "value": 200,
+      "unit": "C"
+     },
+     "thickness_mm": {
+      "value": 1.0,
+      "unit": "mm"
+     },
+     "width_mm": {
+      "value": 145,
+      "unit": "mm"
+     }
+    },
+    "notes": "80 Shore OO; also 0.5 and 1.5 mm; UL 94 V-0"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "thermal-grizzly-kryonaut",
+    "title": "Thermal Grizzly Kryonaut high-performance thermal paste",
+    "family": "thermal_interface",
+    "manufacturer": "Thermal Grizzly",
+    "mpn": "Kryonaut",
+    "product_url": "https://www.thermal-grizzly.com/en/kryonaut/s-tg-k-001-rs",
+    "chemistry": "thermal paste with nano-aluminium and zinc oxide",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "Thermal Grizzly Kryonaut product page (read 2026-12-19)",
+    "specs": {
+     "temp_min_c": {
+      "value": -250,
+      "unit": "C"
+     },
+     "temp_max_c": {
+      "value": 350,
+      "unit": "C"
+     }
+    },
+    "notes": "printed viscosity 130-170 Pa.s and density 3.7 g/cm3"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "thermal-grizzly-duronaut",
+    "title": "Thermal Grizzly Duronaut long-term-stable thermal paste",
+    "family": "thermal_interface",
+    "manufacturer": "Thermal Grizzly",
+    "mpn": "Duronaut",
+    "product_url": "https://www.thermal-grizzly.com/en/duronaut/s-tg-d-006",
+    "chemistry": "silicone oil with aluminium and zinc oxide particles",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "Thermal Grizzly Duronaut product page (read 2026-12-19)",
+    "specs": {
+     "temp_min_c": {
+      "value": -150,
+      "unit": "C"
+     },
+     "temp_max_c": {
+      "value": 150,
+      "unit": "C"
+     }
+    }
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "thermal-grizzly-minus-pad-8",
+    "title": "Thermal Grizzly Minus Pad 8 thermal pad",
+    "family": "thermal_interface",
+    "manufacturer": "Thermal Grizzly",
+    "mpn": "Minus Pad 8",
+    "product_url": "https://www.thermal-grizzly.com/en/minus-pad-8/s-tg-mp8",
+    "chemistry": "silicone thermal pad",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "Thermal Grizzly Minus Pad 8 product page (read 2026-12-19)",
+    "specs": {
+     "temp_min_c": {
+      "value": -100,
+      "unit": "C"
+     },
+     "temp_max_c": {
+      "value": 250,
+      "unit": "C"
+     }
+    },
+    "notes": "sizes 30x30, 120x20, 100x100 mm; thicknesses 0.5-3.0 mm"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "thermal-grizzly-carbonaut",
+    "title": "Thermal Grizzly Carbonaut carbon-fibre thermal pad (electrically conductive)",
+    "family": "thermal_interface",
+    "manufacturer": "Thermal Grizzly",
+    "mpn": "Carbonaut",
+    "product_url": "https://www.thermal-grizzly.com/en/carbonaut/s-tg-ca",
+    "chemistry": "carbon fibre sheet in polymer",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "Thermal Grizzly Carbonaut product page (read 2026-12-19)",
+    "specs": {
+     "temp_min_c": {
+      "value": -250,
+      "unit": "C"
+     },
+     "temp_max_c": {
+      "value": 150,
+      "unit": "C"
+     },
+     "thickness_mm": {
+      "value": 0.2,
+      "unit": "mm"
+     }
+    }
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "thermal-grizzly-kryosheet",
+    "title": "Thermal Grizzly KryoSheet graphene thermal sheet (electrically conductive)",
+    "family": "thermal_interface",
+    "manufacturer": "Thermal Grizzly",
+    "mpn": "KryoSheet",
+    "product_url": "https://www.thermal-grizzly.com/en/kryosheet/s-tg-ks",
+    "chemistry": "graphene sheet",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "Thermal Grizzly KryoSheet product page (read 2026-12-19)",
+    "specs": {
+     "temp_min_c": {
+      "value": -250,
+      "unit": "C"
+     },
+     "temp_max_c": {
+      "value": 150,
+      "unit": "C"
+     },
+     "thickness_mm": {
+      "value": 0.2,
+      "unit": "mm"
+     }
+    }
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "laird-tflex-300",
+    "title": "Tflex 300 soft silicone gap filler pad, 1.2 W/mK",
+    "family": "thermal_interface",
+    "manufacturer": "Laird Performance Materials",
+    "mpn": "Tflex 300",
+    "product_url": "https://www.laird.com/products/thermal-interface-materials/gap-fillers/tflex-300",
+    "datasheet_url": "https://www.laird.com/sites/default/files/2023-09/A15293-00-Tflex%20300DS-091823.pdf",
+    "chemistry": "silicone gap filler",
+    "source_kind": "datasheet",
+    "source_ref": "Laird tflex-300 data sheet (read 2026-12-19)",
+    "specs": {
+     "thermal_conductivity_w_mk": {
+      "value": 1.2,
+      "unit": "W/m.K"
+     },
+     "temp_min_c": {
+      "value": -40,
+      "unit": "C"
+     },
+     "temp_max_c": {
+      "value": 160,
+      "unit": "C"
+     }
+    },
+    "notes": "thickness range 0.5-5.08 mm"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "laird-tflex-600",
+    "title": "Tflex 600 boron-nitride filled gap filler pad, 3 W/mK",
+    "family": "thermal_interface",
+    "manufacturer": "Laird Performance Materials",
+    "mpn": "Tflex 600",
+    "product_url": "https://www.laird.com/products/thermal-interface-materials/gap-fillers/tflex-600",
+    "datasheet_url": "https://www.laird.com/sites/default/files/2023-06/Tflex%20600%20DS-011923.pdf",
+    "chemistry": "silicone gap filler, boron nitride filled",
+    "source_kind": "datasheet",
+    "source_ref": "Laird tflex-600 data sheet (read 2026-12-19)",
+    "specs": {
+     "thermal_conductivity_w_mk": {
+      "value": 3.0,
+      "unit": "W/m.K"
+     },
+     "temp_min_c": {
+      "value": -45,
+      "unit": "C"
+     },
+     "temp_max_c": {
+      "value": 200,
+      "unit": "C"
+     }
+    },
+    "notes": "thickness range 0.5-5.08 mm; UL 94 V0"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "laird-tflex-700",
+    "title": "Tflex 700 soft gap filler pad, 5 W/mK",
+    "family": "thermal_interface",
+    "manufacturer": "Laird Performance Materials",
+    "mpn": "Tflex 700",
+    "product_url": "https://www.laird.com/products/thermal-interface-materials/gap-fillers/tflex-700",
+    "datasheet_url": "https://www.laird.com/sites/default/files/tflex-700-datasheet.pdf",
+    "chemistry": "gap filler pad",
+    "source_kind": "datasheet",
+    "source_ref": "Laird tflex-700 data sheet (read 2026-12-19)",
+    "specs": {
+     "thermal_conductivity_w_mk": {
+      "value": 5.0,
+      "unit": "W/m.K"
+     },
+     "temp_min_c": {
+      "value": -40,
+      "unit": "C"
+     },
+     "temp_max_c": {
+      "value": 200,
+      "unit": "C"
+     }
+    },
+    "notes": "thickness range 0.5-5.0 mm; conductivity by hot disk"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "laird-tgrease-1500",
+    "title": "Tgrease 1500 thermal grease, 1.2 W/mK",
+    "family": "thermal_interface",
+    "manufacturer": "Laird Performance Materials",
+    "mpn": "Tgrease 1500",
+    "product_url": "https://www.laird.com/products/thermal-interface-materials/grease/tgrease-1500",
+    "datasheet_url": "https://www.laird.com/sites/default/files/tgrease-1500-datasheet.pdf",
+    "chemistry": "thermal grease",
+    "source_kind": "datasheet",
+    "source_ref": "Laird tgrease-1500 data sheet (read 2026-12-19)",
+    "specs": {
+     "thermal_conductivity_w_mk": {
+      "value": 1.2,
+      "unit": "W/m.K"
+     },
+     "temp_max_c": {
+      "value": 125,
+      "unit": "C"
+     },
+     "viscosity_cps": {
+      "value": 90000,
+      "unit": "cP"
+     }
+    },
+    "notes": "viscosity at 22 C; max continuous use 125 C"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "laird-tgrease-2500",
+    "title": "Tgrease 2500 thermal grease, 3.8 W/mK",
+    "family": "thermal_interface",
+    "manufacturer": "Laird Performance Materials",
+    "mpn": "Tgrease 2500",
+    "product_url": "https://www.laird.com/products/thermal-interface-materials/grease/tgrease-2500",
+    "datasheet_url": "https://www.laird.com/sites/default/files/2025-07/MKT-DOC-1592%20Tgrease%202500%20Data%20Sheet%2006272025.pdf",
+    "chemistry": "thermal grease",
+    "source_kind": "datasheet",
+    "source_ref": "Laird tgrease-2500 data sheet (read 2026-12-19)",
+    "specs": {
+     "thermal_conductivity_w_mk": {
+      "value": 3.8,
+      "unit": "W/m.K"
+     },
+     "temp_min_c": {
+      "value": -55,
+      "unit": "C"
+     },
+     "temp_max_c": {
+      "value": 150,
+      "unit": "C"
+     },
+     "thickness_mm": {
+      "value": 0.05,
+      "unit": "mm"
+     }
+    },
+    "notes": "thickness is the minimum bondline (50 um)"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "laird-tpcm-580",
+    "title": "Tpcm 580 phase change material, 3.8 W/mK",
+    "family": "thermal_interface",
+    "manufacturer": "Laird Performance Materials",
+    "mpn": "Tpcm 580",
+    "product_url": "https://www.laird.com/products/thermal-interface-materials/phase-change/tpcm-580",
+    "datasheet_url": "https://www.laird.com/sites/default/files/2022-11/THR-DS-Tpcm%20580%20Data%20Sheet%20.pdf",
+    "chemistry": "phase change material",
+    "source_kind": "datasheet",
+    "source_ref": "Laird tpcm-580 data sheet (read 2026-12-19)",
+    "specs": {
+     "thermal_conductivity_w_mk": {
+      "value": 3.8,
+      "unit": "W/m.K"
+     },
+     "temp_min_c": {
+      "value": -40,
+      "unit": "C"
+     },
+     "temp_max_c": {
+      "value": 125,
+      "unit": "C"
+     },
+     "thickness_mm": {
+      "value": 0.125,
+      "unit": "mm"
+     }
+    },
+    "notes": "softening at 50 C; thickness 0.125 +/- 0.025 mm"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "laird-tpcm-7000",
+    "title": "Tpcm 7000 phase change material, 7.5 W/mK",
+    "family": "thermal_interface",
+    "manufacturer": "Laird Performance Materials",
+    "mpn": "Tpcm 7000",
+    "product_url": "https://www.laird.com/products/thermal-interface-materials/phase-change/tpcm-7000",
+    "datasheet_url": "https://www.laird.com/sites/default/files/2025-09/THR-DS-Tpcm%207000%20Data%20Sheet%2009022025.pdf",
+    "chemistry": "phase change material",
+    "source_kind": "datasheet",
+    "source_ref": "Laird tpcm-7000 data sheet (read 2026-12-19)",
+    "specs": {
+     "thermal_conductivity_w_mk": {
+      "value": 7.5,
+      "unit": "W/m.K"
+     },
+     "temp_min_c": {
+      "value": -40,
+      "unit": "C"
+     },
+     "temp_max_c": {
+      "value": 125,
+      "unit": "C"
+     },
+     "thickness_mm": {
+      "value": 0.125,
+      "unit": "mm"
+     }
+    },
+    "notes": "also 0.2, 0.25, 0.4 mm"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "t-global-tg-a1250-ultra-soft-thermal-pad",
+    "title": "t-Global TG-A1250 ultra-soft silicone thermal pad, 12.5 W/mK",
+    "family": "thermal_interface",
+    "manufacturer": "T-Global Technology",
+    "mpn": "TG-A1250",
+    "product_url": "https://www.tglobaltechnology.com/product/tg-a1250-ultra-soft-thermal-pad/",
+    "chemistry": "silicone gap pad",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "t-Global product page tg-a1250-ultra-soft-thermal-pad (read 2026-12-19)",
+    "specs": {
+     "thermal_conductivity_w_mk": {
+      "value": 12.5,
+      "unit": "W/m.K"
+     },
+     "dielectric_strength_kv_mm": {
+      "value": 10,
+      "unit": "kV/mm"
+     }
+    },
+    "notes": "50 Shore 00; breakdown printed as >10 kV/mm; thickness 0.5-8.0 mm"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "t-global-tg-a1800l-low-bleed-thermal-pad",
+    "title": "t-Global TG-A1800L low-bleed silicone thermal pad, 1.8 W/mK",
+    "family": "thermal_interface",
+    "manufacturer": "T-Global Technology",
+    "mpn": "TG-A1800L",
+    "product_url": "https://www.tglobaltechnology.com/product/tg-a1800l-low-bleed-thermal-pad/",
+    "chemistry": "silicone gap pad, low bleed",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "t-Global product page tg-a1800l-low-bleed-thermal-pad (read 2026-12-19)",
+    "specs": {
+     "thermal_conductivity_w_mk": {
+      "value": 1.8,
+      "unit": "W/m.K"
+     }
+    },
+    "notes": "35 Shore 00; thickness 0.5-8.0 mm"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "t-global-tg-837-thermal-grease",
+    "title": "t-Global TG 837 thermal grease, 6 W/mK",
+    "family": "thermal_interface",
+    "manufacturer": "T-Global Technology",
+    "mpn": "TG",
+    "product_url": "https://www.tglobaltechnology.com/product/tg-837-thermal-grease/",
+    "chemistry": "thermal grease",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "t-Global product page tg-837-thermal-grease (read 2026-12-19)",
+    "specs": {
+     "thermal_conductivity_w_mk": {
+      "value": 6,
+      "unit": "W/m.K"
+     }
+    }
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "t-global-tg-pcm095-phase-change-material",
+    "title": "t-Global TG-PCM095 phase change material, 9.5 W/mK",
+    "family": "thermal_interface",
+    "manufacturer": "T-Global Technology",
+    "mpn": "TG-PCM095",
+    "product_url": "https://www.tglobaltechnology.com/product/tg-pcm095-phase-change-material/",
+    "chemistry": "phase change material",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "t-Global product page tg-pcm095-phase-change-material (read 2026-12-19)",
+    "specs": {
+     "thermal_conductivity_w_mk": {
+      "value": 9.5,
+      "unit": "W/m.K"
+     },
+     "thickness_mm": {
+      "value": 0.2,
+      "unit": "mm"
+     }
+    },
+    "notes": "also 0.25 mm"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "permatex-24200-medium-strength-threadlocker-blue",
+    "title": "Permatex Medium Strength Threadlocker Blue, 6 mL",
+    "family": "threadlocker",
+    "manufacturer": "Permatex",
+    "mpn": "24200",
+    "product_url": "https://www.permatex.com/products/thread-compounds/blue-threadlockers/permatex-medium-strength-threadlocker-blue-6-ml/",
+    "datasheet_url": "https://www.permatex.com/wp-content/uploads/tds/24200.pdf",
+    "chemistry": "anaerobic dimethacrylate ester",
+    "package": "6 mL tube",
+    "source_kind": "datasheet",
+    "source_ref": "Permatex TDS 24200 (read 2026-12-19)",
+    "specs": {
+     "breakaway_torque_nm": {
+      "value": 12,
+      "unit": "N.m"
+     },
+     "temp_min_c": {
+      "value": -54,
+      "unit": "C"
+     },
+     "temp_max_c": {
+      "value": 149,
+      "unit": "C"
+     },
+     "cure_time_min": {
+      "value": 1440,
+      "unit": "min"
+     },
+     "volume_ml": {
+      "value": 6,
+      "unit": "ml"
+     }
+    },
+    "notes": "breakaway torque typical on 3/8-16 steel (range 8-17 N.m); viscosity 800-1 600 cP; full cure 24 h"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "permatex-27200-high-temperature-threadlocker-red",
+    "title": "Permatex High Temperature Threadlocker Red",
+    "family": "threadlocker",
+    "manufacturer": "Permatex",
+    "mpn": "27200",
+    "product_url": "https://www.permatex.com/products/thread-compounds/red-threadlockers/permatex-high-temperature-threadlocker-red-36-ml/",
+    "datasheet_url": "https://www.permatex.com/wp-content/uploads/tds/27200.pdf",
+    "chemistry": "anaerobic dimethacrylate ester",
+    "source_kind": "datasheet",
+    "source_ref": "Permatex TDS 27200 (revised 1/20) (read 2026-12-19)",
+    "specs": {
+     "breakaway_torque_nm": {
+      "value": 23,
+      "unit": "N.m"
+     },
+     "temp_min_c": {
+      "value": -54,
+      "unit": "C"
+     },
+     "temp_max_c": {
+      "value": 232,
+      "unit": "C"
+     }
+    },
+    "notes": "breakaway range 18-28 N.m; viscosity 4 000-15 000 cP"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "permatex-27150-high-strength-threadlocker-red",
+    "title": "Permatex High Strength Threadlocker Red",
+    "family": "threadlocker",
+    "manufacturer": "Permatex",
+    "mpn": "27150",
+    "product_url": "https://www.permatex.com/products/thread-compounds/red-threadlockers/permatex-high-strength-threadlocker-red-6-ml/",
+    "datasheet_url": "https://www.permatex.com/wp-content/uploads/tds/27150.pdf",
+    "chemistry": "anaerobic dimethacrylate ester",
+    "source_kind": "datasheet",
+    "source_ref": "Permatex TDS 27150 (read 2026-12-19)",
+    "specs": {
+     "breakaway_torque_nm": {
+      "value": 28,
+      "unit": "N.m"
+     },
+     "temp_min_c": {
+      "value": -54,
+      "unit": "C"
+     },
+     "temp_max_c": {
+      "value": 149,
+      "unit": "C"
+     }
+    },
+    "notes": "breakaway range 17-40 N.m; viscosity 400-600 cP; TDS is part 27150, the linked product page is the 6 mL retail part 27100"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "permatex-82180-ultra-black-rtv-gasket-maker",
+    "title": "Permatex Ultra Black RTV silicone gasket maker, oil resistant",
+    "family": "sealant",
+    "manufacturer": "Permatex",
+    "mpn": "82180",
+    "product_url": "https://www.permatex.com/products/gasketing/gasket-makers/black-gasket-makers/permatex-ultra-black-rtv-silicone-gasket-maker-3-35-oz/",
+    "datasheet_url": "https://www.permatex.com/wp-content/uploads/tds/82180.pdf",
+    "chemistry": "oxime silicone RTV",
+    "package": "3.35 oz tube",
+    "source_kind": "datasheet",
+    "source_ref": "Permatex TDS 82180 (read 2026-12-19)",
+    "specs": {
+     "temp_min_c": {
+      "value": -54,
+      "unit": "C"
+     },
+     "temp_max_c": {
+      "value": 204,
+      "unit": "C"
+     },
+     "cure_time_min": {
+      "value": 120,
+      "unit": "min"
+     }
+    },
+    "notes": "cure_time_min is the tack-free time (2 h); full cure 24 h; intermittent to 260 C"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "permatex-82194-ultra-grey-rtv-gasket-maker",
+    "title": "Permatex Ultra Grey RTV silicone gasket maker, high torque and vibration",
+    "family": "sealant",
+    "manufacturer": "Permatex",
+    "mpn": "82194",
+    "product_url": "https://www.permatex.com/products/gasketing/gasket-makers/grey-gasket-makers/permatex-ultra-grey-rtv-silicone-gasket-maker-3-5-oz/",
+    "datasheet_url": "https://www.permatex.com/wp-content/uploads/tds/82194.pdf",
+    "chemistry": "oxime silicone RTV",
+    "package": "3.5 oz tube",
+    "source_kind": "datasheet",
+    "source_ref": "Permatex TDS 82194 (read 2026-12-19)",
+    "specs": {
+     "temp_min_c": {
+      "value": -54,
+      "unit": "C"
+     },
+     "temp_max_c": {
+      "value": 232,
+      "unit": "C"
+     },
+     "cure_time_min": {
+      "value": 60,
+      "unit": "min"
+     }
+    },
+    "notes": "cure_time_min is the tack-free time (1 h); intermittent to 260 C; tensile >2.6 MPa"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "permabond-910",
+    "title": "Permabond 910 methyl cyanoacrylate instant adhesive for metals",
+    "family": "adhesive",
+    "manufacturer": "Permabond",
+    "mpn": "910",
+    "product_url": "https://permabond.com/tds/910_tds-en/",
+    "datasheet_url": "https://permabond.com/wp-content/uploads/2025/11/910_TDS-2.pdf",
+    "chemistry": "methyl cyanoacrylate",
+    "source_kind": "datasheet",
+    "source_ref": "Permabond 910 TDS (read 2026-12-19)",
+    "specs": {
+     "dielectric_strength_kv_mm": {
+      "value": 25,
+      "unit": "kV/mm"
+     },
+     "thermal_conductivity_w_mk": {
+      "value": 0.1,
+      "unit": "W/m.K"
+     },
+     "cure_time_min": {
+      "value": 1440,
+      "unit": "min"
+     }
+    },
+    "notes": "cure time = full strength 24 h; viscosity 70-90 cP; lap shear on steel 23-29 MPa; fixture 10-15 s"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "permabond-105",
+    "title": "Permabond 105 low-viscosity ethyl cyanoacrylate for plastics and rubbers",
+    "family": "adhesive",
+    "manufacturer": "Permabond",
+    "mpn": "105",
+    "product_url": "https://permabond.com/tds/105_tds-en/",
+    "datasheet_url": "https://permabond.com/wp-content/uploads/2025/11/105_TDS-1.pdf",
+    "chemistry": "ethyl cyanoacrylate",
+    "source_kind": "datasheet",
+    "source_ref": "Permabond 105 TDS (read 2026-12-19)",
+    "specs": {
+     "dielectric_strength_kv_mm": {
+      "value": 25,
+      "unit": "kV/mm"
+     },
+     "thermal_conductivity_w_mk": {
+      "value": 0.1,
+      "unit": "W/m.K"
+     },
+     "cure_time_min": {
+      "value": 1440,
+      "unit": "min"
+     }
+    },
+    "notes": "viscosity 30-50 cP; lap shear on steel 18-22 MPa"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "permabond-2050",
+    "title": "Permabond 2050 flexible toughened ethyl cyanoacrylate",
+    "family": "adhesive",
+    "manufacturer": "Permabond",
+    "mpn": "2050",
+    "product_url": "https://permabond.com/tds/2050_tds-en/",
+    "datasheet_url": "https://permabond.com/wp-content/uploads/2025/11/2050_TDS-1.pdf",
+    "chemistry": "ethyl cyanoacrylate, toughened",
+    "source_kind": "datasheet",
+    "source_ref": "Permabond 2050 TDS (read 2026-12-19)",
+    "specs": {
+     "dielectric_strength_kv_mm": {
+      "value": 25,
+      "unit": "kV/mm"
+     },
+     "thermal_conductivity_w_mk": {
+      "value": 0.1,
+      "unit": "W/m.K"
+     },
+     "cure_time_min": {
+      "value": 1440,
+      "unit": "min"
+     }
+    },
+    "notes": "cure time = full strength 24 h; viscosity 1 200-1 800 cP; lap shear on steel 16-20 MPa"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "permabond-731",
+    "title": "Permabond 731 general-purpose ethyl cyanoacrylate",
+    "family": "adhesive",
+    "manufacturer": "Permabond",
+    "mpn": "731",
+    "product_url": "https://permabond.com/tds/731_tds-en/",
+    "datasheet_url": "https://permabond.com/wp-content/uploads/2025/11/731_TDS-1.pdf",
+    "chemistry": "ethyl cyanoacrylate",
+    "source_kind": "datasheet",
+    "source_ref": "Permabond 731 TDS (read 2026-12-19)",
+    "specs": {
+     "dielectric_strength_kv_mm": {
+      "value": 25,
+      "unit": "kV/mm"
+     },
+     "thermal_conductivity_w_mk": {
+      "value": 0.1,
+      "unit": "W/m.K"
+     },
+     "cure_time_min": {
+      "value": 1440,
+      "unit": "min"
+     },
+     "viscosity_cps": {
+      "value": 150,
+      "unit": "cP"
+     }
+    },
+    "notes": "lap shear on steel 24-30 MPa; fixture <30 s on steel"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "permabond-uv610",
+    "title": "Permabond UV610 UV-cure glass-to-metal adhesive",
+    "family": "adhesive",
+    "manufacturer": "Permabond",
+    "mpn": "UV610",
+    "product_url": "https://permabond.com/tds/uv610_tds-en/",
+    "datasheet_url": "https://permabond.com/wp-content/uploads/2025/11/UV610_TDS-1.pdf",
+    "chemistry": "UV-cure methacrylate ester",
+    "source_kind": "datasheet",
+    "source_ref": "Permabond UV610 TDS (read 2026-12-19)",
+    "specs": {
+     "dielectric_strength_kv_mm": {
+      "value": 12,
+      "unit": "kV/mm"
+     }
+    },
+    "notes": "viscosity 600-1 300 cP; fixture 2 s with 100 mW/cm2 LED; cure wavelength 365 nm"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "permabond-ta4610",
+    "title": "Permabond TA4610 two-part methacrylate structural adhesive for polyolefins",
+    "family": "adhesive",
+    "manufacturer": "Permabond",
+    "mpn": "TA4610",
+    "product_url": "https://permabond.com/tds/ta4610_tds-en/",
+    "datasheet_url": "https://permabond.com/wp-content/uploads/2025/11/TA4610_TDS-1.pdf",
+    "chemistry": "structural acrylic (methacrylate), 2-part",
+    "source_kind": "datasheet",
+    "source_ref": "Permabond TA4610 TDS (read 2026-12-19)",
+    "specs": {},
+    "notes": "pot life 5-8 min (2 g + 2 g); fixture 12-15 min @ 23 C; bonds PE and PP without primer"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "permabond-et5428",
+    "title": "Permabond ET5428 toughened 2:1 epoxy adhesive",
+    "family": "adhesive",
+    "manufacturer": "Permabond",
+    "mpn": "ET5428",
+    "product_url": "https://permabond.com/tds/et5428_tds-en/",
+    "datasheet_url": "https://permabond.com/wp-content/uploads/2025/11/ET5428_TDS-2.pdf",
+    "chemistry": "epoxy resin with polyamine hardener, 2:1",
+    "source_kind": "datasheet",
+    "source_ref": "Permabond ET5428 TDS (read 2026-12-19)",
+    "specs": {},
+    "notes": "lap shear mild steel 28-34 MPa; pot life 10-20 min; full cure 24-48 h @ 23 C; dielectric 15-25 kV/mm; max gap 5 mm"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "permabond-et515",
+    "title": "Permabond ET515 clear semi-flexible 1:1 epoxy adhesive",
+    "family": "adhesive",
+    "manufacturer": "Permabond",
+    "mpn": "ET515",
+    "product_url": "https://permabond.com/tds/et515_tds-en/",
+    "datasheet_url": "https://permabond.com/wp-content/uploads/2025/11/ET515_TDS-1.pdf",
+    "chemistry": "epoxy resin with polyamine hardener, 1:1",
+    "source_kind": "datasheet",
+    "source_ref": "Permabond ET515 TDS (read 2026-12-19)",
+    "specs": {
+     "thermal_conductivity_w_mk": {
+      "value": 0.34,
+      "unit": "W/m.K"
+     },
+     "cure_time_min": {
+      "value": 4320,
+      "unit": "min"
+     }
+    },
+    "notes": "cure time = full cure 72 h @ 23 C; lap shear mild steel 8-12 MPa; pot life 10-20 min"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "permabond-mt382",
+    "title": "Permabond MT382 self-levelling epoxy potting and encapsulating compound",
+    "family": "potting",
+    "manufacturer": "Permabond",
+    "mpn": "MT382",
+    "product_url": "https://permabond.com/tds/mt382_tds-en/",
+    "datasheet_url": "https://permabond.com/wp-content/uploads/2025/11/MT382_TDS-1.pdf",
+    "chemistry": "epoxy resin with polyamine hardener, 2:1",
+    "source_kind": "datasheet",
+    "source_ref": "Permabond MT382 TDS (read 2026-12-19)",
+    "specs": {
+     "thermal_conductivity_w_mk": {
+      "value": 0.47,
+      "unit": "W/m.K"
+     },
+     "viscosity_cps": {
+      "value": 32000,
+      "unit": "cP"
+     }
+    },
+    "notes": "viscosity is the resin part; pot life 20-50 min; dielectric 20-30 kV/mm; full cure >=72 h"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "permabond-es550",
+    "title": "Permabond ES550 one-part heat-cure epoxy, silver-grey",
+    "family": "adhesive",
+    "manufacturer": "Permabond",
+    "mpn": "ES550",
+    "product_url": "https://permabond.com/tds/es550_tds-en/",
+    "datasheet_url": "https://permabond.com/wp-content/uploads/2025/11/ES550_TDS-1.pdf",
+    "chemistry": "one-part epoxy, heat cure",
+    "source_kind": "datasheet",
+    "source_ref": "Permabond ES550 TDS (read 2026-12-19)",
+    "specs": {
+     "thermal_conductivity_w_mk": {
+      "value": 0.55,
+      "unit": "W/m.K"
+     }
+    },
+    "notes": "Tg 120 C; lap shear steel 27-41 MPa; induction cure <3 min"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "clariant-desi-pak-bentonite-desiccant-bags",
+    "title": "Clariant Desi Pak bentonite clay desiccant bags, MIL-D-3464E Type I/II/III, DIN 55473",
+    "family": "desiccant",
+    "manufacturer": "Clariant",
+    "product_url": "https://www.clariant.com/products/desiccant-bags-1",
+    "chemistry": "bentonite clay",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "Clariant Desiccant Bags product page (edition 12 Nov 2026) (read 2026-12-19)",
+    "specs": {},
+    "notes": "also meets TL 6850-0008, AFNOR NF H 00321 and JEDEC dry-pack use; rechargeable per printed bag instructions"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "clariant-sorb-it-silica-gel-desiccant-bags",
+    "title": "Clariant Sorb-It silica gel desiccant bags",
+    "family": "desiccant",
+    "manufacturer": "Clariant",
+    "product_url": "https://www.clariant.com/products/desiccant-bags-1",
+    "chemistry": "silica gel",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "Clariant Desiccant Bags product page (edition 12 Nov 2026) (read 2026-12-19)",
+    "specs": {},
+    "notes": "bag range meets MIL-D-3464E and DIN 55473"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "clariant-tri-sorb-molecular-sieve-desiccant-bags",
+    "title": "Clariant Tri-Sorb molecular sieve desiccant bags",
+    "family": "desiccant",
+    "manufacturer": "Clariant",
+    "product_url": "https://www.clariant.com/products/desiccant-bags-1",
+    "chemistry": "molecular sieve (zeolite)",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "Clariant Desiccant Bags product page (edition 12 Nov 2026) (read 2026-12-19)",
+    "specs": {}
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "clariant-desiccant-packets",
+    "title": "Clariant desiccant packets (Desi Pak clay, Sorb-It silica gel, Tri-Sorb molecular sieve) for individual packages",
+    "family": "desiccant",
+    "manufacturer": "Clariant",
+    "product_url": "https://www.clariant.com/en/Products/Desiccant-Packets-1",
+    "chemistry": "bentonite clay, silica gel or molecular sieve",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "Clariant Desiccant Packets product page (edition 4 Dec 2026) (read 2026-12-19)",
+    "specs": {},
+    "notes": "FDA food/drug grades available; USP <670> clay on request"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "desiccare-unit-pak-desiccant",
+    "title": "Desiccare Unit Pak MIL-SPEC desiccant bags",
+    "family": "desiccant",
+    "manufacturer": "Desiccare",
+    "product_url": "https://desiccare.com/pages/unit-pak",
+    "chemistry": "montmorillonite clay, silica gel or molecular sieve fills",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "Desiccare Unit Pak product page (read 2026-12-19)",
+    "specs": {},
+    "notes": "datasheet is behind an e-mail form and was not read"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "desiccare-pillow-pak-desiccant",
+    "title": "Desiccare Pillow Pak desiccant packets",
+    "family": "desiccant",
+    "manufacturer": "Desiccare",
+    "product_url": "https://desiccare.com/pages/pillow-pak",
+    "chemistry": "silica gel, clay, molecular sieve or activated carbon",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "Desiccare Pillow Pak product page (read 2026-12-19)",
+    "specs": {}
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "desiccare-strip-pak-desiccant",
+    "title": "Desiccare Strip Pak continuous-strip desiccant packets",
+    "family": "desiccant",
+    "manufacturer": "Desiccare",
+    "product_url": "https://desiccare.com/pages/strip-pak%C2%AE-desiccants",
+    "chemistry": "silica gel, clay, molecular sieve or activated carbon",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "Desiccare Strip Pak product page (read 2026-12-19)",
+    "specs": {},
+    "notes": "also on spools for automated dispensing"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "desiccare-humidity-indicator-cards",
+    "title": "Desiccare humidity indicator cards (30/40/50% per MS 20003-2, 60% per JEDEC J-STD-033D)",
+    "family": "other",
+    "manufacturer": "Desiccare",
+    "product_url": "https://desiccare.com/pages/humidity-indicator-cards",
+    "chemistry": "cobalt-free or cobalt indicator",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "Desiccare Humidity Indicator Cards product page (read 2026-12-19)",
+    "specs": {},
+    "notes": "MIL-I-8835 environments"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "avery-dennison-bc133-polyimide-label",
+    "title": "Avery Dennison Fasson Polyimide II WH TC (BC133) PCB label material, S8088 high-temperature acrylic adhesive",
+    "family": "label",
+    "manufacturer": "Avery Dennison",
+    "mpn": "BC133",
+    "datasheet_url": "https://www.pds.averydennison.com/content/PDS/BC133",
+    "chemistry": "polyimide facestock, solvent acrylic S8088 adhesive, glassine liner",
+    "source_kind": "datasheet",
+    "source_ref": "Avery Dennison product data sheet BC133 (read 2026-12-19)",
+    "specs": {
+     "temp_min_c": {
+      "value": -40,
+      "unit": "C"
+     },
+     "temp_max_c": {
+      "value": 180,
+      "unit": "C"
+     },
+     "thickness_mm": {
+      "value": 0.168,
+      "unit": "mm"
+     }
+    },
+    "notes": "thickness is total caliper 168 um (+/-10%), converted to mm; service temperature -40 to 180 C; max peak temperature 260 C (topcoat tested to 300 C); facestock caliper 71 um"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "avery-dennison-ai300-polyimide-label",
+    "title": "Avery Dennison Fasson Polyimide I Matt WH TC (AI300) thermal-transfer polyimide label material, S8088 adhesive",
+    "family": "label",
+    "manufacturer": "Avery Dennison",
+    "mpn": "AI300",
+    "datasheet_url": "https://www.pds.averydennison.com/content/PDS/AI300",
+    "chemistry": "polyimide facestock, solvent acrylic S8088 adhesive, glassine liner",
+    "source_kind": "datasheet",
+    "source_ref": "Avery Dennison product data sheet AI300 (read 2026-12-19)",
+    "specs": {
+     "temp_min_c": {
+      "value": -40,
+      "unit": "C"
+     },
+     "temp_max_c": {
+      "value": 180,
+      "unit": "C"
+     },
+     "thickness_mm": {
+      "value": 0.15,
+      "unit": "mm"
+     }
+    },
+    "notes": "thickness is total caliper 150 um (+/-10%), converted to mm; service temperature -40 to 180 C; max peak temperature 280 C; facestock caliper 45 um"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "avery-dennison-bb810-polyimide-label",
+    "title": "Avery Dennison Fasson Polyimide I WH TC (BB810) PCB label material, S8088 adhesive",
+    "family": "label",
+    "manufacturer": "Avery Dennison",
+    "mpn": "BB810",
+    "datasheet_url": "https://www.pds.averydennison.com/content/PDS/BB810",
+    "chemistry": "polyimide facestock, solvent acrylic S8088 adhesive, glassine liner",
+    "source_kind": "datasheet",
+    "source_ref": "Avery Dennison product data sheet BB810 (read 2026-12-19)",
+    "specs": {
+     "temp_min_c": {
+      "value": -40,
+      "unit": "C"
+     },
+     "temp_max_c": {
+      "value": 180,
+      "unit": "C"
+     },
+     "thickness_mm": {
+      "value": 0.143,
+      "unit": "mm"
+     }
+    },
+    "notes": "thickness is total caliper 143 um (+/-10%), converted to mm; service temperature -40 to 180 C; max peak temperature 260 C; facestock caliper 46 um"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "jb-weld-original-twin-tube",
+    "title": "J-B Weld Original two-part epoxy, twin tubes",
+    "family": "adhesive",
+    "manufacturer": "J-B Weld",
+    "mpn": "8265S",
+    "product_url": "https://www.jbweld.com/products/j-b-weld-twin-tube",
+    "chemistry": "two-part epoxy",
+    "package": "2 oz twin tubes",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "J-B Weld product page j-b-weld-twin-tube (read 2026-12-19)",
+    "specs": {},
+    "notes": "set time 4-6 h; cure 15-24 h; tensile strength 6220 psi (tensile, not shear)"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "jb-weld-kwikweld-twin-tube",
+    "title": "J-B Weld KwikWeld quick-setting two-part epoxy, twin tubes",
+    "family": "adhesive",
+    "manufacturer": "J-B Weld",
+    "mpn": "8276",
+    "product_url": "https://www.jbweld.com/products/kwikweld-twin-tube",
+    "chemistry": "two-part epoxy",
+    "package": "2 oz twin tubes",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "J-B Weld product page kwikweld-twin-tube (read 2026-12-19)",
+    "specs": {},
+    "notes": "set time 6 min; cure 4-6 h; tensile strength 4360 psi"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "jb-weld-clearweld-syringe",
+    "title": "J-B Weld ClearWeld 5-minute clear epoxy syringe",
+    "family": "adhesive",
+    "manufacturer": "J-B Weld",
+    "product_url": "https://www.jbweld.com/products/clearweld-syringe",
+    "chemistry": "two-part epoxy",
+    "package": "14 mL syringe",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "J-B Weld product page clearweld-syringe (read 2026-12-19)",
+    "specs": {
+     "cure_time_min": {
+      "value": 60,
+      "unit": "min"
+     },
+     "volume_ml": {
+      "value": 14,
+      "unit": "ml"
+     }
+    },
+    "notes": "set time 5 min; tensile strength 3900 psi; 1:1 mix"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "jb-weld-plastic-bonder-syringe",
+    "title": "J-B Weld PlasticBonder black two-part adhesive syringe",
+    "family": "adhesive",
+    "manufacturer": "J-B Weld",
+    "mpn": "50139",
+    "product_url": "https://www.jbweld.com/products/j-b-plastic-bonder-syringe",
+    "chemistry": "two-part adhesive",
+    "package": "25 mL syringe",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "J-B Weld product page j-b-plastic-bonder-syringe (read 2026-12-19)",
+    "specs": {
+     "cure_time_min": {
+      "value": 60,
+      "unit": "min"
+     },
+     "volume_ml": {
+      "value": 25,
+      "unit": "ml"
+     }
+    },
+    "notes": "set time 6 min; tensile strength 3770 psi; 1:1 mix"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "techspray-1621-e-line-flux-remover",
+    "title": "Techspray E-LINE Flux Remover 1621, aerosol",
+    "family": "cleaner",
+    "manufacturer": "Techspray",
+    "mpn": "1621-10S",
+    "product_url": "https://www.techspray.com/e-line-flux-remover",
+    "datasheet_url": "https://www.techspray.com/content/msds/TS-1621_ENG_TDS.pdf",
+    "chemistry": "solvent flux remover",
+    "package": "10 oz (284 g) aerosol",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "Techspray E-Line Flux Remover product page (read 2026-12-19)",
+    "specs": {
+     "mass_g": {
+      "value": 284,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "techspray-1610-ipa-99-9",
+    "title": "Techspray 1610 electronics-grade 99.9% isopropyl alcohol",
+    "family": "cleaner",
+    "manufacturer": "Techspray",
+    "mpn": "1610-PT",
+    "product_url": "https://www.techspray.com/isopropyl-alcohol",
+    "chemistry": "isopropyl alcohol 99.9%",
+    "package": "1 pt (473 mL) with sprayer",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "Techspray Isopropyl Alcohol product page (read 2026-12-19)",
+    "specs": {
+     "volume_ml": {
+      "value": 473,
+      "unit": "ml"
+     }
+    }
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "techspray-2103-fine-l-kote-ar",
+    "title": "Techspray Fine-L-Kote AR acrylic conformal coating, aerosol",
+    "family": "conformal_coating",
+    "manufacturer": "Techspray",
+    "mpn": "2103-12S",
+    "product_url": "https://www.techspray.com/fine-l-kote-ar-acrylic-conformal-coating-2",
+    "datasheet_url": "https://www.techspray.com/content/msds/TS-2103_ENG_TDS.pdf",
+    "chemistry": "acrylic",
+    "package": "12 oz (340 g) aerosol",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "Techspray Fine-L-Kote AR product page (read 2026-12-19)",
+    "specs": {
+     "temp_max_c": {
+      "value": 200,
+      "unit": "C"
+     },
+     "mass_g": {
+      "value": 340,
+      "unit": "g"
+     }
+    },
+    "notes": "product page states dielectric strength 2.8 kV/mil (not converted, value looks atypical)"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "techspray-2127-fine-l-kote-srv-silicone",
+    "title": "Techspray Fine-L-Kote SRV silicone conformal coating",
+    "family": "conformal_coating",
+    "manufacturer": "Techspray",
+    "mpn": "2127-P",
+    "product_url": "https://www.techspray.com/fine-l-kote-srv-silicone-conformal-coating",
+    "datasheet_url": "https://www.techspray.com/content/msds/TS-2127_ENG_TDS-Rev-I.pdf",
+    "chemistry": "silicone",
+    "package": "1 pint liquid",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "Techspray Fine-L-Kote SRV product page (read 2026-12-19)",
+    "specs": {
+     "temp_max_c": {
+      "value": 200,
+      "unit": "C"
+     },
+     "dielectric_strength_kv_mm": {
+      "value": 28.3,
+      "unit": "kV/mm"
+     }
+    },
+    "notes": "dielectric converted from 720 V/mil"
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "super-lube-multi-purpose-synthetic-grease-nlgi-2",
+    "title": "Super Lube Multi-Purpose Synthetic Grease with Syncolon, NLGI 2",
+    "family": "lubricant",
+    "manufacturer": "Super Lube",
+    "mpn": "82340",
+    "product_url": "https://www.super-lube.com/product/super-lube-multi-purpose-synthetic-grease-nlgi-2/",
+    "chemistry": "synthetic base fluid with Syncolon micro powders",
+    "package": "1 cc packet",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "Super Lube NLGI 2 product page (read 2026-12-19)",
+    "specs": {
+     "temp_min_c": {
+      "value": -43,
+      "unit": "C"
+     },
+     "temp_max_c": {
+      "value": 232,
+      "unit": "C"
+     }
+    }
+   }
+  },
+  {
+   "kind": "consumable",
+   "body": {
+    "name": "super-lube-silicone-dielectric-vacuum-grease",
+    "title": "Super Lube Silicone Dielectric and Vacuum Grease",
+    "family": "lubricant",
+    "manufacturer": "Super Lube",
+    "product_url": "https://www.super-lube.com/product/super-lube-silicone-dielectric-and-vacuum-grease/",
+    "chemistry": "silicone grease",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "Super Lube silicone dielectric grease product page (read 2026-12-19)",
+    "specs": {},
+    "notes": "no numeric values printed on the page"
+   }
+  }
+ ]
+}

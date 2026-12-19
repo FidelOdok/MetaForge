@@ -897,7 +897,8 @@ grips, work surface heights and control panel reach depth, each read from
 the standard and cited to its clause or figure. Its population is US
 military users (the central 90 percent of males and of females), so
 `check_ergonomics` reports it as a mismatch for other users rather than
-applying it silently. Paywalled standards (ISO 7250, EN 894) are not
+applying it silently. The gateway loads it at start (`seed_ergonomic_limits`),
+adding only limits the library lacks by name. Paywalled standards (ISO 7250, EN 894) are not
 seeded; ANSUR II body measurements are measurements, not limits, and are
 not seeded either.
 
@@ -913,6 +914,76 @@ use for it (`elrs` for CRSF). `protocol_for_bus` in
 `twin_core/library/catalog.py` matches a bus to one, and `library.get_component`
 reports `interface_protocols` (each interface's protocol, or null) next to
 the entry, which itself is unchanged. A new install is seeded with 149 protocols from `twin_core/library/data/protocols/` (`protocol_seed.py`), each citing its specification; the seed adds only what is missing and never overwrites.
+
+**Stock, standards, software, tools and consumables.** Five more kinds share one
+schema-driven shape (`twin_core/library/reference_kinds.py`), so each is a
+row in one table rather than its own parser:
+
+- **stock**: a raw material form in a size you can buy (a 3 mm carbon fibre
+  plate, a 10 × 8 mm carbon tube, 1.75 mm filament). `family` is the form
+  (sheet, plate, tube, rod, bar, extrusion, angle, channel, filament, wire,
+  foam, film, other); sizes are specs in mm, g/m, g/m² or g, and at least
+  one of thickness, diameter, outer diameter, width or height is required.
+- **standard**: a standard or regulation, with its designation as
+  published, publisher, edition, status (current, superseded, withdrawn,
+  draft, proposed), jurisdiction, how it can be read (free, paid, members), a
+  public https page and clause-level entries `{id, title, summary}`, usable
+  as requirement templates. A summary is in our own words: a paid standard's
+  text is never copied.
+- **software**: software or firmware a design runs or is built with
+  (flight stacks, ESC and RC firmware, configurators, ground stations,
+  companion and autonomy stacks, simulators, mapping, Remote ID and UTM,
+  swarms, log analysis, open hardware designs and more; `family` is one of 26
+  categories). Its licence is a required SPDX identifier, because a GPL
+  flight stack and a BSD one are different design decisions; `NONE` (no
+  licence found, so all rights reserved) and `NOASSERTION` (custom,
+  proprietary or unclear) are SPDX's own words for the rest, with the wording
+  read kept in `licence_note`. `status` (active, maintained-slow, dormant,
+  archived, unverified) and `last_activity` record how alive it is;
+  `protocols` names the library protocols it speaks.
+- **tool**: a tool or fixture a build or test needs (crimp tools, thrust
+  stands, test equipment, debug probes, jigs), with `works_with` (contact
+  families, connector series, MPNs) and sourced limits (wire range in AWG or
+  mm², force, thrust, torque, current, voltage, power, accuracy, mass).
+- **consumable**: what an assembly uses up (solder, flux, adhesives,
+  thread lockers, conformal coatings, potting, thermal pads and pastes,
+  tapes, desiccant, labels, sealants, lubricants, cleaners), with chemistry,
+  package and sourced figures: temperature range (which may be negative),
+  cure and working time, viscosity, thermal conductivity, dielectric
+  strength, shear strength, breakaway torque and size.
+
+Every entry names its source; a spec may name its own, else it records the
+entry's, so no figure is unsourced. They are exported and imported with the
+rest of the library, searched by `library.search`, and served at
+`/v1/library/stock`, `/standards`, `/software`, `/tools` and `/consumables`
+with the
+`library.list_*`, `get_*`, `register_*` and `update_*` tools. A seed in
+`twin_core/library/data/reference/` (`reference_seed.py`) adds what the
+library lacks by kind and name and never overwrites. It holds 1,815 entries,
+each read from its maker's, publisher's, regulator's or repository's own page
+on the day recorded: 859 drone software projects from the MetaForge drone
+software survey (licence, last commit and activity read from each
+repository; 125 with no licence file and 40 with a custom or unclear one,
+recorded as such); 384 stock forms (carbon fibre tube, rod and plate
+from four makers, G10/FR4, 6061, 6082 and 7075 aluminium, stainless,
+brass and titanium, hardened shaft, PTFE and silicone wire by AWG, heat
+shrink and braided sleeving, PORON foam, polycarbonate and acrylic sheet,
+graphite sheet, and 1.75 mm filaments from four makers); 209 tools (crimpers by contact
+family from JST, Molex, TE, Engineer, IWISS and HOZAN, strippers, soldering
+and rework, debug probes, USB-UART adapters, chargers, bench supplies,
+meters, oscilloscopes, logic analysers, harness and hipot testers, thrust
+stands, calipers and torque drivers); 165 consumables from 21 makers
+(solder, flux, adhesives, thread lockers, conformal coatings, potting,
+thermal interface materials, tapes, desiccants, labels, sealants, lubricants,
+cleaners); and 198 standards and regulations (FAA
+Parts 107, 89 and the proposed 108, SORA 2.5, Canadian, Australian and
+Japanese drone rules, EMC, radio, product and battery safety, machinery and
+robot safety, IoT cyber security (EN 303 645, PSTI, the Cyber Resilience Act),
+RoHS, REACH and WEEE, IPC and drawing standards, quality systems, ASTM F3411 and F3548, EU 2019/945 and
+2019/947, UK class marks and CAP 722, IPC/WHMA-A-620F, DO-160G, MIL-STD-810H,
+ETSI EN 300 328 and EN 301 893, IEC 62133-2, ISO 21384-3 and others). Paid
+standards whose publishers forbid AI or text mining of their content (ASTM,
+IPC) carry catalogue facts only, with no clause summaries.
 
 **Material figures come only from the library.** The
 hard-coded material tables are gone (they held sixteen generic names with no

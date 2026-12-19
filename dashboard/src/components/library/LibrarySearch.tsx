@@ -14,6 +14,11 @@ const KIND_TEXT: Record<SearchKind, string> = {
   appearance: 'Appearance',
   ergonomic_limit: 'Ergonomic limit',
   protocol: 'Protocol',
+  stock: 'Stock',
+  standard: 'Standard',
+  software: 'Software',
+  tool: 'Tool',
+  consumable: 'Consumable',
 };
 
 /** The query a person typed, once they stop typing for a moment. */

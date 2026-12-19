@@ -139,6 +139,157 @@ PROTOCOL_OPENNESS = [
     "closed",
 ]
 
+#: FORGE-445: the four reference kinds and their families; kept equal to
+#: twin_core.library.reference_kinds by tests/unit/test_library_reference_kinds.py.
+REFERENCE_FAMILIES: dict[str, list[str]] = {
+    "stock": [
+        "sheet",
+        "plate",
+        "tube",
+        "rod",
+        "bar",
+        "extrusion",
+        "angle",
+        "channel",
+        "filament",
+        "wire",
+        "foam",
+        "film",
+        "other",
+    ],
+    "standard": [
+        "regulation",
+        "aviation",
+        "radio",
+        "safety",
+        "electrical",
+        "mechanical",
+        "environmental",
+        "quality",
+        "manufacturing",
+        "drawing",
+        "software",
+        "other",
+    ],
+    "software": [
+        "flight_stack",
+        "esc_firmware",
+        "rc_firmware",
+        "video_firmware",
+        "gnss_firmware",
+        "rtos",
+        "bootloader",
+        "configurator",
+        "ground_station",
+        "companion",
+        "protocol_library",
+        "driver",
+        "simulator",
+        "design_tool",
+        "payload",
+        "mapping",
+        "airspace",
+        "fleet_cloud",
+        "swarm",
+        "log_analysis",
+        "test_bench",
+        "security",
+        "education",
+        "dataset",
+        "open_hardware",
+        "other",
+    ],
+    "consumable": [
+        "solder",
+        "flux",
+        "adhesive",
+        "threadlocker",
+        "conformal_coating",
+        "potting",
+        "thermal_interface",
+        "tape",
+        "desiccant",
+        "label",
+        "sealant",
+        "lubricant",
+        "cleaner",
+        "other",
+    ],
+    "tool": [
+        "crimp_tool",
+        "wire_stripper",
+        "soldering",
+        "heat_gun",
+        "test_equipment",
+        "measurement",
+        "thrust_stand",
+        "programmer_debugger",
+        "jig_fixture",
+        "power_supply",
+        "other",
+    ],
+}
+#: Each reference kind's family field, plural and what to give when registering one.
+_REFERENCE: dict[str, tuple[str, str, str]] = {
+    "stock": (
+        "form",
+        "stock",
+        "Add a raw material form you can buy in a stated size: name (identifier, e.g. "
+        "cf_plate_3mm_toray_t700), title, form, material (the library material or its "
+        "description), manufacturer, supplier, mpn, product_url and specs, each "
+        "{value, unit} in its one unit: thickness_mm, width_mm, length_mm, height_mm, "
+        "diameter_mm, outer_diameter_mm, inner_diameter_mm, wall_mm (mm), "
+        "linear_mass_g_per_m (g/m), areal_mass_g_per_m2 (g/m2), mass_g (g); at least one "
+        "of thickness, diameter, outer diameter, width or height.",
+    ),
+    "standard": (
+        "domain",
+        "standards",
+        "Add a standard or regulation: name (identifier, e.g. astm_f3411_22a), title, "
+        "domain, designation (as published, e.g. ASTM F3411-22a), publisher, edition, "
+        "status (current, superseded, withdrawn, draft, proposed), jurisdiction, access "
+        "(free, paid, members), url (a public https page for it) and clauses [{id, title, "
+        "summary}]. A summary is in your own words: never copy a paid standard's text.",
+    ),
+    "software": (
+        "category",
+        "software",
+        "Add software or firmware a design runs: name (identifier, e.g. px4_autopilot), "
+        "title, category, maintainer, licence (an SPDX identifier read from the "
+        "repository, e.g. BSD-3-Clause, GPL-3.0-only; NONE when there is none, NOASSERTION "
+        "when it is custom or unclear), licence_note (the licence as read), summary, "
+        "repository_url, homepage, status (active, maintained-slow, dormant, archived, "
+        "unverified), last_activity and release_date (YYYY, YYYY-MM or YYYY-MM-DD), "
+        "latest_release, languages, supported_hardware and protocols (library protocol "
+        "names it speaks, e.g. mavlink-2, crsf-receiver-to-fc-rc-link).",
+    ),
+    "consumable": (
+        "family",
+        "consumables",
+        "Add a consumable an assembly uses up: name (identifier, e.g. kester_sac305_0p8mm), "
+        "title, family (solder, flux, adhesive, threadlocker, conformal_coating, potting, "
+        "thermal_interface, tape, desiccant, label, sealant, lubricant, cleaner, other), "
+        "manufacturer, mpn, chemistry (e.g. SAC305, acrylic, silicone), package (e.g. 50 g "
+        "syringe), product_url, datasheet_url and specs, each {value, unit}: temp_min_c, "
+        "temp_max_c, melting_point_c (C, may be negative), cure_time_min, working_time_min "
+        "(min), viscosity_cps (cP), thermal_conductivity_w_mk (W/m.K), "
+        "dielectric_strength_kv_mm (kV/mm), shear_strength_mpa (MPa), breakaway_torque_nm "
+        "(N.m), thickness_mm, width_mm, diameter_mm (mm), length_m (m), volume_ml (ml), "
+        "mass_g (g).",
+    ),
+    "tool": (
+        "category",
+        "tools",
+        "Add a tool or fixture a build or test needs: name (identifier, e.g. "
+        "engineer_pa09), title, category, manufacturer, mpn, product_url, works_with "
+        "(contact families or MPNs, connectors, wire types it suits) and specs, each "
+        "{value, unit}: wire_min_awg (the lower AWG number, thickest wire), wire_max_awg "
+        "(AWG), wire_min_mm2, wire_max_mm2 "
+        "(mm2), max_force_n (N), max_thrust_n (N), max_torque_nm (N.m), max_current_a (A), "
+        "max_voltage_v (V), max_power_w (W), accuracy_pct (%), mass_g (g).",
+    ),
+}
+
 #: FORGE-450: an organisation's roles, statuses and regions; kept equal to
 #: twin_core.library.organisations by tests/unit/test_library_organisations.py.
 ORG_ROLES = ["manufacturer", "distributor", "fabricator", "test_lab"]
@@ -154,6 +305,11 @@ SEARCH_KINDS = [
     "appearance",
     "ergonomic_limit",
     "protocol",
+    "stock",
+    "standard",
+    "software",
+    "tool",
+    "consumable",
 ]
 _ERGONOMIC = (
     "limit_kind is the feature it bounds, each in one unit: grip_diameter, grip_width, "
@@ -214,7 +370,10 @@ _SPECS = (
     "accel_noise_density_ug_rthz (ug/rtHz), accel_range_g (g), output_data_rate_max_hz, "
     "update_rate_hz (Hz), gnss_cep_m (m), time_to_first_fix_cold_s, "
     "time_to_first_fix_hot_s (s), latency_ms (ms), throughput_mbps (Mbit/s), "
-    "transmit_power_mw (mW), range_km (km), range_accuracy_mm (mm). "
+    "transmit_power_mw (mW), range_km (km), range_accuracy_mm (mm); connectors, contacts "
+    "and wire: rated_current_a (A), rated_voltage_v (V), contact_resistance_mohm (mohm), "
+    "pin_count (count), mating_cycles (cycles), wire_min_awg and wire_max_awg (AWG; min is "
+    "the lower number, the thickest wire), conductor_strands (count). "
     "A module, battery or electronic part is length_mm x width_mm x height_mm: its height "
     "is height_mm, never thickness_mm (that is for plates and washers). "
     "A size worked out rather than read (from a photo, a similar part or a package's "
@@ -291,6 +450,11 @@ def catalog_tool_ids() -> set[str]:
         ("ergonomic_limit", "ergonomic_limits"),
         ("protocol", "protocols"),
         ("organisation", "organisations"),
+        ("stock", "stock"),
+        ("standard", "standards"),
+        ("software", "software"),
+        ("tool", "tools"),
+        ("consumable", "consumables"),
     ):
         ids |= {
             f"library.list_{plural}",
@@ -437,6 +601,7 @@ def register_catalog_tools(register: Register, service: CatalogService) -> None:
         ("ergonomic_limit", "ergonomic_limits", ERGONOMIC_KINDS),
         ("protocol", "protocols", PROTOCOL_LAYERS),
         ("organisation", "organisations", ORG_ROLES),
+        *((k, _REFERENCE[k][1], REFERENCE_FAMILIES[k]) for k in _REFERENCE),
     ):
 
         async def list_(args: dict[str, Any], kind: str = kind) -> dict[str, Any]:
@@ -474,6 +639,7 @@ def register_catalog_tools(register: Register, service: CatalogService) -> None:
                 f"{'(the feature kind) ' if kind == 'ergonomic_limit' else ''}"
                 f"{'(the layer) ' if kind == 'protocol' else ''}"
                 f"{'(the role) ' if kind == 'organisation' else ''}"
+                f"{f'(the {_REFERENCE[kind][0]}) ' if kind in _REFERENCE else ''}"
                 f"narrows the list. Read this before choosing a {kind} so the choice rests "
                 "on recorded figures."
             ),
@@ -521,6 +687,26 @@ def register_catalog_tools(register: Register, service: CatalogService) -> None:
                 "notes": {"type": "string"},
             }
             required = ["name", "limit_kind", "population", "source_kind"]
+        elif kind in _REFERENCE:
+            family_key = _REFERENCE[kind][0]
+            register_desc = (
+                _REFERENCE[kind][2]
+                + " Give the entry's source (source_kind, source_ref: the page or document "
+                "and the day read); a spec may name its own source, else it records the "
+                "entry's. Held for the person's approval when the project's approval policy "
+                "holds writes."
+            )
+            register_props = {
+                "name": {"type": "string"},
+                "title": {"type": "string"},
+                family_key: {"type": "string", "enum": families},
+                "source_kind": {"type": "string"},
+                "source_ref": {"type": "string"},
+                "specs": {"type": "object"},
+                "clauses": {"type": "array", "items": {"type": "object"}},
+                "notes": {"type": "string"},
+            }
+            required = ["name", "title", family_key, "source_kind"]
         elif kind == "protocol":
             register_desc = (
                 "Add a wire or message protocol: name (lower-case identifier, e.g. mavlink2, "
@@ -832,6 +1018,20 @@ def register_catalog_tools(register: Register, service: CatalogService) -> None:
                     "source_kind, source_ref or notes.",
                     "protocol": "title, layer, carries, transport, spec_owner, spec_url, "
                     "openness, used_by, aliases (replaced), versions or notes.",
+                    "stock": "title, form, material, manufacturer, supplier, mpn, "
+                    "product_url, specs (merged by name), source_kind, source_ref or notes.",
+                    "standard": "title, domain, designation, publisher, edition, status, "
+                    "jurisdiction, access, url, clauses (replaced), source_kind, source_ref "
+                    "or notes.",
+                    "software": "title, category, maintainer, licence, licence_note, summary, "
+                    "repository_url, homepage, status, last_activity, latest_release, "
+                    "release_date, languages, supported_hardware, protocols (lists replaced), "
+                    "source_kind, source_ref or notes.",
+                    "consumable": "title, family, manufacturer, mpn, chemistry, package, "
+                    "product_url, datasheet_url, specs (merged by name), source_kind, "
+                    "source_ref or notes.",
+                    "tool": "title, category, manufacturer, mpn, product_url, works_with "
+                    "(replaced), specs (merged by name), source_kind, source_ref or notes.",
                     "organisation": "title, roles, aliases (replaced), status and "
                     "status_reason, country, regions, website, quote_url, certifications, "
                     "contacts, lifecycle_policy, connector or notes.",

@@ -108,6 +108,7 @@ a source like every spec:
 | IMUs | `gyro_noise_density_mdps_rthz`, `gyro_range_dps`, `accel_noise_density_ug_rthz`, `accel_range_g`, `output_data_rate_max_hz` |
 | GNSS receivers | `gnss_cep_m`, `update_rate_hz`, `time_to_first_fix_cold_s`, `time_to_first_fix_hot_s` |
 | Links, rangefinders, lidar | `latency_ms`, `throughput_mbps`, `transmit_power_mw`, `range_km`, `range_accuracy_mm` |
+| Connectors, contacts, wire | `rated_current_a`, `rated_voltage_v`, `contact_resistance_mohm`, `pin_count`, `mating_cycles`, `wire_min_awg` and `wire_max_awg` (the lower AWG number, the thickest wire, is the minimum), `conductor_strands` |
 
 **Performance tables.** A component's `performance` is a list of tables, each as its source
 printed it:

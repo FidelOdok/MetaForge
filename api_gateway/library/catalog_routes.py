@@ -163,6 +163,11 @@ _PUBLISHABLE = {
     "ergonomic-limits": "ergonomic_limit",
     "protocols": "protocol",
     "organisations": "organisation",
+    "stock": "stock",
+    "standards": "standard",
+    "software": "software",
+    "tools": "tool",
+    "consumables": "consumable",
 }
 
 
@@ -398,6 +403,113 @@ async def update_protocol(ref: str, body: UpdateEntryRequest, request: Request) 
     return _update("protocol", ref, body, request)
 
 
+@router.get("/stock")
+async def list_stock(family: str | None = None, *, request: Request) -> dict[str, Any]:
+    """Raw material forms in buyable sizes; family is the form (sheet, tube, ...)."""
+    return _list("stock", family, request)
+
+
+@router.get("/stock/{ref}")
+async def get_stock(ref: str, request: Request) -> dict[str, Any]:
+    return _get("stock", ref, request)
+
+
+@router.post("/stock", status_code=201)
+async def register_stock(body: dict[str, Any], request: Request) -> dict[str, Any]:
+    return _register("stock", body, request)
+
+
+@router.patch("/stock/{ref}")
+async def update_stock(ref: str, body: UpdateEntryRequest, request: Request) -> dict[str, Any]:
+    return _update("stock", ref, body, request)
+
+
+@router.get("/standards")
+async def list_standards(family: str | None = None, *, request: Request) -> dict[str, Any]:
+    """Standards and regulations with clause summaries; family is the domain."""
+    return _list("standard", family, request)
+
+
+@router.get("/standards/{ref}")
+async def get_standard(ref: str, request: Request) -> dict[str, Any]:
+    return _get("standard", ref, request)
+
+
+@router.post("/standards", status_code=201)
+async def register_standard(body: dict[str, Any], request: Request) -> dict[str, Any]:
+    return _register("standard", body, request)
+
+
+@router.patch("/standards/{ref}")
+async def update_standard(ref: str, body: UpdateEntryRequest, request: Request) -> dict[str, Any]:
+    return _update("standard", ref, body, request)
+
+
+@router.get("/software")
+async def list_software_packages(family: str | None = None, *, request: Request) -> dict[str, Any]:
+    """Software and firmware with its SPDX licence; family is the category."""
+    return _list("software", family, request)
+
+
+@router.get("/software/{ref}")
+async def get_software_package(ref: str, request: Request) -> dict[str, Any]:
+    return _get("software", ref, request)
+
+
+@router.post("/software", status_code=201)
+async def register_software_package(body: dict[str, Any], request: Request) -> dict[str, Any]:
+    return _register("software", body, request)
+
+
+@router.patch("/software/{ref}")
+async def update_software_package(
+    ref: str, body: UpdateEntryRequest, request: Request
+) -> dict[str, Any]:
+    return _update("software", ref, body, request)
+
+
+@router.get("/tools")
+async def list_tools(family: str | None = None, *, request: Request) -> dict[str, Any]:
+    """Tools and fixtures with what they work with; family is the category."""
+    return _list("tool", family, request)
+
+
+@router.get("/tools/{ref}")
+async def get_tool(ref: str, request: Request) -> dict[str, Any]:
+    return _get("tool", ref, request)
+
+
+@router.post("/tools", status_code=201)
+async def register_tool(body: dict[str, Any], request: Request) -> dict[str, Any]:
+    return _register("tool", body, request)
+
+
+@router.patch("/tools/{ref}")
+async def update_tool(ref: str, body: UpdateEntryRequest, request: Request) -> dict[str, Any]:
+    return _update("tool", ref, body, request)
+
+
+@router.get("/consumables")
+async def list_consumables(family: str | None = None, *, request: Request) -> dict[str, Any]:
+    """What an assembly uses up: solder, flux, adhesives, coatings, tapes; family filters."""
+    return _list("consumable", family, request)
+
+
+@router.get("/consumables/{ref}")
+async def get_consumable(ref: str, request: Request) -> dict[str, Any]:
+    return _get("consumable", ref, request)
+
+
+@router.post("/consumables", status_code=201)
+async def register_consumable(body: dict[str, Any], request: Request) -> dict[str, Any]:
+    return _register("consumable", body, request)
+
+
+@router.patch("/consumables/{ref}")
+async def update_consumable(ref: str, body: UpdateEntryRequest, request: Request) -> dict[str, Any]:
+    return _update("consumable", ref, body, request)
+
+
 # -- the whole library as one file (2026-11-12) ------------------------------------------
 
 
@@ -415,7 +527,9 @@ async def search_library(
 
     Searches components (name, MPN, title, maker and its aliases, suppliers, SKUs),
     organisations, materials, processes, machines (and their operators), appearances,
-    ergonomic limits and protocols (name, aliases, what they carry, who uses them).
+    ergonomic limits, protocols (name, aliases, what they carry, who uses them), stock,
+    standards (designation, clauses), software (licence, supported hardware), tools and
+    consumables.
     ``kind`` (repeatable) narrows the kinds; ``role``, ``region`` and ``status`` filter
     organisations and the components and machines linked to one. Each
     result names the fields that matched; a component made or sold only by a blocked

@@ -36,6 +36,11 @@ SEARCH_KINDS: tuple[str, ...] = (
     "appearance",
     "ergonomic_limit",
     "protocol",
+    "stock",
+    "standard",
+    "software",
+    "tool",
+    "consumable",
 )
 MAX_LIMIT = 200
 
@@ -270,6 +275,22 @@ def _match(
             ("notes", _W_TEXT, entry.notes),
         ]
         detail = {"layer": entry.layer, "openness": entry.openness, "aliases": entry.aliases}
+    elif kind in ("stock", "standard", "software", "tool", "consumable"):
+        from twin_core.library.reference_kinds import KIND_SCHEMAS, reference_search_fields
+
+        if filtering:
+            return None
+        fields = [
+            ("name", _W_ID, entry.name),
+            ("title", _W_TITLE, entry.title),
+            *(
+                (label, _W_ID if ident else _W_TEXT, text)
+                for label, ident, text in reference_search_fields(entry)
+            ),
+            ("family", _W_TEXT, entry.family.replace("_", " ")),
+            ("notes", _W_TEXT, entry.notes),
+        ]
+        detail = {KIND_SCHEMAS[kind].family_key: entry.family}
     else:
         if filtering:
             return None
