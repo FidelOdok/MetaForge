@@ -221,7 +221,8 @@ export type SearchKind =
   | 'stock'
   | 'standard'
   | 'software'
-  | 'tool';
+  | 'tool'
+  | 'consumable';
 
 /** One library search result; ``matched`` names the fields that matched. */
 export interface SearchHit {
@@ -294,7 +295,7 @@ export async function listMachines(): Promise<LibraryMachine[]> {
 }
 
 /** FORGE-445: the four reference kinds, one shape. */
-export type ReferenceKind = 'stock' | 'standard' | 'software' | 'tool';
+export type ReferenceKind = 'stock' | 'standard' | 'software' | 'tool' | 'consumable';
 
 export interface LibraryReference {
   /** FORGE-876: from the shared library (true) or the caller's own (false). */
@@ -303,7 +304,7 @@ export interface LibraryReference {
   name: string;
   title: string;
   kind: ReferenceKind;
-  /** The form (stock), domain (standard) or category (software, tool). */
+  /** The form (stock), domain (standard), category (software, tool) or family (consumable). */
   family: string;
   /** Text, link and list fields: licence, designation, works_with, ... */
   fields: Record<string, string | string[]>;
@@ -320,6 +321,7 @@ const REFERENCE_PATH: Record<ReferenceKind, string> = {
   standard: 'standards',
   software: 'software',
   tool: 'tools',
+  consumable: 'consumables',
 };
 
 export async function listReference(kind: ReferenceKind): Promise<LibraryReference[]> {

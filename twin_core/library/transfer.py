@@ -1,10 +1,10 @@
 """The whole library as one file, and back (2026-11-12).
 
 The catalog (processes, materials, components, appearances, ergonomic limits, protocols,
-stock, standards, software and tools) and the machine library live in one SQLite file on
-the gateway's machine. ``export_library`` writes every current entry, and, when asked,
-each entry's version history, as one JSON document; ``import_library`` loads such a
-document into another library.
+stock, standards, software, tools and consumables) and the machine library live in one
+SQLite file on the gateway's machine. ``export_library`` writes every current entry, and,
+when asked, each entry's version history, as one JSON document; ``import_library`` loads
+such a document into another library.
 
 An import only adds. An entry whose name is already there (the same kind and name for a
 catalog entry, the same kind, make and model for a machine model, the same name for a
@@ -42,6 +42,7 @@ KINDS = (
     "standard",
     "software",
     "tool",
+    "consumable",
 )
 #: Fields an entry's register call sets itself, dropped before an import registers it.
 _OWN = ("id", "version", "updated_at", "kind")

@@ -224,6 +224,8 @@ READ_ONLY: frozenset[str] = frozenset(
         "library.get_software",
         "library.list_tools",
         "library.get_tool",
+        "library.list_consumables",
+        "library.get_consumable",
         # FORGE-936: values worked out from a part's printed figures; a read.
         "library.derived_properties",
         # FORGE-895: one search across every library kind.
@@ -568,6 +570,8 @@ ADDITIVE: frozenset[str] = frozenset(
         "library.update_software",
         "library.register_tool",
         "library.update_tool",
+        "library.register_consumable",
+        "library.update_consumable",
         "library.register_organisation",
         "library.update_organisation",
         # FORGE-899: a distributor part registered in the library. Held.

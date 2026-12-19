@@ -167,6 +167,7 @@ _PUBLISHABLE = {
     "standards": "standard",
     "software": "software",
     "tools": "tool",
+    "consumables": "consumable",
 }
 
 
@@ -488,6 +489,27 @@ async def update_tool(ref: str, body: UpdateEntryRequest, request: Request) -> d
     return _update("tool", ref, body, request)
 
 
+@router.get("/consumables")
+async def list_consumables(family: str | None = None, *, request: Request) -> dict[str, Any]:
+    """What an assembly uses up: solder, flux, adhesives, coatings, tapes; family filters."""
+    return _list("consumable", family, request)
+
+
+@router.get("/consumables/{ref}")
+async def get_consumable(ref: str, request: Request) -> dict[str, Any]:
+    return _get("consumable", ref, request)
+
+
+@router.post("/consumables", status_code=201)
+async def register_consumable(body: dict[str, Any], request: Request) -> dict[str, Any]:
+    return _register("consumable", body, request)
+
+
+@router.patch("/consumables/{ref}")
+async def update_consumable(ref: str, body: UpdateEntryRequest, request: Request) -> dict[str, Any]:
+    return _update("consumable", ref, body, request)
+
+
 # -- the whole library as one file (2026-11-12) ------------------------------------------
 
 
@@ -506,7 +528,8 @@ async def search_library(
     Searches components (name, MPN, title, maker and its aliases, suppliers, SKUs),
     organisations, materials, processes, machines (and their operators), appearances,
     ergonomic limits, protocols (name, aliases, what they carry, who uses them), stock,
-    standards (designation, clauses), software (licence, supported hardware) and tools.
+    standards (designation, clauses), software (licence, supported hardware), tools and
+    consumables.
     ``kind`` (repeatable) narrows the kinds; ``role``, ``region`` and ``status`` filter
     organisations and the components and machines linked to one. Each
     result names the fields that matched; a component made or sold only by a blocked

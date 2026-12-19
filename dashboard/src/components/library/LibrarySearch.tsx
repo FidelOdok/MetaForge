@@ -18,6 +18,7 @@ const KIND_TEXT: Record<SearchKind, string> = {
   standard: 'Standard',
   software: 'Software',
   tool: 'Tool',
+  consumable: 'Consumable',
 };
 
 /** The query a person typed, once they stop typing for a moment. */

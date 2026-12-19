@@ -9,6 +9,7 @@ export const REFERENCE_FAMILY: Record<ReferenceKind, string> = {
   standard: 'Domain',
   software: 'Category',
   tool: 'Category',
+  consumable: 'Family',
 };
 
 /** Fields shown first, in this order; the rest follow alphabetically. */
@@ -31,10 +32,11 @@ const FIRST: Record<ReferenceKind, string[]> = {
     'languages',
   ],
   tool: ['manufacturer', 'mpn', 'works_with', 'product_url'],
+  consumable: ['manufacturer', 'mpn', 'chemistry', 'package', 'datasheet_url', 'product_url'],
 };
 
 /** A spec's unit-bearing key without its unit suffix: thickness_mm -> thickness. */
-const UNIT_SUFFIX = /_(mm|g|g_per_m|g_per_m2|n|nm|a|v|w|pct|awg|mm2)$/;
+const UNIT_SUFFIX = /_(mm|g|g_per_m|g_per_m2|n|nm|a|v|w|pct|awg|mm2|c|min|cps|w_mk|kv_mm|mpa|m|ml)$/;
 
 function words(text: string): string {
   const out = text.replace(/_/g, ' ');

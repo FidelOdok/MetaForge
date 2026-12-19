@@ -139,6 +139,7 @@ class RemoteMachineLibrary:
             "standard": "standards",
             "software": "software",
             "tool": "tools",
+            "consumable": "consumables",
         }[kind]
 
     async def search(self, arguments: dict[str, Any]) -> dict[str, Any]:
@@ -280,6 +281,7 @@ _CATALOG_PATHS = {
     "standard": "standards",
     "software": "software",
     "tool": "tools",
+    "consumable": "consumables",
 }
 
 

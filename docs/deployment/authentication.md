@@ -195,7 +195,7 @@ checked, including ones nested under a project path, so
 a 503, never a pass.
 
 **The library.** Processes, materials, components, appearances, ergonomic
-limits, protocols, stock, standards, software, tools and machines come in two layers on a shared gateway:
+limits, protocols, stock, standards, software, tools, consumables and machines come in two layers on a shared gateway:
 
 - **shared** entries, curated for every account: readable by all, changed by
   none of them;
@@ -230,7 +230,7 @@ unscoped caller. The operator can also **publish** an account's entry for
 everyone: `POST /v1/library/{kind}/{entry_id}/publish` with the service
 credential and no forwarded view (`kind`: `processes`, `materials`,
 `components`, `appearances`, `ergonomic-limits`, `protocols`, `stock`, `standards`,
-`software`, `tools`, `organisations`). The entry
+`software`, `tools`, `consumables`, `organisations`). The entry
 keeps its id, so the account's projects still point at it; it becomes shared
 and the account can no longer change it. It is refused (409) when the shared
 library already has that kind and name, and refused (403) to any account,

@@ -54,7 +54,8 @@ type Tab =
   | 'stock'
   | 'standards'
   | 'software'
-  | 'tools';
+  | 'tools'
+  | 'consumables';
 const TABS: Array<[Tab, string]> = [
   ['components', 'Components'],
   ['organisations', 'Organisations'],
@@ -62,11 +63,18 @@ const TABS: Array<[Tab, string]> = [
   ['stock', 'Stock'],
   ['machines', 'Machines'],
   ['tools', 'Tools'],
+  ['consumables', 'Consumables'],
   ['software', 'Software'],
   ['standards', 'Standards'],
 ];
 /** FORGE-445: the reference kind each of these tabs shows. */
-const REFERENCE_TABS = { stock: 'stock', standards: 'standard', software: 'software', tools: 'tool' } as const;
+const REFERENCE_TABS = {
+  stock: 'stock',
+  standards: 'standard',
+  software: 'software',
+  tools: 'tool',
+  consumables: 'consumable',
+} as const;
 type ReferenceTabName = keyof typeof REFERENCE_TABS;
 const isReferenceTab = (t: Tab): t is ReferenceTabName => t in REFERENCE_TABS;
 
@@ -607,7 +615,17 @@ export function LibraryPage() {
   const standards = useQuery({ queryKey: ['library', 'standards'], queryFn: () => listReference('standard') });
   const software = useQuery({ queryKey: ['library', 'software'], queryFn: () => listReference('software') });
   const tools = useQuery({ queryKey: ['library', 'tools'], queryFn: () => listReference('tool') });
-  const reference = { stock: stock.data, standards: standards.data, software: software.data, tools: tools.data };
+  const consumables = useQuery({
+    queryKey: ['library', 'consumables'],
+    queryFn: () => listReference('consumable'),
+  });
+  const reference = {
+    stock: stock.data,
+    standards: standards.data,
+    software: software.data,
+    tools: tools.data,
+    consumables: consumables.data,
+  };
   const [owner, setOwner] = useState<OwnerFilter>('all');
   const layered = isLayered(components.data, materials.data, machines.data, organisations.data);
   const orgById = useMemo(
@@ -633,7 +651,9 @@ export function LibraryPage() {
                     ? 'software'
                     : hit.kind === 'tool'
                       ? 'tools'
-                      : null;
+                      : hit.kind === 'consumable'
+                        ? 'consumables'
+                        : null;
     if (!target) return;
     setTab(target);
     // A hit outside the current Shared / Yours filter would not be found.
@@ -693,6 +713,7 @@ export function LibraryPage() {
     standards: standards.data && mine(standards.data).length,
     software: software.data && mine(software.data).length,
     tools: tools.data && mine(tools.data).length,
+    consumables: consumables.data && mine(consumables.data).length,
   };
   const here: Array<{ shared?: boolean }> =
     {

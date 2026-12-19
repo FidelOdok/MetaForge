@@ -199,6 +199,22 @@ REFERENCE_FAMILIES: dict[str, list[str]] = {
         "open_hardware",
         "other",
     ],
+    "consumable": [
+        "solder",
+        "flux",
+        "adhesive",
+        "threadlocker",
+        "conformal_coating",
+        "potting",
+        "thermal_interface",
+        "tape",
+        "desiccant",
+        "label",
+        "sealant",
+        "lubricant",
+        "cleaner",
+        "other",
+    ],
     "tool": [
         "crimp_tool",
         "wire_stripper",
@@ -247,6 +263,20 @@ _REFERENCE: dict[str, tuple[str, str, str]] = {
         "latest_release, languages, supported_hardware and protocols (library protocol "
         "names it speaks, e.g. mavlink-2, crsf-receiver-to-fc-rc-link).",
     ),
+    "consumable": (
+        "family",
+        "consumables",
+        "Add a consumable an assembly uses up: name (identifier, e.g. kester_sac305_0p8mm), "
+        "title, family (solder, flux, adhesive, threadlocker, conformal_coating, potting, "
+        "thermal_interface, tape, desiccant, label, sealant, lubricant, cleaner, other), "
+        "manufacturer, mpn, chemistry (e.g. SAC305, acrylic, silicone), package (e.g. 50 g "
+        "syringe), product_url, datasheet_url and specs, each {value, unit}: temp_min_c, "
+        "temp_max_c, melting_point_c (C, may be negative), cure_time_min, working_time_min "
+        "(min), viscosity_cps (cP), thermal_conductivity_w_mk (W/m.K), "
+        "dielectric_strength_kv_mm (kV/mm), shear_strength_mpa (MPa), breakaway_torque_nm "
+        "(N.m), thickness_mm, width_mm, diameter_mm (mm), length_m (m), volume_ml (ml), "
+        "mass_g (g).",
+    ),
     "tool": (
         "category",
         "tools",
@@ -279,6 +309,7 @@ SEARCH_KINDS = [
     "standard",
     "software",
     "tool",
+    "consumable",
 ]
 _ERGONOMIC = (
     "limit_kind is the feature it bounds, each in one unit: grip_diameter, grip_width, "
@@ -420,6 +451,7 @@ def catalog_tool_ids() -> set[str]:
         ("standard", "standards"),
         ("software", "software"),
         ("tool", "tools"),
+        ("consumable", "consumables"),
     ):
         ids |= {
             f"library.list_{plural}",
@@ -992,6 +1024,9 @@ def register_catalog_tools(register: Register, service: CatalogService) -> None:
                     "repository_url, homepage, status, last_activity, latest_release, "
                     "release_date, languages, supported_hardware, protocols (lists replaced), "
                     "source_kind, source_ref or notes.",
+                    "consumable": "title, family, manufacturer, mpn, chemistry, package, "
+                    "product_url, datasheet_url, specs (merged by name), source_kind, "
+                    "source_ref or notes.",
                     "tool": "title, category, manufacturer, mpn, product_url, works_with "
                     "(replaced), specs (merged by name), source_kind, source_ref or notes.",
                     "organisation": "title, roles, aliases (replaced), status and "

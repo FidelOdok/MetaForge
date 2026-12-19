@@ -1,6 +1,6 @@
-"""Four reference kinds described by one schema table: stock, standards, software, tools.
+"""Reference kinds described by one schema table: stock, standards, software, tools, consumables.
 
-The older catalog kinds each have their own dataclass and parser. These four share one
+The older catalog kinds each have their own dataclass and parser. These share one
 shape, so one :class:`ReferenceEntry` and one :func:`parse_reference` serve them all, driven
 by :data:`KIND_SCHEMAS`:
 
@@ -16,9 +16,14 @@ by :data:`KIND_SCHEMAS`:
   proprietary or unclear) are SPDX's own words for the rest, with the wording read in
   ``licence_note``.
 - **tool**: a tool or fixture a build or test needs: a crimp tool, a thrust stand, a
-  continuity tester, a jig, with what it works with and its sourced limits.
-  A wire range is two AWG numbers as the maker prints them: ``wire_min_awg`` is the
-  lower number (the thickest wire), ``wire_max_awg`` the higher (the thinnest).
+  continuity tester, a jig, with what it works with and its sourced limits. A wire range
+  is two AWG numbers as the maker prints them: ``wire_min_awg`` is the lower number (the
+  thickest wire), ``wire_max_awg`` the higher (the thinnest).
+- **consumable**: what an assembly uses up: solder, flux, adhesives, thread lockers,
+  conformal coatings, potting, thermal pads and pastes, tapes, desiccant, labels,
+  sealants, lubricants and cleaners, with chemistry, package and sourced figures
+  (temperature range, cure and working time, viscosity, thermal conductivity, dielectric
+  strength, strength, size). Temperatures may be negative.
 
 Every entry names its source (``source_kind``, ``source_ref``), the same vocabulary as the
 rest of the catalog. A number is a spec in a closed, per-kind table with one unit; each spec
@@ -78,6 +83,8 @@ class KindSchema:
     specs: dict[str, str] = field(default_factory=dict)
     #: Specs that may be zero (a 0 AWG wire).
     zero_ok: frozenset[str] = frozenset()
+    #: Specs that may be negative or zero (a temperature).
+    signed: frozenset[str] = frozenset()
     #: At least one of these specs is required.
     need_one_spec: tuple[str, ...] = ()
     #: Fields searched as identifiers (a designation, an MPN).
@@ -211,6 +218,49 @@ KIND_SCHEMAS: dict[str, KindSchema] = {
         lists={"languages": False, "supported_hardware": False, "protocols": True},
         choices={"status": (SOFTWARE_STATUSES, False)},
         dates={"release_date": False, "last_activity": False},
+    ),
+    "consumable": KindSchema(
+        prefix="cs",
+        plural="consumables",
+        family_key="family",
+        families=(
+            "solder",
+            "flux",
+            "adhesive",
+            "threadlocker",
+            "conformal_coating",
+            "potting",
+            "thermal_interface",
+            "tape",
+            "desiccant",
+            "label",
+            "sealant",
+            "lubricant",
+            "cleaner",
+            "other",
+        ),
+        text={"manufacturer": True, "mpn": False, "chemistry": False, "package": False},
+        urls={"product_url": False, "datasheet_url": False},
+        specs={
+            "temp_min_c": "C",
+            "temp_max_c": "C",
+            "melting_point_c": "C",
+            "cure_time_min": "min",
+            "working_time_min": "min",
+            "viscosity_cps": "cP",
+            "thermal_conductivity_w_mk": "W/m.K",
+            "dielectric_strength_kv_mm": "kV/mm",
+            "shear_strength_mpa": "MPa",
+            "breakaway_torque_nm": "N.m",
+            "thickness_mm": "mm",
+            "width_mm": "mm",
+            "length_m": "m",
+            "diameter_mm": "mm",
+            "volume_ml": "ml",
+            "mass_g": "g",
+        },
+        signed=frozenset({"temp_min_c", "temp_max_c", "melting_point_c"}),
+        ids=("mpn",),
     ),
     "tool": KindSchema(
         prefix="tl",
@@ -360,12 +410,9 @@ def _specs(
         if not isinstance(item, dict):
             item = {"value": item}
         value = item.get("value")
-        if (
-            not isinstance(value, int | float)
-            or isinstance(value, bool)
-            or value < 0
-            or (value == 0 and key not in schema.zero_ok)
-        ):
+        if not isinstance(value, int | float) or isinstance(value, bool):
+            raise CatalogError(f"spec {key} must be a number")
+        if key not in schema.signed and (value < 0 or (value == 0 and key not in schema.zero_ok)):
             raise CatalogError(f"spec {key} must be a positive number")
         given = str(item.get("unit") or unit).strip()
         if given != unit:

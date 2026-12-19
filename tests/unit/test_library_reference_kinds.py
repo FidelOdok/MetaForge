@@ -82,7 +82,23 @@ CRIMPER: dict[str, Any] = {
     "specs": {"wire_min_awg": 32, "wire_max_awg": 22},
     **SOURCE,
 }
-ALL = {"stock": TUBE, "standard": F3411, "software": PX4, "tool": CRIMPER}
+LOCTITE: dict[str, Any] = {
+    "name": "loctite_243",
+    "title": "Loctite 243 medium-strength thread locker",
+    "family": "threadlocker",
+    "manufacturer": "Henkel",
+    "mpn": "243",
+    "chemistry": "anaerobic methacrylate",
+    "specs": {"temp_min_c": -55, "temp_max_c": 180, "breakaway_torque_nm": 26},
+    **SOURCE,
+}
+ALL = {
+    "stock": TUBE,
+    "standard": F3411,
+    "software": PX4,
+    "tool": CRIMPER,
+    "consumable": LOCTITE,
+}
 
 
 def test_each_kind_registers_lists_and_filters_by_family() -> None:
@@ -131,6 +147,20 @@ def test_each_kind_registers_lists_and_filters_by_family() -> None:
 def test_rules(kind: str, change: dict[str, Any], message: str) -> None:
     with pytest.raises(CatalogError, match=message):
         SqliteCatalog().register(kind, {**ALL[kind], **change}, by="t")
+
+
+def test_a_consumable_temperature_may_be_negative_but_other_specs_may_not() -> None:
+    catalog = SqliteCatalog()
+    entry = catalog.register("consumable", LOCTITE, by="t")
+    assert entry.specs["temp_min_c"]["value"] == -55
+    with pytest.raises(CatalogError, match="positive number"):
+        catalog.register(
+            "consumable", {**LOCTITE, "name": "bad_volume", "specs": {"volume_ml": -1}}, by="t"
+        )
+    with pytest.raises(CatalogError, match="must be a number"):
+        catalog.register(
+            "consumable", {**LOCTITE, "name": "bad_temp", "specs": {"temp_max_c": "hot"}}, by="t"
+        )
 
 
 def test_zero_awg_is_a_real_size_but_zero_mm_is_not() -> None:
@@ -203,7 +233,13 @@ def client() -> Any:
     catalog_routes.init_catalog(None)
 
 
-PATHS = {"stock": "stock", "standard": "standards", "software": "software", "tool": "tools"}
+PATHS = {
+    "stock": "stock",
+    "standard": "standards",
+    "software": "software",
+    "tool": "tools",
+    "consumable": "consumables",
+}
 
 
 def test_routes(client: TestClient) -> None:

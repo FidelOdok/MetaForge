@@ -40,6 +40,7 @@ SEARCH_KINDS: tuple[str, ...] = (
     "standard",
     "software",
     "tool",
+    "consumable",
 )
 MAX_LIMIT = 200
 
@@ -274,7 +275,7 @@ def _match(
             ("notes", _W_TEXT, entry.notes),
         ]
         detail = {"layer": entry.layer, "openness": entry.openness, "aliases": entry.aliases}
-    elif kind in ("stock", "standard", "software", "tool"):
+    elif kind in ("stock", "standard", "software", "tool", "consumable"):
         from twin_core.library.reference_kinds import KIND_SCHEMAS, reference_search_fields
 
         if filtering:

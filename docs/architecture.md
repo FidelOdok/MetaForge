@@ -915,7 +915,7 @@ use for it (`elrs` for CRSF). `protocol_for_bus` in
 reports `interface_protocols` (each interface's protocol, or null) next to
 the entry, which itself is unchanged. A new install is seeded with 149 protocols from `twin_core/library/data/protocols/` (`protocol_seed.py`), each citing its specification; the seed adds only what is missing and never overwrites.
 
-**Stock, standards, software and tools.** Four more kinds share one
+**Stock, standards, software, tools and consumables.** Five more kinds share one
 schema-driven shape (`twin_core/library/reference_kinds.py`), so each is a
 row in one table rather than its own parser:
 
@@ -945,11 +945,18 @@ row in one table rather than its own parser:
   stands, test equipment, debug probes, jigs), with `works_with` (contact
   families, connector series, MPNs) and sourced limits (wire range in AWG or
   mm², force, thrust, torque, current, voltage, power, accuracy, mass).
+- **consumable**: what an assembly uses up (solder, flux, adhesives,
+  thread lockers, conformal coatings, potting, thermal pads and pastes,
+  tapes, desiccant, labels, sealants, lubricants, cleaners), with chemistry,
+  package and sourced figures: temperature range (which may be negative),
+  cure and working time, viscosity, thermal conductivity, dielectric
+  strength, shear strength, breakaway torque and size.
 
 Every entry names its source; a spec may name its own, else it records the
 entry's, so no figure is unsourced. They are exported and imported with the
 rest of the library, searched by `library.search`, and served at
-`/v1/library/stock`, `/standards`, `/software` and `/tools` with the
+`/v1/library/stock`, `/standards`, `/software`, `/tools` and `/consumables`
+with the
 `library.list_*`, `get_*`, `register_*` and `update_*` tools. A seed in
 `twin_core/library/data/reference/` (`reference_seed.py`) adds what the
 library lacks by kind and name and never overwrites. It holds 938 entries,
