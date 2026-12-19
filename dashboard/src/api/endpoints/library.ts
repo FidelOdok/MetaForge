@@ -217,7 +217,11 @@ export type SearchKind =
   | 'machine'
   | 'appearance'
   | 'ergonomic_limit'
-  | 'protocol';
+  | 'protocol'
+  | 'stock'
+  | 'standard'
+  | 'software'
+  | 'tool';
 
 /** One library search result; ``matched`` names the fields that matched. */
 export interface SearchHit {

@@ -48,6 +48,12 @@ it (the entry's source), how open it is, and the lower-case words a
 component's interface ``bus`` may use for it. :func:`protocol_for_bus` reads a
 component's interface bus as one of them.
 
+FORGE-445 adds four reference kinds that share one schema-driven shape
+(``twin_core.library.reference_kinds``): **stock** (raw material forms in buyable
+sizes), **standard** (standards and regulations with clause summaries), **software**
+(firmware and software with its SPDX licence) and **tool** (tools and fixtures with
+what they work with and their sourced limits).
+
 Layer: stdlib and structlog (twin_core may import nothing above it).
 """
 
@@ -840,6 +846,13 @@ def parse_stock(raw: Any) -> list[dict[str, Any]]:
     return out
 
 
+def _reference() -> Any:
+    """``twin_core.library.reference_kinds``, imported late: it imports this module."""
+    from twin_core.library import reference_kinds
+
+    return reference_kinds
+
+
 def _performance() -> Any:
     """``twin_core.library.performance``, imported late: it imports this module."""
     from twin_core.library import performance
@@ -1423,6 +1436,8 @@ class SqliteCatalog:
             return ErgonomicLimitEntry(**body)
         if body.get("kind") == "protocol":
             return ProtocolEntry(**body)
+        if body.get("kind") in _reference().REFERENCE_KINDS:
+            return _reference().ReferenceEntry(**body)
         if body.get("kind") == "organisation":
             return OrganisationEntry(**body)
         if body.get("kind") == "appearance":
@@ -1747,10 +1762,20 @@ class SqliteCatalog:
                 **fields,
             )
             self._check_org_keys(entry, owner)
+        elif kind in _reference().REFERENCE_KINDS:
+            ref = _reference()
+            entry = ref.ReferenceEntry(  # type: ignore[assignment]
+                id=f"{ref.KIND_SCHEMAS[kind].prefix}_{uuid.uuid4().hex[:12]}",
+                name=_name(data.get("name")),
+                kind=kind,
+                notes=str(data.get("notes") or ""),
+                updated_at=now,
+                **ref.parse_reference(kind, data),
+            )
         else:
             raise CatalogError(
                 "kind must be process, material, component, appearance, ergonomic_limit, "
-                "protocol or organisation"
+                "protocol, organisation, stock, standard, software or tool"
             )
         if isinstance(entry, ComponentEntry):
             self._link_component(entry, data.get("manufacturer_org"), owner)
@@ -1814,6 +1839,17 @@ class SqliteCatalog:
             raise CatalogPermissionError(
                 f"{entry.name} is shared library data; register your own {entry.kind} instead"
             )
+        if entry.kind in _reference().REFERENCE_KINDS:
+            ref = _reference()
+            parsed = ref.parse_reference(entry.kind, ref.merge_for_update(entry, changes))
+            for key, value in parsed.items():
+                setattr(entry, key, value)
+            if "notes" in changes:
+                entry.notes = str(changes["notes"] or "")
+            entry.version += 1
+            entry.updated_at = self._clock()
+            self._save(entry, by, new=False)
+            return entry
         if isinstance(entry, ProcessEntry):
             allowed = {"title", "machine_kinds", "material_families", "rules", "notes"}
         elif isinstance(entry, OrganisationEntry):

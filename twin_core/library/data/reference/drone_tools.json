@@ -1,0 +1,582 @@
+{
+ "checked": "2026-12-19",
+ "source": "Maker pages read 2026-12-19: JST Sales America tooling guide, Engineer Inc., IWISS, Tyto Robotics, PINE64 wiki, HAKKO, Fluke, SEGGER",
+ "entries": [
+  {
+   "kind": "tool",
+   "body": {
+    "name": "jst-yrs-1590",
+    "title": "JST YRS-1590 hand crimping tool for GH contact SSHL-002T-P0.2",
+    "category": "crimp_tool",
+    "manufacturer": "J.S.T. Mfg. Co., Ltd. (JST)",
+    "mpn": "YRS-1590",
+    "works_with": [
+     "SSHL-002T-P0.2",
+     "JST GH"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.jst.com/resources/application-tooling-guide/crimp-style/ - tooling lookup for contact SSHL-002T-P0.2 (guide data endpoint https://www.jst.com/wp-content/themes/jst/filter.php): yrs_series = 'YRS-1590(AWG 26-28)', read 2026-12-19",
+    "specs": {
+     "wire_min_awg": {
+      "value": 26,
+      "unit": "AWG"
+     },
+     "wire_max_awg": {
+      "value": 28,
+      "unit": "AWG"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "jst-yrs-859",
+    "title": "JST YRS-859 hand crimping tool for SH contact SSH-003T-P0.2",
+    "category": "crimp_tool",
+    "manufacturer": "J.S.T. Mfg. Co., Ltd. (JST)",
+    "mpn": "YRS-859",
+    "works_with": [
+     "SSH-003T-P0.2",
+     "JST SH",
+     "SSH-003T-P0.2-H"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.jst.com/resources/application-tooling-guide/crimp-style/ - tooling lookup for contact SSH-003T-P0.2 (guide data endpoint https://www.jst.com/wp-content/themes/jst/filter.php): yrs_series = 'YRS-859 (AWG 28-30)', read 2026-12-19",
+    "specs": {
+     "wire_min_awg": {
+      "value": 28,
+      "unit": "AWG"
+     },
+     "wire_max_awg": {
+      "value": 30,
+      "unit": "AWG"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "jst-wc-240",
+    "title": "JST WC-240 hand crimping tool for PH contact SPH-002T-P0.5S",
+    "category": "crimp_tool",
+    "manufacturer": "J.S.T. Mfg. Co., Ltd. (JST)",
+    "mpn": "WC-240",
+    "works_with": [
+     "SPH-002T-P0.5S",
+     "JST PH"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.jst.com/resources/application-tooling-guide/crimp-style/ - tooling lookup for contact SPH-002T-P0.5S (guide data endpoint https://www.jst.com/wp-content/themes/jst/filter.php): wc_series = 'WC-240', read 2026-12-19",
+    "specs": {}
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "jst-yrs-240",
+    "title": "JST YRS-240 hand crimping tool for PH contact SPH-002T-P0.5S",
+    "category": "crimp_tool",
+    "manufacturer": "J.S.T. Mfg. Co., Ltd. (JST)",
+    "mpn": "YRS-240",
+    "works_with": [
+     "SPH-002T-P0.5S",
+     "JST PH"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.jst.com/resources/application-tooling-guide/crimp-style/ - tooling lookup for contact SPH-002T-P0.5S (guide data endpoint https://www.jst.com/wp-content/themes/jst/filter.php): yrs_series = 'YRS-240', read 2026-12-19",
+    "specs": {}
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "jst-wc-110",
+    "title": "JST WC-110 hand crimping tool for XH contact SXH-001T-P0.6",
+    "category": "crimp_tool",
+    "manufacturer": "J.S.T. Mfg. Co., Ltd. (JST)",
+    "mpn": "WC-110",
+    "works_with": [
+     "SXH-001T-P0.6",
+     "JST XH"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.jst.com/resources/application-tooling-guide/crimp-style/ - tooling lookup for contact SXH-001T-P0.6 (guide data endpoint https://www.jst.com/wp-content/themes/jst/filter.php): wc_series = 'WC-110', read 2026-12-19",
+    "specs": {}
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "jst-yc-110r",
+    "title": "JST YC-110R hand crimping tool for XH contact SXH-001T-P0.6 (AWG 26-24)",
+    "category": "crimp_tool",
+    "manufacturer": "J.S.T. Mfg. Co., Ltd. (JST)",
+    "mpn": "YC-110R",
+    "works_with": [
+     "SXH-001T-P0.6",
+     "JST XH"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.jst.com/resources/application-tooling-guide/crimp-style/ - tooling lookup for contact SXH-001T-P0.6 (guide data endpoint https://www.jst.com/wp-content/themes/jst/filter.php): yc_series = 'YC-110R (AWG 26-24), YC-111R (AWG 24-22)', read 2026-12-19",
+    "specs": {
+     "wire_min_awg": {
+      "value": 24,
+      "unit": "AWG"
+     },
+     "wire_max_awg": {
+      "value": 26,
+      "unit": "AWG"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "jst-yc-111r",
+    "title": "JST YC-111R hand crimping tool for XH contact SXH-001T-P0.6 (AWG 24-22)",
+    "category": "crimp_tool",
+    "manufacturer": "J.S.T. Mfg. Co., Ltd. (JST)",
+    "mpn": "YC-111R",
+    "works_with": [
+     "SXH-001T-P0.6",
+     "JST XH"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.jst.com/resources/application-tooling-guide/crimp-style/ - tooling lookup for contact SXH-001T-P0.6 (guide data endpoint https://www.jst.com/wp-content/themes/jst/filter.php): yc_series = 'YC-110R (AWG 26-24), YC-111R (AWG 24-22)', read 2026-12-19",
+    "specs": {
+     "wire_min_awg": {
+      "value": 22,
+      "unit": "AWG"
+     },
+     "wire_max_awg": {
+      "value": 24,
+      "unit": "AWG"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "jst-aplmk-sshl002-02",
+    "title": "JST APLMK SSHL002-02 crimp applicator for GH contact SSHL-002T-P0.2 (press use)",
+    "category": "crimp_tool",
+    "manufacturer": "J.S.T. Mfg. Co., Ltd. (JST)",
+    "mpn": "APLMK SSHL002-02",
+    "works_with": [
+     "SSHL-002T-P0.2",
+     "JST GH"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.jst.com/resources/application-tooling-guide/crimp-style/ - tooling lookup for contact SSHL-002T-P0.2 (guide data endpoint https://www.jst.com/wp-content/themes/jst/filter.php): sap_scp = 'APLMK SSHL002-02; crimp height table lists AWG 30, 28, 26', read 2026-12-19",
+    "specs": {
+     "wire_min_awg": {
+      "value": 26,
+      "unit": "AWG"
+     },
+     "wire_max_awg": {
+      "value": 30,
+      "unit": "AWG"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "jst-aplmk-ssh-l003-02",
+    "title": "JST APLMK SSH/L003-02 crimp applicator for SH contact SSH-003T-P0.2 (press use)",
+    "category": "crimp_tool",
+    "manufacturer": "J.S.T. Mfg. Co., Ltd. (JST)",
+    "mpn": "APLMK SSH/L003-02",
+    "works_with": [
+     "SSH-003T-P0.2",
+     "JST SH",
+     "SSH-003T-P0.2-H"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.jst.com/resources/application-tooling-guide/crimp-style/ - tooling lookup for contact SSH-003T-P0.2 (guide data endpoint https://www.jst.com/wp-content/themes/jst/filter.php): sap_scp = 'APLMK SSH/L003-02; crimp height table lists AWG 32, 30, 28', read 2026-12-19",
+    "specs": {
+     "wire_min_awg": {
+      "value": 28,
+      "unit": "AWG"
+     },
+     "wire_max_awg": {
+      "value": 32,
+      "unit": "AWG"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "engineer-pa-09",
+    "title": "Engineer PA-09 precision crimping pliers (open-barrel terminals)",
+    "category": "crimp_tool",
+    "manufacturer": "Engineer Inc. (Japan)",
+    "mpn": "PA-09",
+    "product_url": "https://www.nejisaurus.engineer.jp/product-page/pa-09-%E7%B2%BE%E5%AF%86%E5%9C%A7%E7%9D%80%E3%83%9A%E3%83%B3%E3%83%81-1",
+    "works_with": [
+     "open-barrel terminals ~1.25-2.5 mm pitch",
+     "die widths 1.0, 1.4, 1.6, 1.9 mm"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.nejisaurus.engineer.jp/product-page/pa-09-%E7%B2%BE%E5%AF%86%E5%9C%A7%E7%9D%80%E3%83%9A%E3%83%B3%E3%83%81-1 - 製品情報: die widths 1.0, 1.4, 1.6, 1.9 mm, overall length 175 mm, weight 135 g; no AWG range stated on page, read 2026-12-19",
+    "specs": {
+     "mass_g": {
+      "value": 135,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "engineer-pa-20",
+    "title": "Engineer PA-20 precision crimping pliers (open-barrel terminals)",
+    "category": "crimp_tool",
+    "manufacturer": "Engineer Inc. (Japan)",
+    "mpn": "PA-20",
+    "product_url": "https://www.nejisaurus.engineer.jp/product-page/pa-20-%E7%B2%BE%E5%AF%86%E5%9C%A7%E7%9D%80%E3%83%9A%E3%83%B3%E3%83%81-1",
+    "works_with": [
+     "open-barrel terminals ~2.5-5.0 mm pitch",
+     "die widths 1.6, 1.9, 2.0, 2.3 mm"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.nejisaurus.engineer.jp/product-page/pa-20-%E7%B2%BE%E5%AF%86%E5%9C%A7%E7%9D%80%E3%83%9A%E3%83%B3%E3%83%81-1 - 製品情報: die widths 1.6, 1.9, 2.0, 2.3 mm, overall length 175 mm, weight 137 g; no AWG range stated on page, read 2026-12-19",
+    "specs": {
+     "mass_g": {
+      "value": 137,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "engineer-pa-21",
+    "title": "Engineer PA-21 precision crimping pliers (open-barrel terminals)",
+    "category": "crimp_tool",
+    "manufacturer": "Engineer Inc. (Japan)",
+    "mpn": "PA-21",
+    "product_url": "https://www.nejisaurus.engineer.jp/product-page/pa-21-%E7%B2%BE%E5%AF%86%E5%9C%A7%E7%9D%80%E3%83%9A%E3%83%B3%E3%83%81-1",
+    "works_with": [
+     "small open-barrel terminals incl. tall-barrel types",
+     "die widths 1.6, 1.9, 2.2, 2.5 mm"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.nejisaurus.engineer.jp/product-page/pa-21-%E7%B2%BE%E5%AF%86%E5%9C%A7%E7%9D%80%E3%83%9A%E3%83%B3%E3%83%81-1 - 製品情報: die widths 1.6, 1.9, 2.2, 2.5 mm, overall length 175 mm, weight 145 g; no AWG range stated on page, read 2026-12-19",
+    "specs": {
+     "mass_g": {
+      "value": 145,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "iwiss-sn-28b",
+    "title": "IWISS SN-28B ratcheting open-barrel connector crimper",
+    "category": "crimp_tool",
+    "manufacturer": "IWISS",
+    "mpn": "SN-28B",
+    "product_url": "https://iwiss.com/products/sn-28b-open-barrel-connector-crimper/",
+    "works_with": [
+     "open-barrel stamped contacts",
+     "Dupont-style 2.54 mm",
+     "JST XH (verify contact)"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://iwiss.com/products/sn-28b-open-barrel-connector-crimper/ - '28-18 AWG Listed size / connection'; page notes compatibility must be verified per contact, read 2026-12-19",
+    "specs": {
+     "wire_min_awg": {
+      "value": 18,
+      "unit": "AWG"
+     },
+     "wire_max_awg": {
+      "value": 28,
+      "unit": "AWG"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "tyto-series-1585",
+    "title": "Tyto Robotics Series 1585 thrust stand",
+    "category": "thrust_stand",
+    "manufacturer": "Tyto Robotics",
+    "mpn": "Series 1585",
+    "product_url": "https://www.tytorobotics.com/pages/series-1580-1585",
+    "works_with": [
+     "brushless motor + propeller + ESC test",
+     "RCbenchmark / Flight Stand software"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.tytorobotics.com/pages/series-1580-1585 - Max thrust 5 kgf, Max torque 2 Nm, Max voltage 50 V, Max current (continuous) 55 A (kgf converted to N at 9.80665 N/kgf), read 2026-12-19",
+    "specs": {
+     "max_thrust_n": {
+      "value": 49.03,
+      "unit": "N"
+     },
+     "max_torque_nm": {
+      "value": 2,
+      "unit": "N.m"
+     },
+     "max_voltage_v": {
+      "value": 50,
+      "unit": "V"
+     },
+     "max_current_a": {
+      "value": 55,
+      "unit": "A"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "tyto-flight-stand-15",
+    "title": "Tyto Robotics Flight Stand 15 thrust stand",
+    "category": "thrust_stand",
+    "manufacturer": "Tyto Robotics",
+    "mpn": "Flight Stand 15",
+    "product_url": "https://www.tytorobotics.com/pages/flight-stand-15",
+    "works_with": [
+     "brushless motor + propeller + ESC test",
+     "RCbenchmark / Flight Stand software"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.tytorobotics.com/pages/flight-stand-15 - Thrust up to 15 kgf, Torque up to 8 Nm, Voltage up to 180 V, Current up to 150 A (kgf converted to N at 9.80665 N/kgf), read 2026-12-19",
+    "specs": {
+     "max_thrust_n": {
+      "value": 147.1,
+      "unit": "N"
+     },
+     "max_torque_nm": {
+      "value": 8,
+      "unit": "N.m"
+     },
+     "max_voltage_v": {
+      "value": 180,
+      "unit": "V"
+     },
+     "max_current_a": {
+      "value": 150,
+      "unit": "A"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "tyto-flight-stand-50",
+    "title": "Tyto Robotics Flight Stand 50 thrust stand",
+    "category": "thrust_stand",
+    "manufacturer": "Tyto Robotics",
+    "mpn": "Flight Stand 50",
+    "product_url": "https://www.tytorobotics.com/pages/flight-stand-50",
+    "works_with": [
+     "brushless motor + propeller + ESC test",
+     "RCbenchmark / Flight Stand software"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.tytorobotics.com/pages/flight-stand-50 - Thrust up to 50 kgf, Torque up to 30 Nm, Voltage up to 180 V, Current up to 300 A (kgf converted to N at 9.80665 N/kgf), read 2026-12-19",
+    "specs": {
+     "max_thrust_n": {
+      "value": 490.33,
+      "unit": "N"
+     },
+     "max_torque_nm": {
+      "value": 30,
+      "unit": "N.m"
+     },
+     "max_voltage_v": {
+      "value": 180,
+      "unit": "V"
+     },
+     "max_current_a": {
+      "value": 300,
+      "unit": "A"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "tyto-flight-stand-150",
+    "title": "Tyto Robotics Flight Stand 150 thrust stand",
+    "category": "thrust_stand",
+    "manufacturer": "Tyto Robotics",
+    "mpn": "Flight Stand 150",
+    "product_url": "https://www.tytorobotics.com/pages/flight-stand-150",
+    "works_with": [
+     "brushless motor + propeller + ESC test",
+     "RCbenchmark / Flight Stand software"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.tytorobotics.com/pages/flight-stand-150 - Thrust up to 150 kgf, Torque up to 150 Nm, Voltage up to 1000 V, Current up to 500 A (kgf converted to N at 9.80665 N/kgf), read 2026-12-19",
+    "specs": {
+     "max_thrust_n": {
+      "value": 1471.0,
+      "unit": "N"
+     },
+     "max_torque_nm": {
+      "value": 150,
+      "unit": "N.m"
+     },
+     "max_voltage_v": {
+      "value": 1000,
+      "unit": "V"
+     },
+     "max_current_a": {
+      "value": 500,
+      "unit": "A"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "pine64-pinecil-v2",
+    "title": "PINE64 Pinecil V2 portable smart soldering iron",
+    "category": "soldering",
+    "manufacturer": "PINE64",
+    "mpn": "Pinecil V2",
+    "product_url": "https://wiki.pine64.org/wiki/Pinecil",
+    "works_with": [
+     "USB-C PD (min 3 A at 12 V)",
+     "DC 5525 barrel 12-24 V (V2)",
+     "TS100-style tips"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://wiki.pine64.org/wiki/Pinecil - 'the V2, which supports 24V/88W'; DC barrel 12V-24V, 3+ A (V2), read 2026-12-19",
+    "specs": {
+     "max_power_w": {
+      "value": 88,
+      "unit": "W"
+     },
+     "max_voltage_v": {
+      "value": 24,
+      "unit": "V"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "hakko-fx-888d",
+    "title": "HAKKO FX-888D digital soldering station (discontinued 2024/03, succeeded by FX-888DX)",
+    "category": "soldering",
+    "manufacturer": "HAKKO Corporation",
+    "mpn": "FX-888D",
+    "product_url": "https://www.hakko.com/english/products/hakko_fx888d_spec.html",
+    "works_with": [
+     "HAKKO T18 series tips",
+     "soldering iron 65 W at 26 V"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.hakko.com/english/products/hakko_fx888d_spec.html - Specifications: station power consumption 70 W, temperature range 50 to 480 C, output AC 26 V; iron 65 W (26 V), iron weight 46 g with T18-B tip, read 2026-12-19",
+    "specs": {
+     "max_power_w": {
+      "value": 70,
+      "unit": "W"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "hakko-fx-888dx",
+    "title": "HAKKO FX-888DX digital soldering station (current successor to FX-888D)",
+    "category": "soldering",
+    "manufacturer": "HAKKO Corporation",
+    "mpn": "FX-888DX",
+    "product_url": "https://www.hakko.com/english/products/hakko_fx888dx_spec.html",
+    "works_with": [
+     "HAKKO T18 series tips",
+     "soldering iron 65 W at 26 V"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.hakko.com/english/products/hakko_fx888dx_spec.html - Specifications: station power consumption 100 W, temperature range 50 to 480 C, output AC 26 V; iron 65 W (26 V), iron weight 46 g with T18-B tip, read 2026-12-19",
+    "specs": {
+     "max_power_w": {
+      "value": 100,
+      "unit": "W"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "fluke-115",
+    "title": "Fluke 115 True-RMS digital multimeter",
+    "category": "test_equipment",
+    "manufacturer": "Fluke Corporation",
+    "mpn": "115",
+    "product_url": "https://www.fluke.com/en-us/product/electrical-testing/digital-multimeters/fluke-115",
+    "works_with": [
+     "continuity (beeper on 250 ohm)",
+     "CAT III 600 V"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.fluke.com/en-us/product/electrical-testing/digital-multimeters/fluke-115 - AC/DC voltage to 600 V, AC/DC current to 10 A (20 A overload 30 s), DC volts accuracy +/-(0.5% + 2 counts), read 2026-12-19",
+    "specs": {
+     "max_voltage_v": {
+      "value": 600,
+      "unit": "V"
+     },
+     "max_current_a": {
+      "value": 10,
+      "unit": "A"
+     },
+     "accuracy_pct": {
+      "value": 0.5,
+      "unit": "%"
+     }
+    }
+   }
+  },
+  {
+   "kind": "tool",
+   "body": {
+    "name": "segger-j-link-edu-mini",
+    "title": "SEGGER J-Link EDU Mini debug probe (non-profit educational use only)",
+    "category": "programmer_debugger",
+    "manufacturer": "SEGGER Microcontroller GmbH",
+    "mpn": "J-Link EDU Mini",
+    "product_url": "https://www.segger.com/products/debug-probes/j-link/models/j-link-edu-mini/",
+    "works_with": [
+     "JTAG",
+     "SWD",
+     "9-pin 0.05in Samtec FTSH target connector",
+     "1.8 V / 3.3 V target interface"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.segger.com/products/debug-probes/j-link/models/j-link-edu-mini/ (the j-link-edu URL redirects here) - Technical specifications: weight 10 g without cables, target interface voltage 1.8 V/3.3 V, JTAG speed max 4 MHz, USB powered max 30 mA; licence limited to non-profit educational use, read 2026-12-19",
+    "specs": {
+     "mass_g": {
+      "value": 10,
+      "unit": "g"
+     }
+    }
+   }
+  }
+ ]
+}

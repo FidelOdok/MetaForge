@@ -1,0 +1,979 @@
+{
+ "checked": "2026-12-19",
+ "source": "Maker/supplier product pages read 2026-12-19: Easy Composites, DragonPlate, Aluminium Warehouse, Prusa Research, Polymaker",
+ "entries": [
+  {
+   "kind": "stock",
+   "body": {
+    "name": "ec-cf-tube-woven-10x8",
+    "title": "Easy Composites 10mm (8mm) Woven Finish Carbon Fibre Tube (woven finish roll wrapped, epoxy matrix)",
+    "form": "tube",
+    "material": "carbon fibre reinforced epoxy (prepreg, 0/90 fibre orientation)",
+    "manufacturer": "Easy Composites Ltd",
+    "supplier": "Easy Composites Ltd",
+    "product_url": "https://www.easycomposites.co.uk/10mm-8mm-woven-finish-carbon-fibre-tube",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.easycomposites.co.uk/10mm-8mm-woven-finish-carbon-fibre-tube - Specification table (OD, ID, wall, weight per metre; sold in 1000/2000 mm lengths), read 2026-12-19",
+    "specs": {
+     "outer_diameter_mm": {
+      "value": 10,
+      "unit": "mm"
+     },
+     "inner_diameter_mm": {
+      "value": 8,
+      "unit": "mm"
+     },
+     "wall_mm": {
+      "value": 1,
+      "unit": "mm"
+     },
+     "linear_mass_g_per_m": {
+      "value": 45.6,
+      "unit": "g/m"
+     }
+    }
+   }
+  },
+  {
+   "kind": "stock",
+   "body": {
+    "name": "ec-cf-tube-woven-12x10",
+    "title": "Easy Composites 12mm (10mm) Woven Finish Carbon Fibre Tube (woven finish roll wrapped, epoxy matrix)",
+    "form": "tube",
+    "material": "carbon fibre reinforced epoxy (prepreg, 0/90 fibre orientation)",
+    "manufacturer": "Easy Composites Ltd",
+    "supplier": "Easy Composites Ltd",
+    "product_url": "https://www.easycomposites.co.uk/12mm-10mm-woven-finish-carbon-fibre-tube",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.easycomposites.co.uk/12mm-10mm-woven-finish-carbon-fibre-tube - Specification table (OD, ID, wall, weight per metre; sold in 1000/2000 mm lengths), read 2026-12-19",
+    "specs": {
+     "outer_diameter_mm": {
+      "value": 12,
+      "unit": "mm"
+     },
+     "inner_diameter_mm": {
+      "value": 10,
+      "unit": "mm"
+     },
+     "wall_mm": {
+      "value": 1,
+      "unit": "mm"
+     },
+     "linear_mass_g_per_m": {
+      "value": 53.6,
+      "unit": "g/m"
+     }
+    }
+   }
+  },
+  {
+   "kind": "stock",
+   "body": {
+    "name": "ec-cf-tube-woven-14x12",
+    "title": "Easy Composites 14mm (12mm) Woven Finish Carbon Fibre Tube (woven finish roll wrapped, epoxy matrix)",
+    "form": "tube",
+    "material": "carbon fibre reinforced epoxy (prepreg, 0/90 fibre orientation)",
+    "manufacturer": "Easy Composites Ltd",
+    "supplier": "Easy Composites Ltd",
+    "product_url": "https://www.easycomposites.co.uk/14mm-woven-finish-carbon-fibre-tube",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.easycomposites.co.uk/14mm-woven-finish-carbon-fibre-tube - Specification table (OD, ID, wall, weight per metre; sold in 1000/2000 mm lengths), read 2026-12-19",
+    "specs": {
+     "outer_diameter_mm": {
+      "value": 14,
+      "unit": "mm"
+     },
+     "inner_diameter_mm": {
+      "value": 12,
+      "unit": "mm"
+     },
+     "wall_mm": {
+      "value": 1,
+      "unit": "mm"
+     },
+     "linear_mass_g_per_m": {
+      "value": 65.7,
+      "unit": "g/m"
+     }
+    }
+   }
+  },
+  {
+   "kind": "stock",
+   "body": {
+    "name": "ec-cf-tube-woven-16x14",
+    "title": "Easy Composites 16mm (14mm) Woven Finish Carbon Fibre Tube (woven finish roll wrapped, epoxy matrix)",
+    "form": "tube",
+    "material": "carbon fibre reinforced epoxy (prepreg, 0/90 fibre orientation)",
+    "manufacturer": "Easy Composites Ltd",
+    "supplier": "Easy Composites Ltd",
+    "product_url": "https://www.easycomposites.co.uk/16mm-woven-finish-carbon-fibre-tube",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.easycomposites.co.uk/16mm-woven-finish-carbon-fibre-tube - Specification table (OD, ID, wall, weight per metre; sold in 1000/2000 mm lengths), read 2026-12-19",
+    "specs": {
+     "outer_diameter_mm": {
+      "value": 16,
+      "unit": "mm"
+     },
+     "inner_diameter_mm": {
+      "value": 14,
+      "unit": "mm"
+     },
+     "wall_mm": {
+      "value": 1,
+      "unit": "mm"
+     },
+     "linear_mass_g_per_m": {
+      "value": 74.2,
+      "unit": "g/m"
+     }
+    }
+   }
+  },
+  {
+   "kind": "stock",
+   "body": {
+    "name": "ec-cf-tube-woven-18x16",
+    "title": "Easy Composites 18mm (16mm) Woven Finish Carbon Fibre Tube (woven finish roll wrapped, epoxy matrix)",
+    "form": "tube",
+    "material": "carbon fibre reinforced epoxy (prepreg, 0/90 fibre orientation)",
+    "manufacturer": "Easy Composites Ltd",
+    "supplier": "Easy Composites Ltd",
+    "product_url": "https://www.easycomposites.co.uk/18mm-woven-finish-carbon-fibre-tube",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.easycomposites.co.uk/18mm-woven-finish-carbon-fibre-tube - Specification table (OD, ID, wall, weight per metre; sold in 1000/2000 mm lengths), read 2026-12-19",
+    "specs": {
+     "outer_diameter_mm": {
+      "value": 18,
+      "unit": "mm"
+     },
+     "inner_diameter_mm": {
+      "value": 16,
+      "unit": "mm"
+     },
+     "wall_mm": {
+      "value": 1,
+      "unit": "mm"
+     },
+     "linear_mass_g_per_m": {
+      "value": 84.6,
+      "unit": "g/m"
+     }
+    }
+   }
+  },
+  {
+   "kind": "stock",
+   "body": {
+    "name": "ec-cf-tube-woven-20x18",
+    "title": "Easy Composites 20mm (18mm) Woven Finish Carbon Fibre Tube (woven finish roll wrapped, epoxy matrix)",
+    "form": "tube",
+    "material": "carbon fibre reinforced epoxy (prepreg, 0/90 fibre orientation)",
+    "manufacturer": "Easy Composites Ltd",
+    "supplier": "Easy Composites Ltd",
+    "product_url": "https://www.easycomposites.co.uk/20mm-woven-finish-carbon-fibre-tube",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.easycomposites.co.uk/20mm-woven-finish-carbon-fibre-tube - Specification table (OD, ID, wall, weight per metre; sold in 1000/2000 mm lengths), read 2026-12-19",
+    "specs": {
+     "outer_diameter_mm": {
+      "value": 20,
+      "unit": "mm"
+     },
+     "inner_diameter_mm": {
+      "value": 18,
+      "unit": "mm"
+     },
+     "wall_mm": {
+      "value": 1,
+      "unit": "mm"
+     },
+     "linear_mass_g_per_m": {
+      "value": 86.5,
+      "unit": "g/m"
+     }
+    },
+    "notes": "Weight per metre as published (86.5 g/m); it is barely above the 18x16 tube's 84.6 g/m, so the seller's figure may be wrong. Check before relying on it."
+   }
+  },
+  {
+   "kind": "stock",
+   "body": {
+    "name": "ec-cf-tube-woven-25x22",
+    "title": "Easy Composites 25mm (22mm) Woven Finish Carbon Fibre Tube (woven finish roll wrapped, epoxy matrix)",
+    "form": "tube",
+    "material": "carbon fibre reinforced epoxy (prepreg, 0/90 fibre orientation)",
+    "manufacturer": "Easy Composites Ltd",
+    "supplier": "Easy Composites Ltd",
+    "product_url": "https://www.easycomposites.co.uk/25mm-22mm-woven-finish-carbon-fibre-tube",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.easycomposites.co.uk/25mm-22mm-woven-finish-carbon-fibre-tube - Specification table (OD, ID, wall, weight per metre; sold in 1000/2000 mm lengths), read 2026-12-19",
+    "specs": {
+     "outer_diameter_mm": {
+      "value": 25,
+      "unit": "mm"
+     },
+     "inner_diameter_mm": {
+      "value": 22,
+      "unit": "mm"
+     },
+     "wall_mm": {
+      "value": 1.5,
+      "unit": "mm"
+     },
+     "linear_mass_g_per_m": {
+      "value": 168.5,
+      "unit": "g/m"
+     }
+    }
+   }
+  },
+  {
+   "kind": "stock",
+   "body": {
+    "name": "ec-cf-tube-rw-10x8",
+    "title": "Easy Composites 10mm (8mm) Roll Wrapped Carbon Fibre Tube (roll wrapped, UD finish, epoxy matrix)",
+    "form": "tube",
+    "material": "carbon fibre reinforced epoxy (prepreg, 0/90 fibre orientation)",
+    "manufacturer": "Easy Composites Ltd",
+    "supplier": "Easy Composites Ltd",
+    "product_url": "https://www.easycomposites.co.uk/10mm-roll-wrapped-carbon-fibre-tube-metric",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.easycomposites.co.uk/10mm-roll-wrapped-carbon-fibre-tube-metric - Specification table (OD, ID, wall, weight per metre; sold in 1000/2000 mm lengths), read 2026-12-19",
+    "specs": {
+     "outer_diameter_mm": {
+      "value": 10,
+      "unit": "mm"
+     },
+     "inner_diameter_mm": {
+      "value": 8,
+      "unit": "mm"
+     },
+     "wall_mm": {
+      "value": 1,
+      "unit": "mm"
+     },
+     "linear_mass_g_per_m": {
+      "value": 45.0,
+      "unit": "g/m"
+     }
+    }
+   }
+  },
+  {
+   "kind": "stock",
+   "body": {
+    "name": "ec-cf-tube-rw-12x10",
+    "title": "Easy Composites 12mm (10mm) Roll Wrapped Carbon Fibre Tube (roll wrapped, UD finish, epoxy matrix)",
+    "form": "tube",
+    "material": "carbon fibre reinforced epoxy (prepreg, 0/90 fibre orientation)",
+    "manufacturer": "Easy Composites Ltd",
+    "supplier": "Easy Composites Ltd",
+    "product_url": "https://www.easycomposites.co.uk/12mm-roll-wrapped-carbon-fibre-tube-metric",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.easycomposites.co.uk/12mm-roll-wrapped-carbon-fibre-tube-metric - Specification table (OD, ID, wall, weight per metre; sold in 1000/2000 mm lengths), read 2026-12-19",
+    "specs": {
+     "outer_diameter_mm": {
+      "value": 12,
+      "unit": "mm"
+     },
+     "inner_diameter_mm": {
+      "value": 10,
+      "unit": "mm"
+     },
+     "wall_mm": {
+      "value": 1,
+      "unit": "mm"
+     },
+     "linear_mass_g_per_m": {
+      "value": 55,
+      "unit": "g/m"
+     }
+    }
+   }
+  },
+  {
+   "kind": "stock",
+   "body": {
+    "name": "ec-cf-tube-rw-15x12",
+    "title": "Easy Composites 15mm (12mm) Roll Wrapped Carbon Fibre Tube (roll wrapped, UD finish, epoxy matrix)",
+    "form": "tube",
+    "material": "carbon fibre reinforced epoxy (prepreg, 0/90 fibre orientation)",
+    "manufacturer": "Easy Composites Ltd",
+    "supplier": "Easy Composites Ltd",
+    "product_url": "https://www.easycomposites.co.uk/15mm-roll-wrapped-carbon-fibre-tube-metric",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.easycomposites.co.uk/15mm-roll-wrapped-carbon-fibre-tube-metric - Specification table (OD, ID, wall, weight per metre; sold in 1000/2000 mm lengths), read 2026-12-19",
+    "specs": {
+     "outer_diameter_mm": {
+      "value": 15,
+      "unit": "mm"
+     },
+     "inner_diameter_mm": {
+      "value": 12,
+      "unit": "mm"
+     },
+     "wall_mm": {
+      "value": 1.5,
+      "unit": "mm"
+     },
+     "linear_mass_g_per_m": {
+      "value": 101,
+      "unit": "g/m"
+     }
+    }
+   }
+  },
+  {
+   "kind": "stock",
+   "body": {
+    "name": "ec-cf-tube-rw-20x17",
+    "title": "Easy Composites 20mm (17mm) Roll Wrapped Carbon Fibre Tube (roll wrapped, UD finish, epoxy matrix)",
+    "form": "tube",
+    "material": "carbon fibre reinforced epoxy (prepreg, 0/90 fibre orientation)",
+    "manufacturer": "Easy Composites Ltd",
+    "supplier": "Easy Composites Ltd",
+    "product_url": "https://www.easycomposites.co.uk/20mm-roll-wrapped-carbon-fibre-tube-metric",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.easycomposites.co.uk/20mm-roll-wrapped-carbon-fibre-tube-metric - Specification table (OD, ID, wall, weight per metre; sold in 1000/2000 mm lengths), read 2026-12-19",
+    "specs": {
+     "outer_diameter_mm": {
+      "value": 20,
+      "unit": "mm"
+     },
+     "inner_diameter_mm": {
+      "value": 17,
+      "unit": "mm"
+     },
+     "wall_mm": {
+      "value": 1.5,
+      "unit": "mm"
+     },
+     "linear_mass_g_per_m": {
+      "value": 139,
+      "unit": "g/m"
+     }
+    }
+   }
+  },
+  {
+   "kind": "stock",
+   "body": {
+    "name": "ec-cf-sheet-hs-2mm",
+    "title": "Easy Composites High Strength Carbon Fibre Sheet, 2mm nominal (actual 1.7mm +/-0.2mm)",
+    "form": "sheet",
+    "material": "carbon fibre reinforced epoxy, balanced laminate, gloss 2x2 twill 3k face",
+    "manufacturer": "Easy Composites Ltd",
+    "supplier": "Easy Composites Ltd",
+    "product_url": "https://www.easycomposites.co.uk/high-strength-carbon-fibre-sheet",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.easycomposites.co.uk/high-strength-carbon-fibre-sheet - 'Dimensional Tolerance and Sheet Weight' table (2mm: 1.7mm +/-0.2mm, 2.8 kg/m2); sheet sizes 250x230 to 2000x980 mm, read 2026-12-19",
+    "specs": {
+     "thickness_mm": {
+      "value": 1.7,
+      "unit": "mm"
+     },
+     "areal_mass_g_per_m2": {
+      "value": 2800.0,
+      "unit": "g/m2"
+     }
+    }
+   }
+  },
+  {
+   "kind": "stock",
+   "body": {
+    "name": "ec-cf-sheet-hs-3mm",
+    "title": "Easy Composites High Strength Carbon Fibre Sheet, 3mm nominal (actual 2.8mm +/-0.2mm)",
+    "form": "sheet",
+    "material": "carbon fibre reinforced epoxy, balanced laminate, gloss 2x2 twill 3k face",
+    "manufacturer": "Easy Composites Ltd",
+    "supplier": "Easy Composites Ltd",
+    "product_url": "https://www.easycomposites.co.uk/high-strength-carbon-fibre-sheet",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.easycomposites.co.uk/high-strength-carbon-fibre-sheet - 'Dimensional Tolerance and Sheet Weight' table (3mm: 2.8mm +/-0.2mm, 4.11 kg/m2); sheet sizes 250x230 to 2000x980 mm, read 2026-12-19",
+    "specs": {
+     "thickness_mm": {
+      "value": 2.8,
+      "unit": "mm"
+     },
+     "areal_mass_g_per_m2": {
+      "value": 4110.0,
+      "unit": "g/m2"
+     }
+    }
+   }
+  },
+  {
+   "kind": "stock",
+   "body": {
+    "name": "ec-cf-sheet-hs-4mm",
+    "title": "Easy Composites High Strength Carbon Fibre Sheet, 4mm nominal (actual 4.0mm +/-0.2mm)",
+    "form": "sheet",
+    "material": "carbon fibre reinforced epoxy, balanced laminate, gloss 2x2 twill 3k face",
+    "manufacturer": "Easy Composites Ltd",
+    "supplier": "Easy Composites Ltd",
+    "product_url": "https://www.easycomposites.co.uk/high-strength-carbon-fibre-sheet",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.easycomposites.co.uk/high-strength-carbon-fibre-sheet - 'Dimensional Tolerance and Sheet Weight' table (4mm: 4.0mm +/-0.2mm, 5.84 kg/m2); sheet sizes 250x230 to 2000x980 mm, read 2026-12-19",
+    "specs": {
+     "thickness_mm": {
+      "value": 4.0,
+      "unit": "mm"
+     },
+     "areal_mass_g_per_m2": {
+      "value": 5840.0,
+      "unit": "g/m2"
+     }
+    }
+   }
+  },
+  {
+   "kind": "stock",
+   "body": {
+    "name": "dp-cf-sheet-economy-2mm-12x12",
+    "title": "DragonPlate EconomyPlate Solid Carbon Fiber Sheet ~ 2mm x 12\" x 12\"",
+    "form": "plate",
+    "material": "solid carbon fibre / epoxy, all woven, ply orientation woven 0/90",
+    "manufacturer": "DragonPlate (Allred & Associates Inc.)",
+    "supplier": "DragonPlate",
+    "mpn": "FEPL2MM_*90*1212",
+    "product_url": "https://dragonplate.com/economyplate-solid-carbon-fiber-sheet-2mm-x-12-x-12",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://dragonplate.com/economyplate-solid-carbon-fiber-sheet-2mm-x-12-x-12 - Specifications: sheet size 12\" x 12\", thickness 2mm, approx. weight 0.633 lb (inch/lb converted at 25.4 mm/in, 453.59237 g/lb), read 2026-12-19",
+    "specs": {
+     "thickness_mm": {
+      "value": 2.0,
+      "unit": "mm"
+     },
+     "width_mm": {
+      "value": 304.8,
+      "unit": "mm"
+     },
+     "length_mm": {
+      "value": 304.8,
+      "unit": "mm"
+     },
+     "mass_g": {
+      "value": 287.1,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "stock",
+   "body": {
+    "name": "dp-cf-sheet-economy-3mm-12x12",
+    "title": "DragonPlate EconomyPlate Solid Carbon Fiber Sheet ~ 3mm x 12\" x 12\"",
+    "form": "plate",
+    "material": "solid carbon fibre / epoxy, all woven, ply orientation woven 0/90",
+    "manufacturer": "DragonPlate (Allred & Associates Inc.)",
+    "supplier": "DragonPlate",
+    "mpn": "FEPL04_*90*1212=",
+    "product_url": "https://dragonplate.com/economyplate-solid-carbon-fiber-sheet-3mm-x-12-x-12-2",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://dragonplate.com/economyplate-solid-carbon-fiber-sheet-3mm-x-12-x-12-2 - Specifications: sheet size 12\" x 12\", thickness 3mm, approx. weight 0.92 lb (inch/lb converted at 25.4 mm/in, 453.59237 g/lb), read 2026-12-19",
+    "specs": {
+     "thickness_mm": {
+      "value": 3.0,
+      "unit": "mm"
+     },
+     "width_mm": {
+      "value": 304.8,
+      "unit": "mm"
+     },
+     "length_mm": {
+      "value": 304.8,
+      "unit": "mm"
+     },
+     "mass_g": {
+      "value": 417.3,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "stock",
+   "body": {
+    "name": "dp-cf-sheet-economy-4mm-12x12",
+    "title": "DragonPlate EconomyPlate Solid Carbon Fiber Sheet ~ 5/32\" (4mm) x 12\" x 12\"",
+    "form": "plate",
+    "material": "solid carbon fibre / epoxy, all woven, ply orientation woven 0/90",
+    "manufacturer": "DragonPlate (Allred & Associates Inc.)",
+    "supplier": "DragonPlate",
+    "mpn": "FEPL4MM_*90*1212=",
+    "product_url": "https://dragonplate.com/economyplate-solid-carbon-fiber-sheet-4mm-x-12-x-12",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://dragonplate.com/economyplate-solid-carbon-fiber-sheet-4mm-x-12-x-12 - Specifications: sheet size 12\" x 12\", thickness 5/32\", approx. weight 1.173 lb (inch/lb converted at 25.4 mm/in, 453.59237 g/lb), read 2026-12-19",
+    "specs": {
+     "thickness_mm": {
+      "value": 3.969,
+      "unit": "mm"
+     },
+     "width_mm": {
+      "value": 304.8,
+      "unit": "mm"
+     },
+     "length_mm": {
+      "value": 304.8,
+      "unit": "mm"
+     },
+     "mass_g": {
+      "value": 532.1,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "stock",
+   "body": {
+    "name": "dp-cf-sheet-economy-5mm-12x12",
+    "title": "DragonPlate EconomyPlate Solid Carbon Fiber Sheet ~ 5mm x 12\" x 12\"",
+    "form": "plate",
+    "material": "solid carbon fibre / epoxy, all woven, ply orientation woven 0/90",
+    "manufacturer": "DragonPlate (Allred & Associates Inc.)",
+    "supplier": "DragonPlate",
+    "mpn": "FEPL5MM_*90*1212",
+    "product_url": "https://dragonplate.com/economyplate-solid-carbon-fiber-sheet-5mm-x-12-x-12",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://dragonplate.com/economyplate-solid-carbon-fiber-sheet-5mm-x-12-x-12 - Specifications: sheet size 12\" x 12\", thickness 5mm, approx. weight 1.515 lb (inch/lb converted at 25.4 mm/in, 453.59237 g/lb), read 2026-12-19",
+    "specs": {
+     "thickness_mm": {
+      "value": 5.0,
+      "unit": "mm"
+     },
+     "width_mm": {
+      "value": 304.8,
+      "unit": "mm"
+     },
+     "length_mm": {
+      "value": 304.8,
+      "unit": "mm"
+     },
+     "mass_g": {
+      "value": 687.2,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "stock",
+   "body": {
+    "name": "dp-cf-sheet-quasi-iso-3mm-12x24",
+    "title": "DragonPlate Quasi-isotropic Solid Carbon Fiber Sheet ~ 3mm x 12\" x 24\"",
+    "form": "plate",
+    "material": "solid carbon fibre / epoxy, all woven, ply orientation woven 0/90 and +/-45 (quasi-isotropic)",
+    "manufacturer": "DragonPlate (Allred & Associates Inc.)",
+    "supplier": "DragonPlate",
+    "mpn": "FDPLSC04____1224M",
+    "product_url": "https://dragonplate.com/quasi-isotropic-solid-carbon-fiber-sheet-3mm-x-12-x-24",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://dragonplate.com/quasi-isotropic-solid-carbon-fiber-sheet-3mm-x-12-x-24 - Specifications: sheet size 12\" x 24\", thickness 3mm, approx. weight 1.98 lb (inch/lb converted at 25.4 mm/in, 453.59237 g/lb), read 2026-12-19",
+    "specs": {
+     "thickness_mm": {
+      "value": 3.0,
+      "unit": "mm"
+     },
+     "width_mm": {
+      "value": 304.8,
+      "unit": "mm"
+     },
+     "length_mm": {
+      "value": 609.6,
+      "unit": "mm"
+     },
+     "mass_g": {
+      "value": 898.1,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "stock",
+   "body": {
+    "name": "aw-al-6082-t6-plate-4mm",
+    "title": "4 mm 6082-T6 aluminium plate (cut to size)",
+    "form": "plate",
+    "material": "aluminium alloy 6082-T6",
+    "supplier": "Aluminium Warehouse",
+    "product_url": "https://www.aluminiumwarehouse.co.uk/products/4-mm-6082-aluminium-plate",
+    "source_kind": "supplier",
+    "source_ref": "https://www.aluminiumwarehouse.co.uk/products/4-mm-6082-aluminium-plate - product specification (Grade 6082T6, Thickness 4 mm, width custom), read 2026-12-19",
+    "specs": {
+     "thickness_mm": {
+      "value": 4,
+      "unit": "mm"
+     }
+    }
+   }
+  },
+  {
+   "kind": "stock",
+   "body": {
+    "name": "aw-al-6082-t6-plate-5mm",
+    "title": "5 mm 6082-T6 aluminium plate (cut to size)",
+    "form": "plate",
+    "material": "aluminium alloy 6082-T6",
+    "supplier": "Aluminium Warehouse",
+    "product_url": "https://www.aluminiumwarehouse.co.uk/products/5-mm-6082-aluminium-plate",
+    "source_kind": "supplier",
+    "source_ref": "https://www.aluminiumwarehouse.co.uk/products/5-mm-6082-aluminium-plate - product specification (Grade 6082T6, Thickness 5 mm, width custom), read 2026-12-19",
+    "specs": {
+     "thickness_mm": {
+      "value": 5,
+      "unit": "mm"
+     }
+    }
+   }
+  },
+  {
+   "kind": "stock",
+   "body": {
+    "name": "aw-al-6082-t6-plate-6mm",
+    "title": "6 mm 6082-T6 aluminium plate (cut to size)",
+    "form": "plate",
+    "material": "aluminium alloy 6082-T6",
+    "supplier": "Aluminium Warehouse",
+    "product_url": "https://www.aluminiumwarehouse.co.uk/products/6-mm-6082-aluminium-plate",
+    "source_kind": "supplier",
+    "source_ref": "https://www.aluminiumwarehouse.co.uk/products/6-mm-6082-aluminium-plate - product specification (Grade 6082T6, Thickness 6 mm, width custom), read 2026-12-19",
+    "specs": {
+     "thickness_mm": {
+      "value": 6,
+      "unit": "mm"
+     }
+    }
+   }
+  },
+  {
+   "kind": "stock",
+   "body": {
+    "name": "aw-al-6000-round-tube-10x1",
+    "title": "10 mm x 1 mm aluminium round tube",
+    "form": "tube",
+    "material": "aluminium alloy, 6000 series (grade as listed by supplier)",
+    "supplier": "Aluminium Warehouse",
+    "product_url": "https://www.aluminiumwarehouse.co.uk/products/10mm-x-1mm-aluminium-round-tube",
+    "source_kind": "supplier",
+    "source_ref": "https://www.aluminiumwarehouse.co.uk/products/10mm-x-1mm-aluminium-round-tube - product specification (Grade 6000 Series, Thickness 1 mm, Internal diameter 8 mm, Outside diameter 10 mm), read 2026-12-19",
+    "specs": {
+     "outer_diameter_mm": {
+      "value": 10,
+      "unit": "mm"
+     },
+     "inner_diameter_mm": {
+      "value": 8,
+      "unit": "mm"
+     },
+     "wall_mm": {
+      "value": 1,
+      "unit": "mm"
+     }
+    }
+   }
+  },
+  {
+   "kind": "stock",
+   "body": {
+    "name": "aw-al-6000-round-tube-12x2",
+    "title": "12 mm x 2 mm aluminium round tube",
+    "form": "tube",
+    "material": "aluminium alloy, 6000 series (grade as listed by supplier)",
+    "supplier": "Aluminium Warehouse",
+    "product_url": "https://www.aluminiumwarehouse.co.uk/products/12-mm-x-2-mm-aluminium-round-tube",
+    "source_kind": "supplier",
+    "source_ref": "https://www.aluminiumwarehouse.co.uk/products/12-mm-x-2-mm-aluminium-round-tube - product specification (Grade 6000 Series, Thickness 2 mm, Internal diameter 8 mm, Outside diameter 12 mm), read 2026-12-19",
+    "specs": {
+     "outer_diameter_mm": {
+      "value": 12,
+      "unit": "mm"
+     },
+     "inner_diameter_mm": {
+      "value": 8,
+      "unit": "mm"
+     },
+     "wall_mm": {
+      "value": 2,
+      "unit": "mm"
+     }
+    }
+   }
+  },
+  {
+   "kind": "stock",
+   "body": {
+    "name": "aw-al-6000-round-tube-15x2",
+    "title": "15 mm x 2 mm aluminium round tube",
+    "form": "tube",
+    "material": "aluminium alloy, 6000 series (grade as listed by supplier)",
+    "supplier": "Aluminium Warehouse",
+    "product_url": "https://www.aluminiumwarehouse.co.uk/products/15-mm-x-2-mm-aluminium-round-tube",
+    "source_kind": "supplier",
+    "source_ref": "https://www.aluminiumwarehouse.co.uk/products/15-mm-x-2-mm-aluminium-round-tube - product specification (Grade 6000 Series, Thickness 2 mm, Internal diameter 11 mm, Outside diameter 15 mm), read 2026-12-19",
+    "specs": {
+     "outer_diameter_mm": {
+      "value": 15,
+      "unit": "mm"
+     },
+     "inner_diameter_mm": {
+      "value": 11,
+      "unit": "mm"
+     },
+     "wall_mm": {
+      "value": 2,
+      "unit": "mm"
+     }
+    }
+   }
+  },
+  {
+   "kind": "stock",
+   "body": {
+    "name": "prusament-petg-jet-black-1kg",
+    "title": "Prusament PETG Jet Black 1kg, 1.75 mm filament",
+    "form": "filament",
+    "material": "PETG",
+    "manufacturer": "Prusa Research",
+    "supplier": "Prusa Research",
+    "product_url": "https://www.prusa3d.com/product/prusament-petg-jet-black-1kg-nfc/",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.prusa3d.com/product/prusament-petg-jet-black-1kg-nfc/ - filament diameter 1.75 mm, diameter tolerance +/-0.02 mm, package option 1000 g (filament weight per product name/option), read 2026-12-19",
+    "specs": {
+     "diameter_mm": {
+      "value": 1.75,
+      "unit": "mm"
+     },
+     "mass_g": {
+      "value": 1000,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "stock",
+   "body": {
+    "name": "prusament-petg-cf-black-1kg",
+    "title": "Prusament PETG Carbon Fiber Black 1kg, 1.75 mm filament",
+    "form": "filament",
+    "material": "PETG with carbon fibre fill (PETG-CF)",
+    "manufacturer": "Prusa Research",
+    "supplier": "Prusa Research",
+    "product_url": "https://www.prusa3d.com/product/prusament-petg-carbon-fiber-black-1kg-nfc/",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.prusa3d.com/product/prusament-petg-carbon-fiber-black-1kg-nfc/ - filament diameter 1.75 mm, diameter tolerance +/-0.02 mm, package option 1000 g (filament weight per product name/option), read 2026-12-19",
+    "specs": {
+     "diameter_mm": {
+      "value": 1.75,
+      "unit": "mm"
+     },
+     "mass_g": {
+      "value": 1000,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "stock",
+   "body": {
+    "name": "prusament-pla-galaxy-silver-1kg",
+    "title": "Prusament PLA Galaxy Silver 1kg, 1.75 mm filament",
+    "form": "filament",
+    "material": "PLA",
+    "manufacturer": "Prusa Research",
+    "supplier": "Prusa Research",
+    "product_url": "https://www.prusa3d.com/product/prusament-pla-galaxy-silver-1kg-nfc/",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.prusa3d.com/product/prusament-pla-galaxy-silver-1kg-nfc/ - filament diameter 1.75 mm, diameter tolerance +/-0.02 mm, package option 1000 g (filament weight per product name/option), read 2026-12-19",
+    "specs": {
+     "diameter_mm": {
+      "value": 1.75,
+      "unit": "mm"
+     },
+     "mass_g": {
+      "value": 1000,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "stock",
+   "body": {
+    "name": "prusament-tpu-95a-jet-black-500g",
+    "title": "Prusament TPU 95A Jet Black 500g, 1.75 mm filament",
+    "form": "filament",
+    "material": "TPU, Shore 95A",
+    "manufacturer": "Prusa Research",
+    "supplier": "Prusa Research",
+    "product_url": "https://www.prusa3d.com/product/prusament-tpu-95a-jet-black-500g-nfc/",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.prusa3d.com/product/prusament-tpu-95a-jet-black-500g-nfc/ - filament diameter 1.75 mm, diameter tolerance +/-0.06 mm, package option 500 g (filament weight per product name/option), read 2026-12-19",
+    "specs": {
+     "diameter_mm": {
+      "value": 1.75,
+      "unit": "mm"
+     },
+     "mass_g": {
+      "value": 500,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "stock",
+   "body": {
+    "name": "prusament-pc-blend-urban-grey-900g",
+    "title": "Prusament PC Blend Urban Grey 900g, 1.75 mm filament",
+    "form": "filament",
+    "material": "polycarbonate blend",
+    "manufacturer": "Prusa Research",
+    "supplier": "Prusa Research",
+    "product_url": "https://www.prusa3d.com/product/prusament-pc-blend-urban-grey-970g/",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://www.prusa3d.com/product/prusament-pc-blend-urban-grey-970g/ - filament diameter 1.75 mm, diameter tolerance +/-0.04 mm, package option 900 g (filament weight per product name/option), read 2026-12-19",
+    "specs": {
+     "diameter_mm": {
+      "value": 1.75,
+      "unit": "mm"
+     },
+     "mass_g": {
+      "value": 900,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "stock",
+   "body": {
+    "name": "polymaker-polylite-pla-black-1kg",
+    "title": "PolyLite PLA, Black, 1.75 mm, 1 kg",
+    "form": "filament",
+    "material": "PLA",
+    "manufacturer": "Polymaker",
+    "supplier": "Polymaker",
+    "mpn": "PA02001",
+    "product_url": "https://shop.polymaker.com/products/polylite-pla",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://shop.polymaker.com/products/polylite-pla (and https://shop.polymaker.com/products/polylite-pla.js variant data) - diameter 1.75 mm, net weight 1 kg, variant SKU PA02001, read 2026-12-19",
+    "specs": {
+     "diameter_mm": {
+      "value": 1.75,
+      "unit": "mm"
+     },
+     "mass_g": {
+      "value": 1000,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "stock",
+   "body": {
+    "name": "polymaker-petg-black-1kg",
+    "title": "Polymaker PETG, Black, 1.75 mm, 1 kg",
+    "form": "filament",
+    "material": "PETG",
+    "manufacturer": "Polymaker",
+    "supplier": "Polymaker",
+    "mpn": "PB05001",
+    "product_url": "https://shop.polymaker.com/products/petg",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://shop.polymaker.com/products/petg (and https://shop.polymaker.com/products/petg.js variant data) - diameter 1.75 mm, net weight 1 kg, variant SKU PB05001, read 2026-12-19",
+    "specs": {
+     "diameter_mm": {
+      "value": 1.75,
+      "unit": "mm"
+     },
+     "mass_g": {
+      "value": 1000,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "stock",
+   "body": {
+    "name": "polymaker-polyflex-tpu95-black-750g",
+    "title": "PolyFlex TPU95, Black, 1.75 mm, 0.75 kg",
+    "form": "filament",
+    "material": "TPU, Shore 95A",
+    "manufacturer": "Polymaker",
+    "supplier": "Polymaker",
+    "mpn": "PD01001",
+    "product_url": "https://shop.polymaker.com/products/polyflex-tpu95",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://shop.polymaker.com/products/polyflex-tpu95 (and https://shop.polymaker.com/products/polyflex-tpu95.js variant data) - diameter 1.75 mm, net weight 0.75 kg, variant SKU PD01001, read 2026-12-19",
+    "specs": {
+     "diameter_mm": {
+      "value": 1.75,
+      "unit": "mm"
+     },
+     "mass_g": {
+      "value": 750,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "stock",
+   "body": {
+    "name": "polymaker-polymide-copa-black-750g",
+    "title": "PolyMide CoPA, Black, 1.75 mm, 0.75 kg",
+    "form": "filament",
+    "material": "copolyamide (nylon, PA)",
+    "manufacturer": "Polymaker",
+    "supplier": "Polymaker",
+    "mpn": "PG05001",
+    "product_url": "https://shop.polymaker.com/products/polymide-copa",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://shop.polymaker.com/products/polymide-copa (and https://shop.polymaker.com/products/polymide-copa.js variant data) - diameter 1.75 mm, net weight 0.75 kg, variant SKU PG05001, read 2026-12-19",
+    "specs": {
+     "diameter_mm": {
+      "value": 1.75,
+      "unit": "mm"
+     },
+     "mass_g": {
+      "value": 750,
+      "unit": "g"
+     }
+    }
+   }
+  },
+  {
+   "kind": "stock",
+   "body": {
+    "name": "polymaker-fiberon-pa6-cf20-black-1kg",
+    "title": "Fiberon PA6-CF20, Black, 1.75 mm, 1 kg",
+    "form": "filament",
+    "material": "PA6 nylon with 20% carbon fibre",
+    "manufacturer": "Polymaker",
+    "supplier": "Polymaker",
+    "mpn": "FG03003",
+    "product_url": "https://shop.polymaker.com/products/fiberon-pa6-cf20",
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://shop.polymaker.com/products/fiberon-pa6-cf20 (and https://shop.polymaker.com/products/fiberon-pa6-cf20.js variant data) - diameter 1.75 mm, net weight 1 kg, variant SKU FG03003, read 2026-12-19",
+    "specs": {
+     "diameter_mm": {
+      "value": 1.75,
+      "unit": "mm"
+     },
+     "mass_g": {
+      "value": 1000,
+      "unit": "g"
+     }
+    }
+   }
+  }
+ ]
+}

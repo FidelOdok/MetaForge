@@ -1,0 +1,576 @@
+{
+ "checked": "2026-12-19",
+ "source": "Regulator and standards-body pages read 2026-12-19: eCFR, Federal Register, EASA, UK CAA, ASTM, ISO, IEC, ETSI, RTCA, DoD ASSIST, EVS, Global Electronics Association (IPC)",
+ "entries": [
+  {
+   "kind": "standard",
+   "body": {
+    "name": "faa-14-cfr-part-107",
+    "title": "Small Unmanned Aircraft Systems",
+    "domain": "regulation",
+    "designation": "14 CFR Part 107",
+    "publisher": "Federal Aviation Administration (FAA)",
+    "status": "current",
+    "jurisdiction": "US",
+    "access": "free",
+    "url": "https://www.ecfr.gov/current/title-14/part-107",
+    "source_ref": "Full text of 14 CFR Part 107 via eCFR versioner API (current as of 2026-12-17), read 2026-12-19",
+    "clauses": [
+     {
+      "id": "107.12",
+      "title": "Remote pilot certificate",
+      "summary": "Flight controls may only be manipulated by a holder of a remote pilot certificate with a small UAS rating, or by someone under direct supervision of such a remote pilot in command who can take over immediately."
+     },
+     {
+      "id": "107.29",
+      "title": "Operation at night",
+      "summary": "Night operation needs a pilot trained/tested after 6 April 2021 and anti-collision lighting visible for at least 3 statute miles; the same lighting is required in civil twilight."
+     },
+     {
+      "id": "107.31",
+      "title": "Visual line of sight",
+      "summary": "The remote pilot (or a visual observer) must keep the aircraft in unaided sight throughout the flight to know its position, attitude and direction and to watch for traffic and hazards."
+     },
+     {
+      "id": "107.39",
+      "title": "Operation over human beings",
+      "summary": "No flight over people unless they take part in the operation, are under cover or in a stationary vehicle, or the operation meets one of the Subpart D categories."
+     },
+     {
+      "id": "107.51",
+      "title": "Operating limitations",
+      "summary": "Ground speed at most 87 knots (100 mph); altitude at most 400 ft AGL unless within 400 ft of a structure; visibility at least 3 statute miles; at least 500 ft below and 2,000 ft horizontally from clouds."
+     },
+     {
+      "id": "Subpart D",
+      "title": "Operations over human beings",
+      "summary": "Defines Categories 1-4 for flight over people, each with aircraft eligibility, declaration of compliance and labelling requirements."
+     }
+    ],
+    "source_kind": "standard"
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "faa-14-cfr-part-89",
+    "title": "Remote Identification of Unmanned Aircraft",
+    "domain": "regulation",
+    "designation": "14 CFR Part 89",
+    "publisher": "Federal Aviation Administration (FAA)",
+    "status": "current",
+    "jurisdiction": "US",
+    "access": "free",
+    "url": "https://www.ecfr.gov/current/title-14/part-89",
+    "source_ref": "Full text of 14 CFR Part 89 via eCFR versioner API (current as of 2026-12-17), read 2026-12-19",
+    "clauses": [
+     {
+      "id": "89.105",
+      "title": "Remote identification requirement",
+      "summary": "Since 16 September 2023 an unmanned aircraft may only fly in US airspace if it meets 89.110 (standard Remote ID) or 89.115 (broadcast module or FAA-recognised identification area), unless otherwise authorised."
+     },
+     {
+      "id": "89.110",
+      "title": "Standard remote identification UA",
+      "summary": "Must broadcast the 89.305 message elements from takeoff to shutdown, be listed on an FAA-accepted declaration of compliance, and land as soon as practicable if broadcasting stops."
+     },
+     {
+      "id": "89.115",
+      "title": "Alternative remote identification",
+      "summary": "A non-standard aircraft may fly with an FAA-accepted Remote ID broadcast module (serial listed on its registration) or only within an FAA-recognised identification area."
+     },
+     {
+      "id": "89.305",
+      "title": "Minimum message elements (standard)",
+      "summary": "Broadcast UA identity (serial number or session ID), control station latitude/longitude and geometric altitude, UA latitude/longitude, geometric altitude and velocity, a UTC time mark, and emergency status."
+     },
+     {
+      "id": "89.310",
+      "title": "Minimum performance (standard)",
+      "summary": "Pre-takeoff self-test that blocks takeoff if Remote ID fails, continuous in-flight monitoring with pilot notification, tamper resistance, error correction and synchronised time mark."
+     },
+     {
+      "id": "89.320",
+      "title": "Minimum performance (broadcast modules)",
+      "summary": "Module must determine take-off location, self-test and monitor with notification, resist tampering, use error correction and not interfere with other aircraft systems."
+     }
+    ],
+    "source_kind": "standard"
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "faa-part-108-bvlos-nprm",
+    "title": "Normalizing Unmanned Aircraft Systems Beyond Visual Line of Sight Operations (proposed 14 CFR Part 108)",
+    "domain": "regulation",
+    "designation": "FAA/TSA NPRM, FR Doc. 2025-14992 (proposed 14 CFR Part 108)",
+    "publisher": "Federal Aviation Administration (FAA) and Transportation Security Administration (TSA)",
+    "edition": "NPRM published 2025-08-07; comment period reopened 2026-01-28 (FR Doc. 2026-01644)",
+    "status": "proposed",
+    "jurisdiction": "US",
+    "access": "free",
+    "url": "https://www.federalregister.gov/documents/2025/08/07/2025-14992/normalizing-unmanned-aircraft-systems-beyond-visual-line-of-sight-operations",
+    "source_ref": "Federal Register API document 2025-14992 (abstract, publication date) and a search for any later final rule (none published in the Federal Register as of 2026-12-19), read 2026-12-19",
+    "clauses": [
+     {
+      "id": "Abstract",
+      "title": "Scope of the proposal",
+      "summary": "Proposes performance-based rules for designing and operating UAS beyond visual line of sight at low altitude, and for third-party services such as UAS Traffic Management, as directed by the FAA Reauthorization Act of 2024; TSA proposes matching security changes."
+     }
+    ],
+    "source_kind": "standard"
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "astm-f3411-22a",
+    "title": "Standard Specification for Remote ID and Tracking",
+    "domain": "aviation",
+    "designation": "ASTM F3411-22a",
+    "publisher": "ASTM International (Committee F38)",
+    "edition": "22a",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://store.astm.org/f3411-22a.html",
+    "source_ref": "ASTM store catalogue page (listed 'Active'; earlier versions F3411-22 and F3411-19 listed), read 2026-12-19; catalogue facts only",
+    "source_kind": "standard"
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "astm-f3548-21",
+    "title": "Standard Specification for UAS Traffic Management (UTM) UAS Service Supplier (USS) Interoperability",
+    "domain": "aviation",
+    "designation": "ASTM F3548-21",
+    "publisher": "ASTM International (Committee F38)",
+    "edition": "21",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://store.astm.org/f3548-21.html",
+    "source_ref": "ASTM store catalogue page (listed 'Active'), read 2026-12-19; catalogue facts only",
+    "source_kind": "standard"
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "eu-2019-947",
+    "title": "Commission Implementing Regulation (EU) 2019/947 on the rules and procedures for the operation of unmanned aircraft",
+    "domain": "regulation",
+    "designation": "Regulation (EU) 2019/947",
+    "publisher": "European Commission (EASA guidance)",
+    "status": "current",
+    "jurisdiction": "EU",
+    "access": "free",
+    "url": "https://www.easa.europa.eu/en/the-agency/faqs/open-category",
+    "source_ref": "EASA FAQ 'Understanding the open category' and EASA Drones Rules & Standards page (applicable since 31 December 2020 in EU Member States, Norway and Liechtenstein), read 2026-12-19; EUR-Lex refused automated reading so the legal text itself was not read",
+    "clauses": [
+     {
+      "id": "Art. 4 / Annex Part A",
+      "title": "Open category",
+      "summary": "No prior authorisation; MTOM below 25 kg; visual line of sight (or UA observer); height at most 120 m; no dangerous goods or dropping material; no flight over uninvolved people beyond what the subcategory allows."
+     },
+     {
+      "id": "UAS.OPEN.020-040",
+      "title": "Subcategories A1, A2, A3",
+      "summary": "A1: C0/C1 or under-250 g aircraft, no flight over assemblies of people; A2: C2 aircraft kept a safe distance from uninvolved people (30 m horizontally, reducible to 5 m in low-speed mode); A3: C3/C4 or privately built up to 25 kg, at least 150 m from residential, commercial or industrial areas."
+     },
+     {
+      "id": "Registration",
+      "title": "Operator registration",
+      "summary": "Operators register with their national aviation authority and display the registration number on the aircraft, also uploading it to the remote ID system where fitted."
+     }
+    ],
+    "source_kind": "standard"
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "eu-2019-945",
+    "title": "Commission Delegated Regulation (EU) 2019/945 on unmanned aircraft systems and on third-country operators of unmanned aircraft systems",
+    "domain": "regulation",
+    "designation": "Regulation (EU) 2019/945",
+    "publisher": "European Commission (EASA guidance)",
+    "status": "current",
+    "jurisdiction": "EU",
+    "access": "free",
+    "url": "https://easa.europa.eu/en/domains/drones-air-mobility/rules-standards",
+    "source_ref": "EASA Drones Rules & Standards page and EASA open-category FAQ (class marks C0-C4 and Annex Parts 1-5), read 2026-12-19; EUR-Lex refused automated reading so the legal text itself was not read",
+    "clauses": [
+     {
+      "id": "Annex Parts 1-5",
+      "title": "Class marks C0-C4 (mass limits)",
+      "summary": "C0 below 250 g; C1 below 900 g; C2 below 4 kg; C3 and C4 below 25 kg; each class carries its own product requirements and determines the open subcategory it may fly in."
+     }
+    ],
+    "source_kind": "standard"
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "uk-caa-uas-class-marks",
+    "title": "UK class marks for drones and model aircraft (UK0-UK6)",
+    "domain": "regulation",
+    "designation": "UK class marks UK0-UK6 (UK Regulation 2019/945 Parts 1-5, 16, 17)",
+    "publisher": "UK Civil Aviation Authority (CAA)",
+    "status": "current",
+    "jurisdiction": "UK",
+    "access": "free",
+    "url": "https://www.caa.co.uk/drones/getting-started-with-drones-and-model-aircraft/class-marks/",
+    "source_ref": "CAA class marks page, read 2026-12-19",
+    "clauses": [
+     {
+      "id": "Applicability",
+      "title": "New models from 1 January 2026",
+      "summary": "Any new drone or model aircraft model placed on the UK market from 1 January 2026 must carry a UK class mark."
+     },
+     {
+      "id": "Mass limits",
+      "title": "UK0-UK6",
+      "summary": "UK0 below 250 g; UK1 below 900 g; UK2 below 4 kg; UK3 below 25 kg and under 3 m maximum dimension; UK4 and UK5 below 25 kg; UK6 below 25 kg and under 3 m; UK5 and UK6 need a CAA operational authorisation."
+     },
+     {
+      "id": "Transition",
+      "title": "EU C-class recognition",
+      "summary": "Until 31 December 2027 a C-class aircraft can be flown as the corresponding UK class; from 1 January 2028 it is treated as a legacy aircraft and flown by weight."
+     }
+    ],
+    "source_kind": "standard"
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "uk-caa-cap-722",
+    "title": "CAP 722: Unmanned Aircraft System Operations in UK Airspace - Guidance",
+    "domain": "aviation",
+    "designation": "CAP 722",
+    "publisher": "UK Civil Aviation Authority (CAA)",
+    "edition": "Edition 9, Amendment 2 (version 9.2), 16 April 2024",
+    "status": "current",
+    "jurisdiction": "UK",
+    "access": "free",
+    "url": "https://www.caa.co.uk/data-and-publications/publications/documents/content/cap-722/",
+    "source_ref": "CAA publication page (status 'Current', PDF download offered with no charge shown), read 2026-12-19",
+    "clauses": [
+     {
+      "id": "Scope",
+      "title": "Purpose",
+      "summary": "Guidance and policy on operating unmanned aircraft systems in the UK for anyone developing or operating them; the pre-defined risk assessment material now sits in a separate CAP document."
+     }
+    ],
+    "source_kind": "standard"
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "en-4709-002-2023",
+    "title": "Aerospace series - Unmanned Aircraft Systems - Part 002: Direct Remote identification",
+    "domain": "aviation",
+    "designation": "EN 4709-002:2023",
+    "publisher": "CEN / ASD-STAN",
+    "edition": "2023 (EVS-EN 4709-002:2023 valid from 2023-11-01)",
+    "status": "current",
+    "jurisdiction": "EU",
+    "access": "paid",
+    "url": "https://evs.ee/en/evs-en-4709-002-2023",
+    "source_ref": "Estonian Centre for Standardisation catalogue page for the identical EVS-EN 4709-002:2023, read 2026-12-19",
+    "clauses": [
+     {
+      "id": "Scope",
+      "title": "Direct remote ID means of compliance",
+      "summary": "Gives a means of compliance with the direct remote identification requirements of Regulation (EU) 2019/945: an open, documented broadcast receivable by existing mobile devices in range without infrastructure, carrying UA serial number, navigation data, operational status and operator registration number; it does not protect confidentiality or integrity of the broadcast."
+     },
+     {
+      "id": "OJ listing restriction",
+      "title": "Partial presumption of conformity",
+      "summary": "Per the catalogue note, the standard does not confer presumption of conformity for certain direct remote identification broadcast requirements of Regulation (EU) 2019/945."
+     }
+    ],
+    "source_kind": "standard"
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "ipc-whma-a-620f",
+    "title": "Requirements and Acceptance for Cable and Wire Harness Assemblies",
+    "domain": "manufacturing",
+    "designation": "IPC/WHMA-A-620F",
+    "publisher": "Global Electronics Association (IPC) / WHMA",
+    "edition": "Revision F, October 2025 (supersedes A-620E, October 2022)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://www.electronics.org/TOC/IPC-WHMA-A-620F-TOC.pdf",
+    "source_ref": "Publisher's free table-of-contents PDF (cover, supersedes list, date), read 2026-12-19; catalogue facts only - the publisher prohibits AI/text-mining use of its standards content, so no clause summaries",
+    "source_kind": "standard"
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "ipc-a-610j",
+    "title": "Acceptability of Electronic Assemblies",
+    "domain": "manufacturing",
+    "designation": "IPC-A-610J",
+    "publisher": "Global Electronics Association (IPC)",
+    "edition": "Revision J (release announced 2024-04-08)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://www.electronics.org/news-release/ipc-releases-j-revisions-two-leading-standards-electronics-assembly",
+    "source_ref": "Publisher news release 'IPC Releases J Revisions to Two Leading Standards for Electronics Assembly' (2024-04-08), read 2026-12-19; catalogue facts only",
+    "source_kind": "standard"
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "ipc-2221c",
+    "title": "Generic Standard on Printed Board Design",
+    "domain": "electrical",
+    "designation": "IPC-2221C",
+    "publisher": "Global Electronics Association (IPC)",
+    "edition": "Revision C (supersedes IPC-2221B, November 2012)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://www.electronics.org/TOC/IPC-2221C-TOC.pdf",
+    "source_ref": "Publisher's free table-of-contents PDF (cover and supersedes note; release date not printed there), read 2026-12-19; catalogue facts only",
+    "source_kind": "standard"
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "rtca-do-160g",
+    "title": "Environmental Conditions and Test Procedures for Airborne Equipment",
+    "domain": "aviation",
+    "designation": "RTCA DO-160G",
+    "publisher": "RTCA, Inc.",
+    "edition": "G (2010)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://www.rtca.org/do-160/",
+    "source_ref": "RTCA DO-160 page (DO-160G is current, published 2010; page says DO-160H is planned), read 2026-12-19; catalogue facts only",
+    "source_kind": "standard"
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "mil-std-810h",
+    "title": "Environmental Engineering Considerations and Laboratory Tests",
+    "domain": "environmental",
+    "designation": "MIL-STD-810H w/Change 1",
+    "publisher": "US Department of Defense",
+    "edition": "Revision H, Change 1 (incorporated), 18 May 2022",
+    "status": "current",
+    "jurisdiction": "US",
+    "access": "free",
+    "url": "https://standards.nasa.gov/node/1729",
+    "source_ref": "DoD ASSIST QuickSearch document details for MIL-STD-810 (https://quicksearch.dla.mil/qsDocDetails.aspx, ident_number 35978: status Active, Revision H Change 1 dated 18-MAY-2022, Distribution Statement A, next review 17-MAY-2027) and NASA Technical Standards System endorsement page, read 2026-12-19",
+    "source_kind": "standard"
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iec-62133-2",
+    "title": "Secondary cells and batteries containing alkaline or other non-acid electrolytes - Safety requirements for portable sealed secondary cells, and for batteries made from them, for use in portable applications - Part 2: Lithium systems",
+    "domain": "safety",
+    "designation": "IEC 62133-2:2017+AMD1:2021 CSV",
+    "publisher": "International Electrotechnical Commission (IEC)",
+    "edition": "1.0 (2017-02-07), consolidated with Amendment 1:2021",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://webstore.iec.ch/en/publication/32662",
+    "source_ref": "IEC Webstore publication page (abstract), read 2026-12-19",
+    "clauses": [
+     {
+      "id": "Scope",
+      "title": "Lithium portable cells and batteries",
+      "summary": "Requirements and tests for the safe operation of portable sealed lithium secondary cells and batteries under intended use and reasonably foreseeable misuse; the 2017 edition split nickel systems into Part 1 and added coin-cell requirements and vibration and shock tests."
+     }
+    ],
+    "source_kind": "standard"
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "us-49-cfr-173-185-lithium",
+    "title": "Lithium cells and batteries (US hazmat transport; requires UN Manual of Tests and Criteria sub-section 38.3)",
+    "domain": "regulation",
+    "designation": "49 CFR 173.185",
+    "publisher": "Pipeline and Hazardous Materials Safety Administration (PHMSA), US DOT",
+    "status": "current",
+    "jurisdiction": "US",
+    "access": "free",
+    "url": "https://www.ecfr.gov/current/title-49/section-173.185",
+    "source_ref": "Full text of 49 CFR 173.185 via eCFR versioner API (current as of 2026-12-17), read 2026-12-19; the UNECE page for the UN Manual of Tests and Criteria refused automated reading",
+    "clauses": [
+     {
+      "id": "173.185(a)(1)",
+      "title": "UN 38.3 type testing",
+      "summary": "Every lithium cell or battery must be of a type proven to meet UN Manual of Tests and Criteria Part III sub-section 38.3, even if built from tested cells; a single-cell battery is treated as a cell."
+     },
+     {
+      "id": "173.185(a)(2)",
+      "title": "Test records",
+      "summary": "Manufacturers must keep a record of satisfactory completion of testing for as long as the design is shipped plus one year and make it available to authorities on request."
+     },
+     {
+      "id": "173.185(a)(3)",
+      "title": "Test summary",
+      "summary": "Manufacturers and later distributors of cells or batteries made on or after 1 January 2008 must make a test summary available with manufacturer and test-lab identification and the other listed elements."
+     }
+    ],
+    "source_kind": "standard"
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "etsi-en-300-328",
+    "title": "Wideband transmission systems; Data transmission equipment operating in the 2,4 GHz band; Harmonised Standard for access to radio spectrum",
+    "domain": "radio",
+    "designation": "ETSI EN 300 328 V2.2.2 (2019-07)",
+    "publisher": "ETSI",
+    "edition": "V2.2.2 (2019-07)",
+    "status": "current",
+    "jurisdiction": "EU",
+    "access": "free",
+    "url": "https://www.etsi.org/deliver/etsi_en/300300_300399/300328/02.02.02_60/en_300328v020202p.pdf",
+    "source_ref": "ETSI deliver PDF (latest version in the ETSI deliver directory), read 2026-12-19",
+    "clauses": [
+     {
+      "id": "1",
+      "title": "Scope",
+      "summary": "Covers wideband data transmission equipment (excluding UWB) transmitting and receiving in 2 400-2 483,5 MHz, including spectrum-sharing requirements; Annex A maps it to Article 3.2 of the Radio Equipment Directive 2014/53/EU."
+     },
+     {
+      "id": "4.3.1.2 / 4.3.2.2",
+      "title": "RF output power",
+      "summary": "Mean e.i.r.p. during a burst must not exceed 20 dBm for both FHSS and non-FHSS equipment (or the lower declared value for non-adaptive equipment)."
+     }
+    ],
+    "source_kind": "standard"
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "etsi-en-301-893",
+    "title": "5 GHz WAS/RLAN; Harmonised Standard for access to radio spectrum",
+    "domain": "radio",
+    "designation": "ETSI EN 301 893 V2.2.1 (2024-11)",
+    "publisher": "ETSI",
+    "edition": "V2.2.1 (2024-11)",
+    "status": "current",
+    "jurisdiction": "EU",
+    "access": "free",
+    "url": "https://www.etsi.org/deliver/etsi_en/301800_301899/301893/02.02.01_60/en_301893v020201p.pdf",
+    "source_ref": "ETSI deliver PDF (latest published version in the ETSI deliver directory), read 2026-12-19",
+    "clauses": [
+     {
+      "id": "1",
+      "title": "Scope",
+      "summary": "Technical characteristics and test methods for wireless access systems including RLAN in 5 150-5 350 MHz and 5 470-5 725 MHz; Annex B covers 5 725-5 850 MHz (sub-band 4), whose use depends on national conditions."
+     }
+    ],
+    "source_kind": "standard"
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "fcc-47-cfr-part-15",
+    "title": "Radio Frequency Devices",
+    "domain": "radio",
+    "designation": "47 CFR Part 15",
+    "publisher": "Federal Communications Commission (FCC)",
+    "status": "current",
+    "jurisdiction": "US",
+    "access": "free",
+    "url": "https://www.ecfr.gov/current/title-47/part-15",
+    "source_ref": "Full text of 47 CFR Part 15 via eCFR versioner API, read 2026-12-19",
+    "clauses": [
+     {
+      "id": "15.1",
+      "title": "Scope",
+      "summary": "Sets the rules under which intentional, unintentional and incidental radiators may operate without an individual licence, plus technical, administrative and marketing conditions."
+     },
+     {
+      "id": "15.201",
+      "title": "Equipment authorization (intentional radiators)",
+      "summary": "Most intentional radiators must be certified by a Telecommunication Certification Body before marketing."
+     },
+     {
+      "id": "15.247",
+      "title": "902-928 MHz, 2400-2483.5 MHz, 5725-5850 MHz",
+      "summary": "Frequency-hopping and digitally modulated transmitters; peak conducted output power at most 1 W for digital modulation and for 2.4 GHz hoppers with at least 75 channels (0.125 W for other 2.4 GHz hoppers)."
+     },
+     {
+      "id": "15.407",
+      "title": "U-NII devices (5 GHz)",
+      "summary": "Power limits for 5 GHz U-NII bands, e.g. outdoor access points in 5.15-5.25 GHz limited to 1 W conducted with antenna gain up to 6 dBi and 17 dBm/MHz PSD."
+     }
+    ],
+    "source_kind": "standard"
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iso-21384-3-2026",
+    "title": "Uncrewed aircraft systems - Part 3: Operational procedures",
+    "domain": "aviation",
+    "designation": "ISO 21384-3:2026",
+    "publisher": "ISO (ISO/TC 20/SC 16)",
+    "edition": "3 (published 2026-08-07)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://committee.iso.org/standard/88660.html",
+    "source_ref": "ISO catalogue page (stage 60.60, published), read 2026-12-19",
+    "clauses": [
+     {
+      "id": "Scope",
+      "title": "Commercial UAS operations",
+      "summary": "Requirements for safe commercial operation of uncrewed aircraft systems of any size, application or location, including the external safety-critical command and control (C2) link service."
+     }
+    ],
+    "source_kind": "standard"
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iso-21384-3-2023",
+    "title": "Unmanned aircraft systems - Part 3: Operational procedures",
+    "domain": "aviation",
+    "designation": "ISO 21384-3:2023",
+    "publisher": "ISO (ISO/TC 20/SC 16)",
+    "edition": "2 (published 2023-10-02)",
+    "status": "withdrawn",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://committee.iso.org/standard/80124.html",
+    "source_ref": "ISO catalogue page (stage 95.99, withdrawn 2026-08-07, replaced by ISO 21384-3:2026), read 2026-12-19",
+    "source_kind": "standard"
+   }
+  }
+ ]
+}

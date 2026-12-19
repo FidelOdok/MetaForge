@@ -1826,6 +1826,24 @@ async def _init_orchestrator(app: FastAPI) -> None:
             seed_component_models(_component_catalog_of())
         except Exception as exc:  # noqa: BLE001 - a seed failure must not stop the gateway
             logger.warning("component_seed_failed", error=str(exc))
+        # FORGE-946: the ergonomic limits shipped in twin_core/library/data were never
+        # loaded. Idempotent by name; never overwrites.
+        try:
+            from api_gateway.library.catalog_routes import get_catalog as _ergo_catalog_of
+            from twin_core.library.ergonomic_limits import seed_ergonomic_limits
+
+            seed_ergonomic_limits(_ergo_catalog_of())
+        except Exception as exc:  # noqa: BLE001 - a seed failure must not stop the gateway
+            logger.warning("ergonomic_seed_failed", error=str(exc))
+        # FORGE-445: stock, standards, software and tools, each citing its source.
+        # Idempotent by kind and name; never overwrites.
+        try:
+            from api_gateway.library.catalog_routes import get_catalog as _ref_catalog_of
+            from twin_core.library.reference_seed import seed_reference
+
+            seed_reference(_ref_catalog_of())
+        except Exception as exc:  # noqa: BLE001 - a seed failure must not stop the gateway
+            logger.warning("reference_seed_failed", error=str(exc))
         # FORGE-446: this process resolves material names against its own catalog.
         from api_gateway.library.catalog_routes import get_catalog
         from twin_core.library.material_resolver import catalog_source, install_material_source

@@ -215,6 +215,15 @@ READ_ONLY: frozenset[str] = frozenset(
         # FORGE-934: protocol reads.
         "library.list_protocols",
         "library.get_protocol",
+        # FORGE-445: stock, standard, software and tool reads.
+        "library.list_stock",
+        "library.get_stock",
+        "library.list_standards",
+        "library.get_standard",
+        "library.list_software",
+        "library.get_software",
+        "library.list_tools",
+        "library.get_tool",
         # FORGE-936: values worked out from a part's printed figures; a read.
         "library.derived_properties",
         # FORGE-895: one search across every library kind.
@@ -551,6 +560,14 @@ ADDITIVE: frozenset[str] = frozenset(
         "library.update_ergonomic_limit",
         "library.register_protocol",
         "library.update_protocol",
+        "library.register_stock",
+        "library.update_stock",
+        "library.register_standard",
+        "library.update_standard",
+        "library.register_software",
+        "library.update_software",
+        "library.register_tool",
+        "library.update_tool",
         "library.register_organisation",
         "library.update_organisation",
         # FORGE-899: a distributor part registered in the library. Held.

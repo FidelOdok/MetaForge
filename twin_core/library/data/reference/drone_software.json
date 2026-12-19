@@ -1,0 +1,253 @@
+{
+ "checked": "2026-12-19",
+ "source": "Each project's own GitHub repository: the licence GitHub detects, the homepage, primary language and latest release. Protocol names are this library's protocol entries the project's own documentation lists as supported.",
+ "entries": [
+  {
+   "kind": "software",
+   "body": {
+    "name": "px4_autopilot",
+    "title": "PX4 Autopilot",
+    "category": "flight_stack",
+    "maintainer": "Dronecode Foundation (PX4 project)",
+    "licence": "BSD-3-Clause",
+    "repository_url": "https://github.com/PX4/PX4-Autopilot",
+    "languages": [
+     "C++"
+    ],
+    "protocols": [
+     "mavlink-2",
+     "ulog-px4",
+     "uxrce-dds-bridge-px4",
+     "dronecan-uavcan-v0"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://github.com/PX4/PX4-Autopilot repository metadata, licence and latest release as GitHub reports them, read 2026-12-19",
+    "homepage": "https://px4.io",
+    "latest_release": "v1.18.0",
+    "release_date": "2026-11-24"
+   }
+  },
+  {
+   "kind": "software",
+   "body": {
+    "name": "ardupilot",
+    "title": "ArduPilot (Copter, Plane, Rover, Sub)",
+    "category": "flight_stack",
+    "maintainer": "ArduPilot project",
+    "licence": "GPL-3.0",
+    "repository_url": "https://github.com/ArduPilot/ardupilot",
+    "languages": [
+     "C++"
+    ],
+    "protocols": [
+     "mavlink-2",
+     "ardupilot-dataflash-bin-log",
+     "dronecan-uavcan-v0",
+     "ardupilot-dds-ros-2-ap-dds"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://github.com/ArduPilot/ardupilot repository metadata, licence and latest release as GitHub reports them, read 2026-12-19",
+    "homepage": "https://ardupilot.org"
+   }
+  },
+  {
+   "kind": "software",
+   "body": {
+    "name": "betaflight",
+    "title": "Betaflight",
+    "category": "flight_stack",
+    "maintainer": "Betaflight project",
+    "licence": "GPL-3.0",
+    "repository_url": "https://github.com/betaflight/betaflight",
+    "languages": [
+     "C"
+    ],
+    "protocols": [
+     "msp-v2",
+     "betaflight-blackbox"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://github.com/betaflight/betaflight repository metadata, licence and latest release as GitHub reports them, read 2026-12-19",
+    "latest_release": "2026.12.2",
+    "release_date": "2026-12-10"
+   }
+  },
+  {
+   "kind": "software",
+   "body": {
+    "name": "inav",
+    "title": "INAV",
+    "category": "flight_stack",
+    "maintainer": "INAV project",
+    "licence": "GPL-3.0",
+    "repository_url": "https://github.com/iNavFlight/inav",
+    "languages": [
+     "C"
+    ],
+    "protocols": [
+     "msp-v2",
+     "mavlink-2"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://github.com/iNavFlight/inav repository metadata, licence and latest release as GitHub reports them, read 2026-12-19",
+    "homepage": "https://inavflight.github.io",
+    "latest_release": "9.1.0",
+    "release_date": "2026-07-09"
+   }
+  },
+  {
+   "kind": "software",
+   "body": {
+    "name": "expresslrs",
+    "title": "ExpressLRS",
+    "category": "rc_firmware",
+    "maintainer": "ExpressLRS project",
+    "licence": "GPL-3.0",
+    "repository_url": "https://github.com/ExpressLRS/ExpressLRS",
+    "languages": [
+     "C"
+    ],
+    "protocols": [
+     "expresslrs-over-the-air-protocol",
+     "crsf-receiver-to-fc-rc-link",
+     "expresslrs-backpack"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://github.com/ExpressLRS/ExpressLRS repository metadata, licence and latest release as GitHub reports them, read 2026-12-19",
+    "latest_release": "4.1.0",
+    "release_date": "2026-07-17"
+   }
+  },
+  {
+   "kind": "software",
+   "body": {
+    "name": "bluejay",
+    "title": "Bluejay ESC firmware",
+    "category": "esc_firmware",
+    "maintainer": "Bird Sanctuary (Bluejay project)",
+    "licence": "GPL-3.0",
+    "repository_url": "https://github.com/bird-sanctuary/bluejay",
+    "languages": [
+     "Assembly"
+    ],
+    "protocols": [
+     "bluejay",
+     "dshot150-300-600",
+     "bidirectional-dshot-erpm"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://github.com/bird-sanctuary/bluejay repository metadata, licence and latest release as GitHub reports them, read 2026-12-19",
+    "latest_release": "v0.21.0",
+    "release_date": "2024-07-19"
+   }
+  },
+  {
+   "kind": "software",
+   "body": {
+    "name": "am32",
+    "title": "AM32 ESC firmware",
+    "category": "esc_firmware",
+    "maintainer": "AM32 project",
+    "licence": "GPL-3.0",
+    "repository_url": "https://github.com/am32-firmware/AM32",
+    "languages": [
+     "C"
+    ],
+    "protocols": [
+     "am32-configuration",
+     "dshot150-300-600",
+     "bidirectional-dshot-erpm"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://github.com/am32-firmware/AM32 repository metadata, licence and latest release as GitHub reports them, read 2026-12-19",
+    "latest_release": "v2.22",
+    "release_date": "2026-11-07"
+   }
+  },
+  {
+   "kind": "software",
+   "body": {
+    "name": "qgroundcontrol",
+    "title": "QGroundControl",
+    "category": "ground_station",
+    "maintainer": "Dronecode Foundation (MAVLink project)",
+    "licence": "Apache-2.0",
+    "repository_url": "https://github.com/mavlink/qgroundcontrol",
+    "languages": [
+     "C++"
+    ],
+    "protocols": [
+     "mavlink-2"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://github.com/mavlink/qgroundcontrol repository metadata, licence and latest release as GitHub reports them, read 2026-12-19",
+    "homepage": "https://qgroundcontrol.io",
+    "latest_release": "v5.1.5",
+    "release_date": "2026-10-01"
+   }
+  },
+  {
+   "kind": "software",
+   "body": {
+    "name": "mission_planner",
+    "title": "Mission Planner",
+    "category": "ground_station",
+    "maintainer": "ArduPilot project",
+    "licence": "GPL-3.0",
+    "repository_url": "https://github.com/ArduPilot/MissionPlanner",
+    "languages": [
+     "C#"
+    ],
+    "protocols": [
+     "mavlink-2"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://github.com/ArduPilot/MissionPlanner repository metadata, licence and latest release as GitHub reports them, read 2026-12-19",
+    "homepage": "https://ardupilot.org/planner/",
+    "latest_release": "MissionPlanner1.3.83",
+    "release_date": "2025-09-10"
+   }
+  },
+  {
+   "kind": "software",
+   "body": {
+    "name": "libcanard_dronecan",
+    "title": "libcanard (DroneCAN)",
+    "category": "protocol_library",
+    "maintainer": "DroneCAN project",
+    "licence": "MIT",
+    "repository_url": "https://github.com/dronecan/libcanard",
+    "languages": [
+     "C++"
+    ],
+    "protocols": [
+     "dronecan-uavcan-v0"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://github.com/dronecan/libcanard repository metadata, licence and latest release as GitHub reports them, read 2026-12-19"
+   }
+  },
+  {
+   "kind": "software",
+   "body": {
+    "name": "mavsdk",
+    "title": "MAVSDK",
+    "category": "protocol_library",
+    "maintainer": "Dronecode Foundation (MAVLink project)",
+    "licence": "BSD-3-Clause",
+    "repository_url": "https://github.com/mavlink/MAVSDK",
+    "languages": [
+     "C++"
+    ],
+    "protocols": [
+     "mavlink-2"
+    ],
+    "source_kind": "manufacturer_spec",
+    "source_ref": "https://github.com/mavlink/MAVSDK repository metadata, licence and latest release as GitHub reports them, read 2026-12-19",
+    "homepage": "https://mavsdk.mavlink.io",
+    "latest_release": "v4.6.0",
+    "release_date": "2026-12-18"
+   }
+  }
+ ]
+}

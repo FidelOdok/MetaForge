@@ -135,6 +135,10 @@ class RemoteMachineLibrary:
             "appearance": "appearances",
             "ergonomic_limit": "ergonomic-limits",
             "protocol": "protocols",
+            "stock": "stock",
+            "standard": "standards",
+            "software": "software",
+            "tool": "tools",
         }[kind]
 
     async def search(self, arguments: dict[str, Any]) -> dict[str, Any]:
@@ -272,6 +276,10 @@ _CATALOG_PATHS = {
     "ergonomic_limit": "ergonomic-limits",
     "protocol": "protocols",
     "organisation": "organisations",
+    "stock": "stock",
+    "standard": "standards",
+    "software": "software",
+    "tool": "tools",
 }
 
 
