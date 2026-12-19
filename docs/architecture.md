@@ -959,7 +959,7 @@ rest of the library, searched by `library.search`, and served at
 with the
 `library.list_*`, `get_*`, `register_*` and `update_*` tools. A seed in
 `twin_core/library/data/reference/` (`reference_seed.py`) adds what the
-library lacks by kind and name and never overwrites. It holds 1,650 entries,
+library lacks by kind and name and never overwrites. It holds 1,815 entries,
 each read from its maker's, publisher's, regulator's or repository's own page
 on the day recorded: 859 drone software projects from the MetaForge drone
 software survey (licence, last commit and activity read from each
@@ -972,7 +972,10 @@ graphite sheet, and 1.75 mm filaments from four makers); 209 tools (crimpers by 
 family from JST, Molex, TE, Engineer, IWISS and HOZAN, strippers, soldering
 and rework, debug probes, USB-UART adapters, chargers, bench supplies,
 meters, oscilloscopes, logic analysers, harness and hipot testers, thrust
-stands, calipers and torque drivers); and 198 standards and regulations (FAA
+stands, calipers and torque drivers); 165 consumables from 21 makers
+(solder, flux, adhesives, thread lockers, conformal coatings, potting,
+thermal interface materials, tapes, desiccants, labels, sealants, lubricants,
+cleaners); and 198 standards and regulations (FAA
 Parts 107, 89 and the proposed 108, SORA 2.5, Canadian, Australian and
 Japanese drone rules, EMC, radio, product and battery safety, machinery and
 robot safety, IoT cyber security (EN 303 645, PSTI, the Cyber Resilience Act),
