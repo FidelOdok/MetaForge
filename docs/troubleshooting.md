@@ -408,6 +408,7 @@ call it with no shell:
 "code": {
   "build_sha": "97020586ec2b",
   "source_sha": "4f1ac0b77e91",
+  "running_sha": "97020586ec2b",
   "stale": true,
   "result": "stale",
   "reloads": false
@@ -417,14 +418,23 @@ call it with no shell:
 A stale process reports `"status": "stale"` rather than `"healthy"`: it
 answers every request correctly, for code nobody is reading.
 
-Two caveats worth knowing before you trust it:
+`running_sha` is the commit the process actually executes: the mounted
+checkout's (`source_sha`) when it hot-reloads, the image's (`build_sha`)
+when it does not. The report's top-level `version` is always the image's
+(`version_of: "image"`), and `runs` says whether the process runs the image
+or the mounted checkout, so a hot-reloading stack on an old image is not
+mistaken for old code.
 
-- `result: "unknown"` means the image was built without
-  `--build-arg METAFORGE_BUILD_SHA=$(git rev-parse HEAD)`, so the check
-  cannot run at all. CI passes it; a hand-built image may not.
-- `reloads: true` (the gateway) never reports stale, because for a
-  supervised process a difference between the two SHAs is expected and
-  transient.
+Caveats worth knowing before you trust it:
+
+- `result: "unknown"` means the question cannot be answered, and it is never
+  reported as `current`. Either the image was built without
+  `--build-arg METAFORGE_BUILD_SHA=$(git rev-parse HEAD)` (CI passes it; a
+  hand-built image may not), or the process hot-reloads a checkout whose
+  `.git` is not mounted, so the commit it runs cannot be read. Mount the
+  checkout's `.git` read-only at the source root to fix the second.
+- `reloads: true` never reports stale, because for a supervised process a
+  difference between the two SHAs is expected and transient.
 
 Prometheus carries the same thing as
 `metaforge_mcp_code_version_check_total{result="stale"}`, which is what

@@ -56,6 +56,26 @@ class TestStalenessIsOnlyClaimedWhenProven:
         assert CodeVersion(build_sha=_A, source_sha=_B, reloads=True).stale is False
         assert CodeVersion(build_sha=_A, source_sha=_B, reloads=True).result == "current"
 
+    def test_a_reloading_process_with_no_readable_checkout_is_unknown(self) -> None:
+        """FORGE-951: it runs the mount, whose commit nobody can read here, so
+        the image's build SHA says nothing about the code in use. Reporting
+        "current" made a live local stack look weeks old and called an
+        unknown a pass."""
+        version = CodeVersion(build_sha=_A, source_sha=None, reloads=True)
+        assert version.result == "unknown"
+        assert version.stale is False
+        report = version.report()
+        assert report["running_sha"] == "unknown"
+        assert "cannot be read" in str(report["detail"])
+
+    def test_running_sha_is_the_mount_when_reloading_and_the_image_when_not(self) -> None:
+        assert CodeVersion(build_sha=_A, source_sha=_B, reloads=True).running_sha == _B
+        assert CodeVersion(build_sha=_A, source_sha=_B, reloads=False).running_sha == _A
+        assert (
+            CodeVersion(build_sha=_A, source_sha=_B, reloads=True).report()["running_sha"]
+            == (_B[:12])
+        )
+
 
 class TestTheReportSaysWhatToDo:
     def test_a_stale_report_names_the_fix_and_the_symptoms(self) -> None:
