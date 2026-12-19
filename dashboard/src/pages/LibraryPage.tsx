@@ -17,6 +17,7 @@ import { useToast } from '../components/ui/Toast';
 import { PartPreview, activeMakerModel } from '../components/library/PartPreview';
 import { OrganisationsTab, OrgStatusBadge } from '../components/library/OrganisationsTab';
 import { LibrarySearch } from '../components/library/LibrarySearch';
+import { ReferenceTab } from '../components/library/ReferenceTab';
 import { DerivedValues, PerformanceTables, hasDerivable } from '../components/library/Performance';
 import {
   LifecycleBadge,
@@ -36,6 +37,7 @@ import {
   listMachines,
   listMaterials,
   listOrganisations,
+  listReference,
   type LibraryComponent,
   type LibraryMachine,
   type LibraryMaterial,
@@ -44,13 +46,29 @@ import {
   type SourcedValue,
 } from '../api/endpoints/library';
 
-type Tab = 'components' | 'organisations' | 'materials' | 'machines';
+type Tab =
+  | 'components'
+  | 'organisations'
+  | 'materials'
+  | 'machines'
+  | 'stock'
+  | 'standards'
+  | 'software'
+  | 'tools';
 const TABS: Array<[Tab, string]> = [
   ['components', 'Components'],
   ['organisations', 'Organisations'],
   ['materials', 'Materials'],
+  ['stock', 'Stock'],
   ['machines', 'Machines'],
+  ['tools', 'Tools'],
+  ['software', 'Software'],
+  ['standards', 'Standards'],
 ];
+/** FORGE-445: the reference kind each of these tabs shows. */
+const REFERENCE_TABS = { stock: 'stock', standards: 'standard', software: 'software', tools: 'tool' } as const;
+type ReferenceTabName = keyof typeof REFERENCE_TABS;
+const isReferenceTab = (t: Tab): t is ReferenceTabName => t in REFERENCE_TABS;
 
 /** A title the research import marked as a part being discontinued. */
 const ENDING = /^\[ENDING[^\]]*\]\s*/;
@@ -585,6 +603,11 @@ export function LibraryPage() {
   const materials = useQuery({ queryKey: ['library', 'materials'], queryFn: listMaterials });
   const machines = useQuery({ queryKey: ['library', 'machines'], queryFn: listMachines });
   const organisations = useQuery({ queryKey: ['library', 'organisations'], queryFn: listOrganisations });
+  const stock = useQuery({ queryKey: ['library', 'stock'], queryFn: () => listReference('stock') });
+  const standards = useQuery({ queryKey: ['library', 'standards'], queryFn: () => listReference('standard') });
+  const software = useQuery({ queryKey: ['library', 'software'], queryFn: () => listReference('software') });
+  const tools = useQuery({ queryKey: ['library', 'tools'], queryFn: () => listReference('tool') });
+  const reference = { stock: stock.data, standards: standards.data, software: software.data, tools: tools.data };
   const [owner, setOwner] = useState<OwnerFilter>('all');
   const layered = isLayered(components.data, materials.data, machines.data, organisations.data);
   const orgById = useMemo(
@@ -602,7 +625,15 @@ export function LibraryPage() {
             ? 'materials'
             : hit.kind === 'machine'
               ? 'machines'
-              : null;
+              : hit.kind === 'stock'
+                ? 'stock'
+                : hit.kind === 'standard'
+                  ? 'standards'
+                  : hit.kind === 'software'
+                    ? 'software'
+                    : hit.kind === 'tool'
+                      ? 'tools'
+                      : null;
     if (!target) return;
     setTab(target);
     // A hit outside the current Shared / Yours filter would not be found.
@@ -658,11 +689,19 @@ export function LibraryPage() {
     materials: materials.data && mine(materials.data).length,
     machines: machines.data && mine(machines.data).length,
     organisations: organisations.data && mine(organisations.data).length,
+    stock: stock.data && mine(stock.data).length,
+    standards: standards.data && mine(standards.data).length,
+    software: software.data && mine(software.data).length,
+    tools: tools.data && mine(tools.data).length,
   };
   const here: Array<{ shared?: boolean }> =
-    { components: components.data, materials: materials.data, machines: machines.data, organisations: organisations.data }[
-      tab
-    ] ?? [];
+    {
+      components: components.data,
+      materials: materials.data,
+      machines: machines.data,
+      organisations: organisations.data,
+      ...reference,
+    }[tab] ?? [];
   const ownerCounts: Record<OwnerFilter, number> = {
     all: here.length,
     shared: byOwner(here, 'shared').length,
@@ -743,6 +782,14 @@ export function LibraryPage() {
         )}
         {tab === 'materials' && <MaterialsTab materials={mine(materials.data)} />}
         {tab === 'machines' && <MachinesTab machines={mine(machines.data)} />}
+        {isReferenceTab(tab) && (
+          <ReferenceTab
+            key={focus?.tab === tab ? `focus-${focus.at}` : tab}
+            kind={REFERENCE_TABS[tab]}
+            entries={mine(reference[tab])}
+            focus={focus?.tab === tab ? focus.ref : null}
+          />
+        )}
       </div>
     </LayeredLibrary>
   );

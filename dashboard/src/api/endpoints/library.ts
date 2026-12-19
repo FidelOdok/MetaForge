@@ -293,6 +293,42 @@ export async function listMachines(): Promise<LibraryMachine[]> {
   return data.machines;
 }
 
+/** FORGE-445: the four reference kinds, one shape. */
+export type ReferenceKind = 'stock' | 'standard' | 'software' | 'tool';
+
+export interface LibraryReference {
+  /** FORGE-876: from the shared library (true) or the caller's own (false). */
+  shared?: boolean;
+  id: string;
+  name: string;
+  title: string;
+  kind: ReferenceKind;
+  /** The form (stock), domain (standard) or category (software, tool). */
+  family: string;
+  /** Text, link and list fields: licence, designation, works_with, ... */
+  fields: Record<string, string | string[]>;
+  specs: Record<string, SourcedValue>;
+  clauses: Array<{ id: string; title: string; summary: string }>;
+  source_kind: string;
+  source_ref: string;
+  notes: string;
+  version: number;
+}
+
+const REFERENCE_PATH: Record<ReferenceKind, string> = {
+  stock: 'stock',
+  standard: 'standards',
+  software: 'software',
+  tool: 'tools',
+};
+
+export async function listReference(kind: ReferenceKind): Promise<LibraryReference[]> {
+  const { data } = await apiClient.get<{ entries: LibraryReference[] }>(
+    `/library/${REFERENCE_PATH[kind]}`,
+  );
+  return data.entries;
+}
+
 export async function listOrganisations(): Promise<LibraryOrganisation[]> {
   const { data } = await apiClient.get<{ entries: LibraryOrganisation[] }>('/library/organisations');
   return data.entries;

@@ -553,3 +553,22 @@
 .mf-part-ratings th:nth-child(7) {
   width: 18%;
 }
+
+/* FORGE-445: a standard's clause summaries. */
+.mf-library-clauses {
+  margin: 4px 0 8px;
+  padding-left: 18px;
+}
+.mf-library-clauses li {
+  margin: 4px 0;
+}
+.mf-library-clauses li span {
+  display: block;
+  color: var(--mf-text-muted, inherit);
+}
+.mf-library-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  overflow-wrap: anywhere;
+}
