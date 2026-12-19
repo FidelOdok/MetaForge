@@ -1,0 +1,3492 @@
+{
+ "checked": "2026-12-19",
+ "source": "Publisher and regulator pages read 2026-12-19: EVS (for IEC/EN catalogue facts), ISO committee catalogue, ETSI deliver, eCFR API, FAA, FCC rules via eCFR, EASA, European Commission, legislation.gov.uk, Canada Gazette, ISED, legislation.gov.au, MLIT, ASTM store, UL Standards shop, IPC revision table, DoD ASSIST, ASME, IATF, USB-IF, Bluetooth SIG, WPC, IEEE SA, NIST CSRC",
+ "entries": [
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iec-62368-1-2023",
+    "title": "Audio/video, information and communication technology equipment - Part 1: Safety requirements",
+    "domain": "safety",
+    "designation": "IEC 62368-1:2023",
+    "publisher": "International Electrotechnical Commission (IEC)",
+    "edition": "2023 (publication 2023-05-26)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://evs.ee/en/iec-62368-1-2023",
+    "source_kind": "standard",
+    "source_ref": "Estonian Centre for Standardisation (EVS) catalogue page for IEC 62368-1:2023 (valid from 2023-05-26), read 2026-12-19",
+    "notes": "Replaced IEC 62368-1:2018 (listed in the page history). Catalogue facts only; no clause summaries (IEC/ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iec-61010-1-2010",
+    "title": "Safety requirements for electrical equipment for measurement, control, and laboratory use - Part 1: General requirements",
+    "domain": "safety",
+    "designation": "IEC 61010-1:2010",
+    "publisher": "International Electrotechnical Commission (IEC)",
+    "edition": "2010 (publication 2010-06-10)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://evs.ee/en/iec-61010-1-2010",
+    "source_kind": "standard",
+    "source_ref": "Estonian Centre for Standardisation (EVS) catalogue page for IEC 61010-1:2010 (valid from 2010-06-10), read 2026-12-19",
+    "notes": "Amendment IEC 61010-1:2010/AMD1:2016 and corrigenda (latest COR1:2019 to AMD1) listed in the page history. Catalogue facts only; no clause summaries (IEC/ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iec-60950-1-2005",
+    "title": "Information technology equipment - Safety - Part 1: General requirements",
+    "domain": "safety",
+    "designation": "IEC 60950-1:2005",
+    "publisher": "International Electrotechnical Commission (IEC)",
+    "edition": "2005",
+    "status": "withdrawn",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://evs.ee/en/iec-60950-1-2005",
+    "source_kind": "standard",
+    "source_ref": "Estonian Centre for Standardisation (EVS) catalogue page for IEC 60950-1:2005 (withdrawn from 2024-04-03), read 2026-12-19",
+    "notes": "Withdrawn; amendments AMD1:2009 and AMD2:2013 listed in the page history. IEC 62368-1 is the hazard-based successor for ICT/AV equipment. Catalogue facts only; no clause summaries (IEC/ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iec-62133-1-2026",
+    "title": "Secondary cells and batteries containing alkaline or other non-acid electrolytes - Safety requirements for portable sealed secondary cells, and for batteries made from them, for use in portable applications - Part 1: Nickel systems",
+    "domain": "safety",
+    "designation": "IEC 62133-1:2026",
+    "publisher": "International Electrotechnical Commission (IEC)",
+    "edition": "2026 (publication 2026-03-06)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://evs.ee/en/iec-62133-1-2026",
+    "source_kind": "standard",
+    "source_ref": "Estonian Centre for Standardisation (EVS) catalogue page for IEC 62133-1:2026 (valid from 2026-03-06), read 2026-12-19",
+    "notes": "Replaces IEC 62133-1:2017 (withdrawn 2026-03-06 per EVS). Catalogue facts only; no clause summaries (IEC/ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iec-60204-1-2016",
+    "title": "Safety of machinery - Electrical equipment of machines - Part 1: General requirements",
+    "domain": "electrical",
+    "designation": "IEC 60204-1:2016",
+    "publisher": "International Electrotechnical Commission (IEC)",
+    "edition": "2016 (publication 2016-10-13)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://evs.ee/en/iec-60204-1-2016",
+    "source_kind": "standard",
+    "source_ref": "Estonian Centre for Standardisation (EVS) catalogue page for IEC 60204-1:2016 (valid from 2016-10-13), read 2026-12-19",
+    "notes": "Amendment IEC 60204-1:2016/AMD1:2021 listed in the page history. Catalogue facts only; no clause summaries (IEC/ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iec-61508-1-2010",
+    "title": "Functional safety of electrical/electronic/programmable electronic safety-related systems - Part 1: General requirements",
+    "domain": "safety",
+    "designation": "IEC 61508-1:2010",
+    "publisher": "International Electrotechnical Commission (IEC)",
+    "edition": "2010 (publication 2010-04-30)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://evs.ee/en/iec-61508-1-2010",
+    "source_kind": "standard",
+    "source_ref": "Estonian Centre for Standardisation (EVS) catalogue page for IEC 61508-1:2010 (valid from 2010-04-30), read 2026-12-19",
+    "notes": "Catalogue facts only; no clause summaries (IEC/ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iec-61508-2-2010",
+    "title": "Functional safety of electrical/electronic/programmable electronic safety-related systems - Part 2: Requirements for electrical/electronic/programmable electronic safety-related systems",
+    "domain": "safety",
+    "designation": "IEC 61508-2:2010",
+    "publisher": "International Electrotechnical Commission (IEC)",
+    "edition": "2010 (publication 2010-04-30)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://evs.ee/en/iec-61508-2-2010",
+    "source_kind": "standard",
+    "source_ref": "Estonian Centre for Standardisation (EVS) catalogue page for IEC 61508-2:2010 (valid from 2010-04-30), read 2026-12-19",
+    "notes": "Catalogue facts only; no clause summaries (IEC/ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iec-61508-3-2010",
+    "title": "Functional safety of electrical/electronic/programmable electronic safety-related systems - Part 3: Software requirements",
+    "domain": "software",
+    "designation": "IEC 61508-3:2010",
+    "publisher": "International Electrotechnical Commission (IEC)",
+    "edition": "2010 (publication 2010-04-30)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://evs.ee/en/iec-61508-3-2010",
+    "source_kind": "standard",
+    "source_ref": "Estonian Centre for Standardisation (EVS) catalogue page for IEC 61508-3:2010 (valid from 2010-04-30), read 2026-12-19",
+    "notes": "Catalogue facts only; no clause summaries (IEC/ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iec-60601-1-2005",
+    "title": "Medical electrical equipment - Part 1: General requirements for basic safety and essential performance",
+    "domain": "safety",
+    "designation": "IEC 60601-1:2005",
+    "publisher": "International Electrotechnical Commission (IEC)",
+    "edition": "2005 (publication 2005-12-15)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://evs.ee/en/iec-60601-1-2005",
+    "source_kind": "standard",
+    "source_ref": "Estonian Centre for Standardisation (EVS) catalogue page for IEC 60601-1:2005 (valid from 2005-12-15), read 2026-12-19",
+    "notes": "Amendments AMD1:2012 and AMD2:2020 plus interpretation sheets and corrigenda (latest COR3:2022) listed in the page history. Relevant to wearables only if they are medical devices. Catalogue facts only; no clause summaries (IEC/ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iec-60601-1-2-2014",
+    "title": "Medical electrical equipment - Part 1-2: General requirements for basic safety and essential performance - Collateral Standard: Electromagnetic disturbances - Requirements and tests",
+    "domain": "electrical",
+    "designation": "IEC 60601-1-2:2014",
+    "publisher": "International Electrotechnical Commission (IEC)",
+    "edition": "2014 (publication 2014-02-25)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://evs.ee/en/iec-60601-1-2-2014",
+    "source_kind": "standard",
+    "source_ref": "Estonian Centre for Standardisation (EVS) catalogue page for IEC 60601-1-2:2014 (valid from 2014-02-25), read 2026-12-19",
+    "notes": "Amendment IEC 60601-1-2:2014/AMD1:2020 listed in the page history. Catalogue facts only; no clause summaries (IEC/ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "cispr-32-2015",
+    "title": "Electromagnetic compatibility of multimedia equipment - Emission requirements",
+    "domain": "electrical",
+    "designation": "CISPR 32:2015",
+    "publisher": "International Electrotechnical Commission (IEC)",
+    "edition": "2015 (publication 2015-03-31)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://evs.ee/en/cispr-32-2015",
+    "source_kind": "standard",
+    "source_ref": "Estonian Centre for Standardisation (EVS) catalogue page for CISPR 32:2015 (valid from 2015-03-31), read 2026-12-19",
+    "notes": "Amendment CISPR 32:2015/AMD1:2019 and COR1:2016 listed in the page history. Publisher is IEC/CISPR. Catalogue facts only; no clause summaries (IEC/ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "cispr-35-2016",
+    "title": "Electromagnetic compatibility of multimedia equipment - Immunity requirements",
+    "domain": "electrical",
+    "designation": "CISPR 35:2016",
+    "publisher": "International Electrotechnical Commission (IEC)",
+    "edition": "2016 (publication 2016-08-16)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://evs.ee/en/cispr-35-2016",
+    "source_kind": "standard",
+    "source_ref": "Estonian Centre for Standardisation (EVS) catalogue page for CISPR 35:2016 (valid from 2016-08-16), read 2026-12-19",
+    "notes": "Publisher is IEC/CISPR. Catalogue facts only; no clause summaries (IEC/ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iec-61000-4-2-2025",
+    "title": "Electromagnetic compatibility (EMC) - Part 4-2: Testing and measurement techniques - Electrostatic discharge immunity test",
+    "domain": "electrical",
+    "designation": "IEC 61000-4-2:2025",
+    "publisher": "International Electrotechnical Commission (IEC)",
+    "edition": "2025 (publication 2025-03-07)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://evs.ee/en/iec-61000-4-2-2025",
+    "source_kind": "standard",
+    "source_ref": "Estonian Centre for Standardisation (EVS) catalogue page for IEC 61000-4-2:2025 (valid from 2025-03-07), read 2026-12-19",
+    "notes": "Replaces IEC 61000-4-2:2008 (withdrawn 2025-03-07 per EVS). Catalogue facts only; no clause summaries (IEC/ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iec-61000-4-3-2020",
+    "title": "Electromagnetic compatibility (EMC) - Part 4-3: Testing and measurement techniques - Radiated, radio-frequency, electromagnetic field immunity test",
+    "domain": "electrical",
+    "designation": "IEC 61000-4-3:2020",
+    "publisher": "International Electrotechnical Commission (IEC)",
+    "edition": "2020 (publication 2020-09-08)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://evs.ee/en/iec-61000-4-3-2020",
+    "source_kind": "standard",
+    "source_ref": "Estonian Centre for Standardisation (EVS) catalogue page for IEC 61000-4-3:2020 (valid from 2020-09-08), read 2026-12-19",
+    "notes": "Catalogue facts only; no clause summaries (IEC/ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iec-61000-4-4-2012",
+    "title": "Electromagnetic compatibility (EMC) - Part 4-4: Testing and measurement techniques - Electrical fast transient/burst immunity test",
+    "domain": "electrical",
+    "designation": "IEC 61000-4-4:2012",
+    "publisher": "International Electrotechnical Commission (IEC)",
+    "edition": "2012 (publication 2012-04-30)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://evs.ee/en/iec-61000-4-4-2012",
+    "source_kind": "standard",
+    "source_ref": "Estonian Centre for Standardisation (EVS) catalogue page for IEC 61000-4-4:2012 (valid from 2012-04-30), read 2026-12-19",
+    "notes": "Catalogue facts only; no clause summaries (IEC/ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iec-61000-4-5-2014",
+    "title": "Electromagnetic compatibility (EMC) - Part 4-5: Testing and measurement techniques - Surge immunity test",
+    "domain": "electrical",
+    "designation": "IEC 61000-4-5:2014",
+    "publisher": "International Electrotechnical Commission (IEC)",
+    "edition": "2014 (publication 2014-05-15)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://evs.ee/en/iec-61000-4-5-2014",
+    "source_kind": "standard",
+    "source_ref": "Estonian Centre for Standardisation (EVS) catalogue page for IEC 61000-4-5:2014 (valid from 2014-05-15), read 2026-12-19",
+    "notes": "Amendment IEC 61000-4-5:2014/AMD1:2017 listed in the page history. Catalogue facts only; no clause summaries (IEC/ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iec-61000-4-6-2023",
+    "title": "Electromagnetic compatibility (EMC) - Part 4-6: Testing and measurement techniques - Immunity to conducted disturbances, induced by radio-frequency fields",
+    "domain": "electrical",
+    "designation": "IEC 61000-4-6:2023",
+    "publisher": "International Electrotechnical Commission (IEC)",
+    "edition": "2023 (publication 2023-06-06)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://evs.ee/en/iec-61000-4-6-2023",
+    "source_kind": "standard",
+    "source_ref": "Estonian Centre for Standardisation (EVS) catalogue page for IEC 61000-4-6:2023 (valid from 2023-06-06), read 2026-12-19",
+    "notes": "Catalogue facts only; no clause summaries (IEC/ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iec-61000-4-8-2009",
+    "title": "Electromagnetic compatibility (EMC) - Part 4-8: Testing and measurement techniques - Power frequency magnetic field immunity test",
+    "domain": "electrical",
+    "designation": "IEC 61000-4-8:2009",
+    "publisher": "International Electrotechnical Commission (IEC)",
+    "edition": "2009 (publication 2009-09-03)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://evs.ee/en/iec-61000-4-8-2009",
+    "source_kind": "standard",
+    "source_ref": "Estonian Centre for Standardisation (EVS) catalogue page for IEC 61000-4-8:2009 (valid from 2009-09-03), read 2026-12-19",
+    "notes": "Catalogue facts only; no clause summaries (IEC/ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iec-61000-4-11-2020",
+    "title": "Electromagnetic compatibility (EMC) - Part 4-11: Testing and measurement techniques - Voltage dips, short interruptions and voltage variations immunity tests for equipment with input current up to 16 A per phase",
+    "domain": "electrical",
+    "designation": "IEC 61000-4-11:2020",
+    "publisher": "International Electrotechnical Commission (IEC)",
+    "edition": "2020 (publication 2020-01-28)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://evs.ee/en/iec-61000-4-11-2020",
+    "source_kind": "standard",
+    "source_ref": "Estonian Centre for Standardisation (EVS) catalogue page for IEC 61000-4-11:2020 (valid from 2020-01-28), read 2026-12-19",
+    "notes": "Corrigenda COR1:2020 and COR2:2022 listed in the page history. Catalogue facts only; no clause summaries (IEC/ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iec-61000-3-2-2018",
+    "title": "Electromagnetic compatibility (EMC) - Part 3-2: Limits - Limits for harmonic current emissions (equipment input current <=16 A per phase)",
+    "domain": "electrical",
+    "designation": "IEC 61000-3-2:2018",
+    "publisher": "International Electrotechnical Commission (IEC)",
+    "edition": "2018 (publication 2018-01-26)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://evs.ee/en/iec-61000-3-2-2018",
+    "source_kind": "standard",
+    "source_ref": "Estonian Centre for Standardisation (EVS) catalogue page for IEC 61000-3-2:2018 (valid from 2018-01-26), read 2026-12-19",
+    "notes": "Amendments AMD1:2020 and AMD2:2024 (with interpretation sheets) listed in the page history. Catalogue facts only; no clause summaries (IEC/ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iec-61000-3-3-2013",
+    "title": "Electromagnetic compatibility (EMC) - Part 3-3: Limits - Limitation of voltage changes, voltage fluctuations and flicker in public low-voltage supply systems, for equipment with rated current <=16 A per phase and not subject to conditional connection",
+    "domain": "electrical",
+    "designation": "IEC 61000-3-3:2013",
+    "publisher": "International Electrotechnical Commission (IEC)",
+    "edition": "2013 (publication 2013-05-14)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://evs.ee/en/iec-61000-3-3-2013",
+    "source_kind": "standard",
+    "source_ref": "Estonian Centre for Standardisation (EVS) catalogue page for IEC 61000-3-3:2013 (valid from 2013-05-14), read 2026-12-19",
+    "notes": "Amendments AMD1:2017 and AMD2:2021 listed in the page history. Catalogue facts only; no clause summaries (IEC/ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iec-61000-6-2-2016",
+    "title": "Electromagnetic compatibility (EMC) - Part 6-2: Generic standards - Immunity standard for industrial environments",
+    "domain": "electrical",
+    "designation": "IEC 61000-6-2:2016",
+    "publisher": "International Electrotechnical Commission (IEC)",
+    "edition": "2016 (publication 2016-08-10)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://evs.ee/en/iec-61000-6-2-2016",
+    "source_kind": "standard",
+    "source_ref": "Estonian Centre for Standardisation (EVS) catalogue page for IEC 61000-6-2:2016 (valid from 2016-08-10), read 2026-12-19",
+    "notes": "Catalogue facts only; no clause summaries (IEC/ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iec-61000-6-3-2026",
+    "title": "Electromagnetic compatibility (EMC) - Part 6-3: Generic standards - Emission standard for equipment in residential locations",
+    "domain": "electrical",
+    "designation": "IEC 61000-6-3:2026",
+    "publisher": "International Electrotechnical Commission (IEC)",
+    "edition": "2026 (publication 2026-04-07)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://evs.ee/en/iec-61000-6-3-2026",
+    "source_kind": "standard",
+    "source_ref": "Estonian Centre for Standardisation (EVS) catalogue page for IEC 61000-6-3:2026 (valid from 2026-04-07), read 2026-12-19",
+    "notes": "Replaces IEC 61000-6-3:2020; corrigendum COR1:2026 listed in the page history. Catalogue facts only; no clause summaries (IEC/ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iec-61000-6-4-2018",
+    "title": "Electromagnetic compatibility (EMC) - Part 6-4: Generic standards - Emission standard for industrial environments",
+    "domain": "electrical",
+    "designation": "IEC 61000-6-4:2018",
+    "publisher": "International Electrotechnical Commission (IEC)",
+    "edition": "2018 (publication 2018-02-07)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://evs.ee/en/iec-61000-6-4-2018",
+    "source_kind": "standard",
+    "source_ref": "Estonian Centre for Standardisation (EVS) catalogue page for IEC 61000-6-4:2018 (valid from 2018-02-07), read 2026-12-19",
+    "notes": "Catalogue facts only; no clause summaries (IEC/ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iec-62321-1-2013",
+    "title": "Determination of certain substances in electrotechnical products - Part 1: Introduction and overview",
+    "domain": "environmental",
+    "designation": "IEC 62321-1:2013",
+    "publisher": "International Electrotechnical Commission (IEC)",
+    "edition": "2013 (publication 2013-05-17)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://evs.ee/en/iec-62321-1-2013",
+    "source_kind": "standard",
+    "source_ref": "Estonian Centre for Standardisation (EVS) catalogue page for IEC 62321-1:2013 (valid from 2013-05-17), read 2026-12-19",
+    "notes": "Part 1 of the IEC 62321 test-method series used for RoHS substance testing. Catalogue facts only; no clause summaries (IEC/ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iec-62061-2021",
+    "title": "Safety of machinery - Functional safety of safety-related control systems",
+    "domain": "safety",
+    "designation": "IEC 62061:2021",
+    "publisher": "International Electrotechnical Commission (IEC)",
+    "edition": "2021 (publication 2021-03-22)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://evs.ee/en/iec-62061-2021",
+    "source_kind": "standard",
+    "source_ref": "Estonian Centre for Standardisation (EVS) catalogue page for IEC 62061:2021 (valid from 2021-03-22), read 2026-12-19",
+    "notes": "Amendments AMD1:2024 and AMD2:2026 listed in the page history. Catalogue facts only; no clause summaries (IEC/ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iec-60825-1-2014",
+    "title": "Safety of laser products - Part 1: Equipment classification and requirements",
+    "domain": "safety",
+    "designation": "IEC 60825-1:2014",
+    "publisher": "International Electrotechnical Commission (IEC)",
+    "edition": "2014 (publication 2014-05-15)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://evs.ee/en/iec-60825-1-2014",
+    "source_kind": "standard",
+    "source_ref": "Estonian Centre for Standardisation (EVS) catalogue page for IEC 60825-1:2014 (valid from 2014-05-15), read 2026-12-19",
+    "notes": "Relevant to lidar and laser rangefinders on drones and robots. Catalogue facts only; no clause summaries (IEC/ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iec-62471-2006",
+    "title": "Photobiological safety of lamps and lamp systems",
+    "domain": "safety",
+    "designation": "IEC 62471:2006",
+    "publisher": "International Electrotechnical Commission (IEC)",
+    "edition": "2006 (publication 2006-07-26)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://evs.ee/en/iec-62471-2006",
+    "source_kind": "standard",
+    "source_ref": "Estonian Centre for Standardisation (EVS) catalogue page for IEC 62471:2006 (valid from 2006-07-26), read 2026-12-19",
+    "notes": "Catalogue facts only; no clause summaries (IEC/ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iec-63000-2016",
+    "title": "Technical documentation for the assessment of electrical and electronic products with respect to the restriction of hazardous substances",
+    "domain": "environmental",
+    "designation": "IEC 63000:2016",
+    "publisher": "International Electrotechnical Commission (IEC)",
+    "edition": "2016 (publication 2016-10-04)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://evs.ee/en/iec-63000-2016",
+    "source_kind": "standard",
+    "source_ref": "Estonian Centre for Standardisation (EVS) catalogue page for IEC 63000:2016 (valid from 2016-10-04), read 2026-12-19",
+    "notes": "Amendment IEC 63000:2016/AMD1:2022 listed in the page history. Catalogue facts only; no clause summaries (IEC/ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iec-60086-4-2025",
+    "title": "Primary batteries - Part 4: Safety of lithium batteries",
+    "domain": "safety",
+    "designation": "IEC 60086-4:2025",
+    "publisher": "International Electrotechnical Commission (IEC)",
+    "edition": "2025 (publication 2025-01-29)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://evs.ee/en/iec-60086-4-2025",
+    "source_kind": "standard",
+    "source_ref": "Estonian Centre for Standardisation (EVS) catalogue page for IEC 60086-4:2025 (valid from 2025-01-29), read 2026-12-19",
+    "notes": "Replaces IEC 60086-4:2019 (withdrawn 2025-01-29 per EVS). Catalogue facts only; no clause summaries (IEC/ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iec-62619-2022",
+    "title": "Secondary cells and batteries containing alkaline or other non-acid electrolytes - Safety requirements for secondary lithium cells and batteries, for use in industrial applications",
+    "domain": "safety",
+    "designation": "IEC 62619:2022",
+    "publisher": "International Electrotechnical Commission (IEC)",
+    "edition": "2022 (publication 2022-05-24)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://evs.ee/en/iec-62619-2022",
+    "source_kind": "standard",
+    "source_ref": "Estonian Centre for Standardisation (EVS) catalogue page for IEC 62619:2022 (valid from 2022-05-24), read 2026-12-19",
+    "notes": "Industrial lithium batteries (e.g. AMR/robot packs); replaced IEC 62619:2017. Catalogue facts only; no clause summaries (IEC/ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iec-60529-1989",
+    "title": "Degrees of protection provided by enclosures (IP Code)",
+    "domain": "environmental",
+    "designation": "IEC 60529:1989",
+    "publisher": "International Electrotechnical Commission (IEC)",
+    "edition": "1989 (publication 1989-11-30)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://evs.ee/en/iec-60529-1989",
+    "source_kind": "standard",
+    "source_ref": "Estonian Centre for Standardisation (EVS) catalogue page for IEC 60529:1989 (valid from 1989-11-30), read 2026-12-19",
+    "notes": "Amendments AMD1:1999 and AMD2:2013 listed in the page history. Catalogue facts only; no clause summaries (IEC/ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iec-60068-2-1-2025",
+    "title": "Environmental testing - Part 2-1: Tests - Test A: Cold",
+    "domain": "environmental",
+    "designation": "IEC 60068-2-1:2025",
+    "publisher": "International Electrotechnical Commission (IEC)",
+    "edition": "2025 (publication 2025-09-23)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://evs.ee/en/iec-60068-2-1-2025",
+    "source_kind": "standard",
+    "source_ref": "Estonian Centre for Standardisation (EVS) catalogue page for IEC 60068-2-1:2025 (valid from 2025-09-23), read 2026-12-19",
+    "notes": "Replaces IEC 60068-2-1:2007. Catalogue facts only; no clause summaries (IEC/ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iec-60068-2-2-2025",
+    "title": "Environmental testing - Part 2-2: Tests - Test B: Dry heat",
+    "domain": "environmental",
+    "designation": "IEC 60068-2-2:2025",
+    "publisher": "International Electrotechnical Commission (IEC)",
+    "edition": "2025 (publication 2025-09-23)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://evs.ee/en/iec-60068-2-2-2025",
+    "source_kind": "standard",
+    "source_ref": "Estonian Centre for Standardisation (EVS) catalogue page for IEC 60068-2-2:2025 (valid from 2025-09-23), read 2026-12-19",
+    "notes": "Replaces IEC 60068-2-2:2007. Catalogue facts only; no clause summaries (IEC/ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iec-60068-2-6-2007",
+    "title": "Environmental testing - Part 2-6: Tests - Test Fc: Vibration (sinusoidal)",
+    "domain": "environmental",
+    "designation": "IEC 60068-2-6:2007",
+    "publisher": "International Electrotechnical Commission (IEC)",
+    "edition": "2007 (publication 2007-12-13)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://evs.ee/en/iec-60068-2-6-2007",
+    "source_kind": "standard",
+    "source_ref": "Estonian Centre for Standardisation (EVS) catalogue page for IEC 60068-2-6:2007 (valid from 2007-12-13), read 2026-12-19",
+    "notes": "Catalogue facts only; no clause summaries (IEC/ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iec-60068-2-14-2023",
+    "title": "Environmental testing - Part 2-14: Tests - Test N: Change of temperature",
+    "domain": "environmental",
+    "designation": "IEC 60068-2-14:2023",
+    "publisher": "International Electrotechnical Commission (IEC)",
+    "edition": "2023 (publication 2023-07-27)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://evs.ee/en/iec-60068-2-14-2023",
+    "source_kind": "standard",
+    "source_ref": "Estonian Centre for Standardisation (EVS) catalogue page for IEC 60068-2-14:2023 (valid from 2023-07-27), read 2026-12-19",
+    "notes": "Catalogue facts only; no clause summaries (IEC/ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iec-60068-2-27-2008",
+    "title": "Environmental testing - Part 2-27: Tests - Test Ea and guidance: Shock",
+    "domain": "environmental",
+    "designation": "IEC 60068-2-27:2008",
+    "publisher": "International Electrotechnical Commission (IEC)",
+    "edition": "2008 (publication 2008-02-27)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://evs.ee/en/iec-60068-2-27-2008",
+    "source_kind": "standard",
+    "source_ref": "Estonian Centre for Standardisation (EVS) catalogue page for IEC 60068-2-27:2008 (valid from 2008-02-27), read 2026-12-19",
+    "notes": "Catalogue facts only; no clause summaries (IEC/ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iec-60068-2-30-2025",
+    "title": "Environmental testing - Part 2-30: Tests - Test Db: Damp heat, cyclic (12 h + 12 h cycle)",
+    "domain": "environmental",
+    "designation": "IEC 60068-2-30:2025",
+    "publisher": "International Electrotechnical Commission (IEC)",
+    "edition": "2025 (publication 2025-08-07)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://evs.ee/en/iec-60068-2-30-2025",
+    "source_kind": "standard",
+    "source_ref": "Estonian Centre for Standardisation (EVS) catalogue page for IEC 60068-2-30:2025 (valid from 2025-08-07), read 2026-12-19",
+    "notes": "Replaces IEC 60068-2-30:2005. Catalogue facts only; no clause summaries (IEC/ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iec-60068-2-64-2026",
+    "title": "Environmental testing - Part 2-64: Tests - Test Fh: Vibration, broadband random and guidance",
+    "domain": "environmental",
+    "designation": "IEC 60068-2-64:2026",
+    "publisher": "International Electrotechnical Commission (IEC)",
+    "edition": "2026 (publication 2026-10-08)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://evs.ee/en/iec-60068-2-64-2026",
+    "source_kind": "standard",
+    "source_ref": "Estonian Centre for Standardisation (EVS) catalogue page for IEC 60068-2-64:2026 (valid from 2026-10-08), read 2026-12-19",
+    "notes": "Replaces IEC 60068-2-64:2008 (+AMD1:2019). Catalogue facts only; no clause summaries (IEC/ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iec-60068-2-78-2025",
+    "title": "Environmental testing - Part 2-78: Tests - Test Cab: Damp heat, steady state",
+    "domain": "environmental",
+    "designation": "IEC 60068-2-78:2025",
+    "publisher": "International Electrotechnical Commission (IEC)",
+    "edition": "2025 (publication 2025-08-06)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://evs.ee/en/iec-60068-2-78-2025",
+    "source_kind": "standard",
+    "source_ref": "Estonian Centre for Standardisation (EVS) catalogue page for IEC 60068-2-78:2025 (valid from 2025-08-06), read 2026-12-19",
+    "notes": "Replaces IEC 60068-2-78:2012. Catalogue facts only; no clause summaries (IEC/ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iec-60068-2-11-2021",
+    "title": "Environmental testing - Part 2-11: Tests - Test Ka: Salt mist",
+    "domain": "environmental",
+    "designation": "IEC 60068-2-11:2021",
+    "publisher": "International Electrotechnical Commission (IEC)",
+    "edition": "2021 (publication 2021-03-03)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://evs.ee/en/iec-60068-2-11-2021",
+    "source_kind": "standard",
+    "source_ref": "Estonian Centre for Standardisation (EVS) catalogue page for IEC 60068-2-11:2021 (valid from 2021-03-03), read 2026-12-19",
+    "notes": "Catalogue facts only; no clause summaries (IEC/ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iec-60068-2-52-2017",
+    "title": "Environmental testing - Part 2-52: Tests - Test Kb: Salt mist, cyclic (sodium chloride solution)",
+    "domain": "environmental",
+    "designation": "IEC 60068-2-52:2017",
+    "publisher": "International Electrotechnical Commission (IEC)",
+    "edition": "2017 (publication 2017-11-07)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://evs.ee/en/iec-60068-2-52-2017",
+    "source_kind": "standard",
+    "source_ref": "Estonian Centre for Standardisation (EVS) catalogue page for IEC 60068-2-52:2017 (valid from 2017-11-07), read 2026-12-19",
+    "notes": "Catalogue facts only; no clause summaries (IEC/ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iec-62311-2019",
+    "title": "Assessment of electronic and electrical equipment related to human exposure restrictions for electromagnetic fields (0 Hz to 300 GHz)",
+    "domain": "radio",
+    "designation": "IEC 62311:2019",
+    "publisher": "International Electrotechnical Commission (IEC)",
+    "edition": "2019 (publication 2019-04-18)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://evs.ee/en/iec-62311-2019",
+    "source_kind": "standard",
+    "source_ref": "Estonian Centre for Standardisation (EVS) catalogue page for IEC 62311:2019 (valid from 2019-04-18), read 2026-12-19",
+    "notes": "Catalogue facts only; no clause summaries (IEC/ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iec-62479-2010",
+    "title": "Assessment of the compliance of low-power electronic and electrical equipment with the basic restrictions related to human exposure to electromagnetic fields (10 MHz to 300 GHz)",
+    "domain": "radio",
+    "designation": "IEC 62479:2010",
+    "publisher": "International Electrotechnical Commission (IEC)",
+    "edition": "2010 (publication 2010-06-16)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://evs.ee/en/iec-62479-2010",
+    "source_kind": "standard",
+    "source_ref": "Estonian Centre for Standardisation (EVS) catalogue page for IEC 62479:2010 (valid from 2010-06-16), read 2026-12-19",
+    "notes": "Catalogue facts only; no clause summaries (IEC/ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iec-60335-1-2020",
+    "title": "Household and similar electrical appliances - Safety - Part 1: General requirements",
+    "domain": "safety",
+    "designation": "IEC 60335-1:2020",
+    "publisher": "International Electrotechnical Commission (IEC)",
+    "edition": "2020 (publication 2020-09-02)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://evs.ee/en/iec-60335-1-2020",
+    "source_kind": "standard",
+    "source_ref": "Estonian Centre for Standardisation (EVS) catalogue page for IEC 60335-1:2020 (valid from 2020-09-02), read 2026-12-19",
+    "notes": "Amendment IEC 60335-1:2020/AMD1:2025 listed in the page history. Relevant to household robots (e.g. robotic cleaners). Catalogue facts only; no clause summaries (IEC/ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iec-61496-1-2020",
+    "title": "Safety of machinery - Electro-sensitive protective equipment - Part 1: General requirements and tests",
+    "domain": "safety",
+    "designation": "IEC 61496-1:2020",
+    "publisher": "International Electrotechnical Commission (IEC)",
+    "edition": "2020 (publication 2020-07-14)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://evs.ee/en/iec-61496-1-2020",
+    "source_kind": "standard",
+    "source_ref": "Estonian Centre for Standardisation (EVS) catalogue page for IEC 61496-1:2020 (valid from 2020-07-14), read 2026-12-19",
+    "notes": "Catalogue facts only; no clause summaries (IEC/ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iec-62443-4-2-2019",
+    "title": "Security for industrial automation and control systems - Part 4-2: Technical security requirements for IACS components",
+    "domain": "software",
+    "designation": "IEC 62443-4-2:2019",
+    "publisher": "International Electrotechnical Commission (IEC)",
+    "edition": "2019 (publication 2019-02-27)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://evs.ee/en/iec-62443-4-2-2019",
+    "source_kind": "standard",
+    "source_ref": "Estonian Centre for Standardisation (EVS) catalogue page for IEC 62443-4-2:2019 (valid from 2019-02-27), read 2026-12-19",
+    "notes": "Corrigendum COR1:2022 listed in the page history. Catalogue facts only; no clause summaries (IEC/ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iec-60695-11-10-2013",
+    "title": "Fire hazard testing - Part 11-10: Test flames - 50 W horizontal and vertical flame test methods",
+    "domain": "safety",
+    "designation": "IEC 60695-11-10:2013",
+    "publisher": "International Electrotechnical Commission (IEC)",
+    "edition": "2013 (publication 2013-05-21)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://evs.ee/en/iec-60695-11-10-2013",
+    "source_kind": "standard",
+    "source_ref": "Estonian Centre for Standardisation (EVS) catalogue page for IEC 60695-11-10:2013 (valid from 2013-05-21), read 2026-12-19",
+    "notes": "Corrigendum COR1:2014 listed in the page history. Catalogue facts only; no clause summaries (IEC/ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "en-iec-62368-1-2024",
+    "title": "Audio/video, information and communication technology equipment - Part 1: Safety requirements",
+    "domain": "safety",
+    "designation": "EN IEC 62368-1:2024",
+    "publisher": "CEN/CENELEC (European standard)",
+    "edition": "2024",
+    "status": "current",
+    "jurisdiction": "EU",
+    "access": "paid",
+    "url": "https://evs.ee/en/evs-en-iec-62368-1-2024",
+    "source_kind": "standard",
+    "source_ref": "Estonian Centre for Standardisation (EVS) catalogue page for the identical EVS-EN IEC 62368-1:2024 (valid from 2024-05-15), read 2026-12-19",
+    "notes": "European adoption of IEC 62368-1:2023; A11:2024 and the combined EN IEC 62368-1:2024+A11:2024 are listed in the page history, and a draft prA1:2026 is in progress. Catalogue facts only."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "en-55032-2015",
+    "title": "Electromagnetic compatibility of multimedia equipment - Emission requirements",
+    "domain": "electrical",
+    "designation": "EN 55032:2015",
+    "publisher": "CEN/CENELEC (European standard)",
+    "edition": "2015",
+    "status": "current",
+    "jurisdiction": "EU",
+    "access": "paid",
+    "url": "https://evs.ee/en/evs-en-55032-2015",
+    "source_kind": "standard",
+    "source_ref": "Estonian Centre for Standardisation (EVS) catalogue page for the identical EVS-EN 55032:2015 (valid from 2015-08-05), read 2026-12-19",
+    "notes": "Amendments A11:2020 and A1:2020 (consolidated EN 55032:2015+A11+A1:2020) are listed; a draft prEN IEC 55032:2025 is in progress. Catalogue facts only."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "en-55035-2017",
+    "title": "Electromagnetic compatibility of multimedia equipment - Immunity requirements",
+    "domain": "electrical",
+    "designation": "EN 55035:2017",
+    "publisher": "CEN/CENELEC (European standard)",
+    "edition": "2017",
+    "status": "current",
+    "jurisdiction": "EU",
+    "access": "paid",
+    "url": "https://evs.ee/en/evs-en-55035-2017",
+    "source_kind": "standard",
+    "source_ref": "Estonian Centre for Standardisation (EVS) catalogue page for the identical EVS-EN 55035:2017 (valid from 2017-08-02), read 2026-12-19",
+    "notes": "Amendment A11:2020 (consolidated EN 55035:2017+A11:2020) listed; draft prEN 55035:2022 in progress. Catalogue facts only."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "en-18031-1-2024",
+    "title": "Common security requirements for radio equipment - Part 1: Internet connected radio equipment",
+    "domain": "software",
+    "designation": "EN 18031-1:2024",
+    "publisher": "CEN/CENELEC (European standard)",
+    "edition": "2024",
+    "status": "current",
+    "jurisdiction": "EU",
+    "access": "paid",
+    "url": "https://evs.ee/en/evs-en-18031-1-2024",
+    "source_kind": "standard",
+    "source_ref": "Estonian Centre for Standardisation (EVS) catalogue page for the identical EVS-EN 18031-1:2024 (valid from 2024-09-02), read 2026-12-19",
+    "notes": "Supports the RED cybersecurity delegated act (EU) 2022/30, which the Commission has repealed with effect from 11 December 2027. Catalogue facts only."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "en-18031-2-2024",
+    "title": "Common security requirements for radio equipment - Part 2: Radio equipment processing data, namely internet connected radio equipment, childcare radio equipment, toys radio equipment and wearable radio equipment",
+    "domain": "software",
+    "designation": "EN 18031-2:2024",
+    "publisher": "CEN/CENELEC (European standard)",
+    "edition": "2024",
+    "status": "current",
+    "jurisdiction": "EU",
+    "access": "paid",
+    "url": "https://evs.ee/en/evs-en-18031-2-2024",
+    "source_kind": "standard",
+    "source_ref": "Estonian Centre for Standardisation (EVS) catalogue page for the identical EVS-EN 18031-2:2024 (valid from 2024-09-02), read 2026-12-19",
+    "notes": "Covers wearable radio equipment that processes personal data; supports (EU) 2022/30. Catalogue facts only."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "en-18031-3-2024",
+    "title": "Common security requirements for radio equipment - Part 3: Internet connected radio equipment processing virtual money or monetary value",
+    "domain": "software",
+    "designation": "EN 18031-3:2024",
+    "publisher": "CEN/CENELEC (European standard)",
+    "edition": "2024",
+    "status": "current",
+    "jurisdiction": "EU",
+    "access": "paid",
+    "url": "https://evs.ee/en/evs-en-18031-3-2024",
+    "source_kind": "standard",
+    "source_ref": "Estonian Centre for Standardisation (EVS) catalogue page for the identical EVS-EN 18031-3:2024 (valid from 2024-09-02), read 2026-12-19",
+    "notes": "Supports (EU) 2022/30. Catalogue facts only."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "en-4709-001-2026",
+    "title": "Aerospace series - Unmanned Aircraft Systems - Part 001: Product requirements and verification",
+    "domain": "aviation",
+    "designation": "EN 4709-001:2026",
+    "publisher": "CEN / ASD-STAN",
+    "edition": "2026",
+    "status": "current",
+    "jurisdiction": "EU",
+    "access": "paid",
+    "url": "https://evs.ee/en/evs-en-4709-001-2026",
+    "source_kind": "standard",
+    "source_ref": "Estonian Centre for Standardisation (EVS) catalogue page for the identical EVS-EN 4709-001:2026 (valid from 2026-04-01), read 2026-12-19",
+    "notes": "Means of compliance for open-category UAS class requirements. Catalogue facts only."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "en-4709-003-2026",
+    "title": "Aerospace series - Unmanned Aircraft Systems - Part 003: Geo-awareness requirements",
+    "domain": "aviation",
+    "designation": "EN 4709-003:2026",
+    "publisher": "CEN / ASD-STAN",
+    "edition": "2026",
+    "status": "current",
+    "jurisdiction": "EU",
+    "access": "paid",
+    "url": "https://evs.ee/en/evs-en-4709-003-2026",
+    "source_kind": "standard",
+    "source_ref": "Estonian Centre for Standardisation (EVS) catalogue page for the identical EVS-EN 4709-003:2026 (valid from 2026-04-01), read 2026-12-19",
+    "notes": "Means of compliance with the geo-awareness requirements of (EU) 2019/945. Catalogue facts only."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "en-4709-006-2026",
+    "title": "Aerospace series - Unmanned Aircraft Systems - Part 006: Means to terminate flight, requirements, and verification",
+    "domain": "aviation",
+    "designation": "EN 4709-006:2026",
+    "publisher": "CEN / ASD-STAN",
+    "edition": "2026",
+    "status": "current",
+    "jurisdiction": "EU",
+    "access": "paid",
+    "url": "https://evs.ee/en/evs-en-4709-006-2026",
+    "source_kind": "standard",
+    "source_ref": "Estonian Centre for Standardisation (EVS) catalogue page for the identical EVS-EN 4709-006:2026 (valid from 2026-11-02), read 2026-12-19",
+    "notes": "Catalogue facts only."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "en-4709-007-2026",
+    "title": "Aerospace series - Unmanned Aircraft Systems - Part 007: General product requirements for UAS of classes C5 and C6",
+    "domain": "aviation",
+    "designation": "EN 4709-007:2026",
+    "publisher": "CEN / ASD-STAN",
+    "edition": "2026",
+    "status": "current",
+    "jurisdiction": "EU",
+    "access": "paid",
+    "url": "https://evs.ee/en/evs-en-4709-007-2026",
+    "source_kind": "standard",
+    "source_ref": "Estonian Centre for Standardisation (EVS) catalogue page for the identical EVS-EN 4709-007:2026 (valid from 2026-11-02), read 2026-12-19",
+    "notes": "Catalogue facts only."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "en-iec-63000-2018",
+    "title": "Technical documentation for the assessment of electrical and electronic products with respect to the restriction of hazardous substances",
+    "domain": "environmental",
+    "designation": "EN IEC 63000:2018",
+    "publisher": "CEN/CENELEC (European standard)",
+    "edition": "2018",
+    "status": "current",
+    "jurisdiction": "EU",
+    "access": "paid",
+    "url": "https://evs.ee/en/evs-en-iec-63000-2018",
+    "source_kind": "standard",
+    "source_ref": "Estonian Centre for Standardisation (EVS) catalogue page for the identical EVS-EN IEC 63000:2018 (valid from 2018-12-19), read 2026-12-19",
+    "notes": "Replaced EN 50581:2012. Catalogue facts only."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "en-50581-2012",
+    "title": "Technical documentation for the assessment of electrical and electronic products with respect to the restriction of hazardous substances",
+    "domain": "environmental",
+    "designation": "EN 50581:2012",
+    "publisher": "CEN/CENELEC (European standard)",
+    "edition": "2012",
+    "status": "withdrawn",
+    "jurisdiction": "EU",
+    "access": "paid",
+    "url": "https://evs.ee/en/evs-en-50581-2012",
+    "source_kind": "standard",
+    "source_ref": "Estonian Centre for Standardisation (EVS) catalogue page for the identical EVS-EN 50581:2012 (withdrawn from 2018-12-19), read 2026-12-19",
+    "notes": "Withdrawn 2018-12-19 (per EVS); succeeded by EN IEC 63000:2018. Catalogue facts only."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "en-50663-2017",
+    "title": "Generic standard for assessment of low power electronic and electrical equipment related to human exposure restrictions for electromagnetic fields (10 MHz - 300 GHz)",
+    "domain": "radio",
+    "designation": "EN 50663:2017",
+    "publisher": "CEN/CENELEC (European standard)",
+    "edition": "2017",
+    "status": "current",
+    "jurisdiction": "EU",
+    "access": "paid",
+    "url": "https://evs.ee/en/evs-en-50663-2017",
+    "source_kind": "standard",
+    "source_ref": "Estonian Centre for Standardisation (EVS) catalogue page for the identical EVS-EN 50663:2017 (valid from 2017-11-01), read 2026-12-19",
+    "notes": "Catalogue facts only."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iso-10218-1-2025",
+    "title": "Robotics - Safety requirements - Part 1: Industrial robots",
+    "domain": "mechanical",
+    "designation": "ISO 10218-1:2025",
+    "publisher": "International Organization for Standardization (ISO)",
+    "edition": "3 (published 2025-02)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://committee.iso.org/standard/73933.html",
+    "source_kind": "standard",
+    "source_ref": "ISO catalogue page (stage 60.60, published 2025-02, edition 3), read 2026-12-19",
+    "notes": "Replaces ISO 10218-1:2011. Catalogue facts only; no clause summaries (ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iso-10218-2-2025",
+    "title": "Robotics - Safety requirements - Part 2: Industrial robot applications and robot cells",
+    "domain": "mechanical",
+    "designation": "ISO 10218-2:2025",
+    "publisher": "International Organization for Standardization (ISO)",
+    "edition": "2 (published 2025-02)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://committee.iso.org/standard/73934.html",
+    "source_kind": "standard",
+    "source_ref": "ISO catalogue page (stage 60.60, published 2025-02, edition 2), read 2026-12-19",
+    "notes": "Replaces ISO 10218-2:2011. Catalogue facts only; no clause summaries (ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iso-ts-15066-2016",
+    "title": "Robots and robotic devices - Collaborative robots",
+    "domain": "mechanical",
+    "designation": "ISO/TS 15066:2016",
+    "publisher": "International Organization for Standardization (ISO)",
+    "edition": "1 (published 2016-02)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://committee.iso.org/standard/62996.html",
+    "source_kind": "standard",
+    "source_ref": "ISO catalogue page (stage 90.92 (to be revised), published 2016-02, edition 1), read 2026-12-19",
+    "notes": "Technical Specification; ISO lists it as to be revised. Catalogue facts only; no clause summaries (ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iso-13849-1-2023",
+    "title": "Safety of machinery - Safety-related parts of control systems - Part 1: General principles for design",
+    "domain": "safety",
+    "designation": "ISO 13849-1:2023",
+    "publisher": "International Organization for Standardization (ISO)",
+    "edition": "4 (published 2023-04)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://committee.iso.org/standard/73481.html",
+    "source_kind": "standard",
+    "source_ref": "ISO catalogue page (stage 60.60, published 2023-04, edition 4), read 2026-12-19",
+    "notes": "Replaces ISO 13849-1:2015. Catalogue facts only; no clause summaries (ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iso-12100-2010",
+    "title": "Safety of machinery - General principles for design - Risk assessment and risk reduction",
+    "domain": "safety",
+    "designation": "ISO 12100:2010",
+    "publisher": "International Organization for Standardization (ISO)",
+    "edition": "1 (published 2010-11)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://committee.iso.org/standard/51528.html",
+    "source_kind": "standard",
+    "source_ref": "ISO catalogue page (stage 90.92 (to be revised), published 2010-11, edition 1), read 2026-12-19",
+    "notes": "Next version under development (draft International Standard stage per ISO page). Catalogue facts only; no clause summaries (ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iso-13850-2015",
+    "title": "Safety of machinery - Emergency stop function - Principles for design",
+    "domain": "safety",
+    "designation": "ISO 13850:2015",
+    "publisher": "International Organization for Standardization (ISO)",
+    "edition": "3 (published 2015-11)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://committee.iso.org/standard/59970.html",
+    "source_kind": "standard",
+    "source_ref": "ISO catalogue page (stage 90.92 (to be revised), published 2015-11, edition 3), read 2026-12-19",
+    "notes": "ISO lists ISO/WD 13850 as the replacement under development. Catalogue facts only; no clause summaries (ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iso-13482-2014",
+    "title": "Robots and robotic devices - Safety requirements for personal care robots",
+    "domain": "mechanical",
+    "designation": "ISO 13482:2014",
+    "publisher": "International Organization for Standardization (ISO)",
+    "edition": "1 (published 2014-02)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://committee.iso.org/standard/53820.html",
+    "source_kind": "standard",
+    "source_ref": "ISO catalogue page (stage 90.92 (to be revised), published 2014-02, edition 1), read 2026-12-19",
+    "notes": "Catalogue facts only; no clause summaries (ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iso-3691-4-2023",
+    "title": "Industrial trucks - Safety requirements and verification - Part 4: Driverless industrial trucks and their systems",
+    "domain": "mechanical",
+    "designation": "ISO 3691-4:2023",
+    "publisher": "International Organization for Standardization (ISO)",
+    "edition": "2 (published 2023-06)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://committee.iso.org/standard/83545.html",
+    "source_kind": "standard",
+    "source_ref": "ISO catalogue page (stage 90.92 (to be revised), published 2023-06, edition 2), read 2026-12-19",
+    "notes": "Applies to AGVs/AMRs; replaced ISO 3691-4:2020; next version under development. Catalogue facts only; no clause summaries (ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iso-26262-1-2018",
+    "title": "Road vehicles - Functional safety - Part 1: Vocabulary",
+    "domain": "safety",
+    "designation": "ISO 26262-1:2018",
+    "publisher": "International Organization for Standardization (ISO)",
+    "edition": "2 (published 2018-12)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://committee.iso.org/standard/68383.html",
+    "source_kind": "standard",
+    "source_ref": "ISO catalogue page (stage 90.92 (to be revised), published 2018-12, edition 2), read 2026-12-19",
+    "notes": "Status asked for: the 2018 edition is current but ISO lists ISO/DIS 26262-1 (third edition) as under development; the ISO 26262 series has 12 parts. Catalogue facts only; no clause summaries (ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iso-10993-1-2025",
+    "title": "Biological evaluation of medical devices - Part 1: Requirements and general principles for the evaluation of biological safety within a risk management process",
+    "domain": "safety",
+    "designation": "ISO 10993-1:2025",
+    "publisher": "International Organization for Standardization (ISO)",
+    "edition": "6 (published 2025-11)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://committee.iso.org/standard/10993-1",
+    "source_kind": "standard",
+    "source_ref": "ISO catalogue page (stage 60.60, published 2025-11, edition 6), read 2026-12-19",
+    "notes": "Replaces ISO 10993-1:2018 (withdrawn). Used for skin-contact materials of wearables. Catalogue facts only; no clause summaries (ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iso-10993-5-2009",
+    "title": "Biological evaluation of medical devices - Part 5: Tests for in vitro cytotoxicity",
+    "domain": "safety",
+    "designation": "ISO 10993-5:2009",
+    "publisher": "International Organization for Standardization (ISO)",
+    "edition": "3 (published 2009-06)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://committee.iso.org/standard/10993-5",
+    "source_kind": "standard",
+    "source_ref": "ISO catalogue page (stage 90.93 (confirmed), published 2009-06, edition 3), read 2026-12-19",
+    "notes": "Catalogue facts only; no clause summaries (ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iso-10993-10-2021",
+    "title": "Biological evaluation of medical devices - Part 10: Tests for skin sensitization",
+    "domain": "safety",
+    "designation": "ISO 10993-10:2021",
+    "publisher": "International Organization for Standardization (ISO)",
+    "edition": "4 (published 2021-11)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://committee.iso.org/standard/10993-10",
+    "source_kind": "standard",
+    "source_ref": "ISO catalogue page (stage 60.60, published 2021-11, edition 4), read 2026-12-19",
+    "notes": "Catalogue facts only; no clause summaries (ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iso-10993-23-2021",
+    "title": "Biological evaluation of medical devices - Part 23: Tests for irritation",
+    "domain": "safety",
+    "designation": "ISO 10993-23:2021",
+    "publisher": "International Organization for Standardization (ISO)",
+    "edition": "1 (published 2021-01)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://committee.iso.org/standard/10993-23",
+    "source_kind": "standard",
+    "source_ref": "ISO catalogue page (stage 90.93 (confirmed), published 2021-01, edition 1), read 2026-12-19",
+    "notes": "Catalogue facts only; no clause summaries (ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iso-14971-2019",
+    "title": "Medical devices - Application of risk management to medical devices",
+    "domain": "quality",
+    "designation": "ISO 14971:2019",
+    "publisher": "International Organization for Standardization (ISO)",
+    "edition": "3 (published 2019-12)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://committee.iso.org/standard/72704.html",
+    "source_kind": "standard",
+    "source_ref": "ISO catalogue page (stage 90.93 (confirmed), published 2019-12, edition 3), read 2026-12-19",
+    "notes": "Relevant to medical-adjacent wearables. Catalogue facts only; no clause summaries (ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iso-13485-2016",
+    "title": "Medical devices - Quality management systems - Requirements for regulatory purposes",
+    "domain": "quality",
+    "designation": "ISO 13485:2016",
+    "publisher": "International Organization for Standardization (ISO)",
+    "edition": "3 (published 2016-03)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://committee.iso.org/standard/59752.html",
+    "source_kind": "standard",
+    "source_ref": "ISO catalogue page (stage 90.93 (confirmed), published 2016-03, edition 3), read 2026-12-19",
+    "notes": "Catalogue facts only; no clause summaries (ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iso-9001-2026",
+    "title": "Quality management systems - Requirements",
+    "domain": "quality",
+    "designation": "ISO 9001:2026",
+    "publisher": "International Organization for Standardization (ISO)",
+    "edition": "6 (published 2026-09)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://committee.iso.org/standard/9001",
+    "source_kind": "standard",
+    "source_ref": "ISO catalogue page (stage 60.60, published 2026-09, edition 6), read 2026-12-19",
+    "notes": "Revises ISO 9001:2015 (and its Amd 1:2024), both now withdrawn. Catalogue facts only; no clause summaries (ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iso-9001-2015",
+    "title": "Quality management systems - Requirements",
+    "domain": "quality",
+    "designation": "ISO 9001:2015",
+    "publisher": "International Organization for Standardization (ISO)",
+    "edition": "5 (published 2015-09)",
+    "status": "withdrawn",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://committee.iso.org/standard/62085.html",
+    "source_kind": "standard",
+    "source_ref": "ISO catalogue page (stage 95.99 (withdrawn), published 2015-09, edition 5), read 2026-12-19",
+    "notes": "Revised by ISO 9001:2026. Certificates to the 2015 edition remain subject to transition arrangements not covered here. Catalogue facts only; no clause summaries (ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iso-14001-2026",
+    "title": "Environmental management systems",
+    "domain": "environmental",
+    "designation": "ISO 14001:2026",
+    "publisher": "International Organization for Standardization (ISO)",
+    "edition": "4 (published 2026-04)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://committee.iso.org/standard/14001",
+    "source_kind": "standard",
+    "source_ref": "ISO catalogue page (stage 60.60, published 2026-04, edition 4), read 2026-12-19",
+    "notes": "Revises ISO 14001:2015, now withdrawn. Catalogue facts only; no clause summaries (ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iso-iec-17025-2017",
+    "title": "General requirements for the competence of testing and calibration laboratories",
+    "domain": "quality",
+    "designation": "ISO/IEC 17025:2017",
+    "publisher": "ISO/IEC (ISO/CASCO)",
+    "edition": "3 (published 2017-11)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://committee.iso.org/standard/17025",
+    "source_kind": "standard",
+    "source_ref": "ISO catalogue page (stage 90.93 (confirmed), published 2017-11, edition 3), read 2026-12-19",
+    "notes": "Catalogue facts only; no clause summaries (ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iso-2768-2026",
+    "title": "Geometrical product specifications (GPS) - Dimensional tolerancing - Tolerance limits for general specification of linear and angular sizes",
+    "domain": "drawing",
+    "designation": "ISO 2768:2026",
+    "publisher": "International Organization for Standardization (ISO)",
+    "edition": "2 (published 2026-11)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://committee.iso.org/standard/85741.html",
+    "source_kind": "standard",
+    "source_ref": "ISO catalogue page (stage 60.60, published 2026-11, edition 2), read 2026-12-19",
+    "notes": "Revises ISO 2768-1:1989, now withdrawn. Catalogue facts only; no clause summaries (ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iso-2768-1-1989",
+    "title": "General tolerances - Part 1: Tolerances for linear and angular dimensions without individual tolerance indications",
+    "domain": "drawing",
+    "designation": "ISO 2768-1:1989",
+    "publisher": "International Organization for Standardization (ISO)",
+    "edition": "1 (published 1989-11)",
+    "status": "withdrawn",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://committee.iso.org/standard/7748.html",
+    "source_kind": "standard",
+    "source_ref": "ISO catalogue page (stage 95.99 (withdrawn), published 1989-11, edition 1), read 2026-12-19",
+    "notes": "Revised by ISO 2768:2026; still widely cited on legacy drawings. Catalogue facts only; no clause summaries (ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iso-286-1-2010",
+    "title": "Geometrical product specifications (GPS) - ISO code system for tolerances on linear sizes - Part 1: Basis of tolerances, deviations and fits",
+    "domain": "drawing",
+    "designation": "ISO 286-1:2010",
+    "publisher": "International Organization for Standardization (ISO)",
+    "edition": "2 (published 2010-04)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://committee.iso.org/standard/45975.html",
+    "source_kind": "standard",
+    "source_ref": "ISO catalogue page (stage 90.93 (confirmed), published 2010-04, edition 2), read 2026-12-19",
+    "notes": "Catalogue facts only; no clause summaries (ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iso-1101-2017",
+    "title": "Geometrical product specifications (GPS) - Geometrical tolerancing - Tolerances of form, orientation, location and run-out",
+    "domain": "drawing",
+    "designation": "ISO 1101:2017",
+    "publisher": "International Organization for Standardization (ISO)",
+    "edition": "4 (published 2017-02)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://committee.iso.org/standard/66777.html",
+    "source_kind": "standard",
+    "source_ref": "ISO catalogue page (stage 90.93 (confirmed), published 2017-02, edition 4), read 2026-12-19",
+    "notes": "Catalogue facts only; no clause summaries (ISO content not summarised)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "etsi-en-300-220-1",
+    "title": "Short Range Devices (SRD) operating in the frequency range 25 MHz to 1 000 MHz; Part 1: Technical characteristics and methods of measurement",
+    "domain": "radio",
+    "designation": "ETSI EN 300 220-1 V3.1.1 (2017-02)",
+    "publisher": "ETSI",
+    "edition": "V3.1.1 (2017-02)",
+    "status": "current",
+    "jurisdiction": "EU",
+    "access": "free",
+    "url": "https://www.etsi.org/deliver/etsi_en/300200_300299/30022001/03.01.01_60/en_30022001v030101p.pdf",
+    "source_kind": "standard",
+    "source_ref": "ETSI deliver PDF (latest published _60 version in the ETSI deliver directory; cover page and clause 1 Scope), read 2026-12-19",
+    "clauses": [
+     {
+      "id": "1",
+      "title": "Scope",
+      "summary": "Sets out the technical characteristics and test methods used when assessing conformance of short range devices working between 25 MHz and 1 GHz (sub-GHz links such as 433/868 MHz telemetry)."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "etsi-en-300-220-2",
+    "title": "Short Range Devices (SRD) operating in the frequency range 25 MHz to 1 000 MHz with power levels ranging up to 500 mW e.r.p.; Part 2: Harmonised Standard for access to radio spectrum for non specific radio equipment",
+    "domain": "radio",
+    "designation": "ETSI EN 300 220-2 V3.3.1 (2025-03)",
+    "publisher": "ETSI",
+    "edition": "V3.3.1 (2025-03)",
+    "status": "current",
+    "jurisdiction": "EU",
+    "access": "free",
+    "url": "https://www.etsi.org/deliver/etsi_en/300200_300299/30022002/03.03.01_60/en_30022002v030301p.pdf",
+    "source_kind": "standard",
+    "source_ref": "ETSI deliver PDF (latest published _60 version in the ETSI deliver directory; cover page and clause 1 Scope), read 2026-12-19",
+    "clauses": [
+     {
+      "id": "1",
+      "title": "Scope",
+      "summary": "Harmonised Standard giving requirements, limits and test methods for non-specific short range devices between 25 MHz and 1 000 MHz, the device category defined by Commission Decision 2019/1345/EU."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "etsi-en-300-440",
+    "title": "Short Range Devices (SRD); Radio equipment to be used in the 1 GHz to 40 GHz frequency range; Harmonised Standard for access to radio spectrum",
+    "domain": "radio",
+    "designation": "ETSI EN 300 440 V2.2.1 (2018-07)",
+    "publisher": "ETSI",
+    "edition": "V2.2.1 (2018-07)",
+    "status": "current",
+    "jurisdiction": "EU",
+    "access": "free",
+    "url": "https://www.etsi.org/deliver/etsi_en/300400_300499/300440/02.02.01_60/en_300440v020201p.pdf",
+    "source_kind": "standard",
+    "source_ref": "ETSI deliver PDF (latest published _60 version in the ETSI deliver directory; cover page and clause 1 Scope), read 2026-12-19",
+    "clauses": [
+     {
+      "id": "1",
+      "title": "Scope",
+      "summary": "Harmonised Standard for non-specific SRDs, RFID and radiodetermination (detection/movement/alert) devices in permitted bands between 1 GHz and 40 GHz."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "etsi-en-301-489-1",
+    "title": "ElectroMagnetic Compatibility (EMC) standard for radio equipment and services; Part 1: Common technical requirements; Harmonised Standard for ElectroMagnetic Compatibility",
+    "domain": "electrical",
+    "designation": "ETSI EN 301 489-1 V2.2.3 (2019-11)",
+    "publisher": "ETSI",
+    "edition": "V2.2.3 (2019-11)",
+    "status": "current",
+    "jurisdiction": "EU",
+    "access": "free",
+    "url": "https://www.etsi.org/deliver/etsi_en/301400_301499/30148901/02.02.03_60/en_30148901v020203p.pdf",
+    "source_kind": "standard",
+    "source_ref": "ETSI deliver PDF (latest published _60 version in the ETSI deliver directory; cover page and clause 1 Scope), read 2026-12-19",
+    "clauses": [
+     {
+      "id": "1",
+      "title": "Scope",
+      "summary": "Common EMC test methods and requirements for radio equipment and associated ancillary equipment (broadcast receivers excluded). Antenna-port and enclosure radiated emissions of the radio itself are left to the radio product standards."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "etsi-en-301-489-3",
+    "title": "ElectroMagnetic Compatibility (EMC) standard for radio equipment and services; Part 3: Specific conditions for Short Range Devices (SRD) operating on frequencies between 9 kHz and 246 GHz; Harmonised Standard for ElectroMagnetic Compatibility",
+    "domain": "electrical",
+    "designation": "ETSI EN 301 489-3 V2.3.2 (2023-01)",
+    "publisher": "ETSI",
+    "edition": "V2.3.2 (2023-01)",
+    "status": "current",
+    "jurisdiction": "EU",
+    "access": "free",
+    "url": "https://www.etsi.org/deliver/etsi_en/301400_301499/30148903/02.03.02_60/en_30148903v020302p.pdf",
+    "source_kind": "standard",
+    "source_ref": "ETSI deliver PDF (latest published _60 version in the ETSI deliver directory; cover page and clause 1 Scope), read 2026-12-19",
+    "clauses": [
+     {
+      "id": "1",
+      "title": "Scope",
+      "summary": "Test conditions, performance assessment and performance criteria for the EMC assessment of short range devices from 9 kHz to 246 GHz and their ancillary equipment; used together with Part 1."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "etsi-en-301-489-17",
+    "title": "ElectroMagnetic Compatibility (EMC) standard for radio equipment and services; Part 17: Specific conditions for Broadband and Wideband Data Transmission Systems; Harmonised Standard for ElectroMagnetic Compatibility",
+    "domain": "electrical",
+    "designation": "ETSI EN 301 489-17 V3.3.1 (2024-09)",
+    "publisher": "ETSI",
+    "edition": "V3.3.1 (2024-09)",
+    "status": "current",
+    "jurisdiction": "EU",
+    "access": "free",
+    "url": "https://www.etsi.org/deliver/etsi_en/301400_301499/30148917/03.03.01_60/en_30148917v030301p.pdf",
+    "source_kind": "standard",
+    "source_ref": "ETSI deliver PDF (latest published _60 version in the ETSI deliver directory; cover page and clause 1 Scope), read 2026-12-19",
+    "clauses": [
+     {
+      "id": "1",
+      "title": "Scope",
+      "summary": "EMC conditions for broadband and wideband data transmission equipment (e.g. 2.4/5 GHz Wi-Fi and Bluetooth radios) and ancillary equipment; used together with Part 1."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "etsi-en-301-489-19",
+    "title": "ElectroMagnetic Compatibility (EMC) standard for radio equipment and services; Part 19: Specific conditions for Receive Only Mobile Earth Stations (ROMES) operating in the 1,5 GHz band providing data communications and GNSS receivers operating in the RNSS band [...] (title shortened)",
+    "domain": "electrical",
+    "designation": "ETSI EN 301 489-19 V2.2.1 (2022-09)",
+    "publisher": "ETSI",
+    "edition": "V2.2.1 (2022-09)",
+    "status": "current",
+    "jurisdiction": "EU",
+    "access": "free",
+    "url": "https://www.etsi.org/deliver/etsi_en/301400_301499/30148919/02.02.01_60/en_30148919v020201p.pdf",
+    "source_kind": "standard",
+    "source_ref": "ETSI deliver PDF (latest published _60 version in the ETSI deliver directory; cover page and clause 1 Scope), read 2026-12-19",
+    "clauses": [
+     {
+      "id": "1",
+      "title": "Scope",
+      "summary": "EMC assessment of receive-only mobile earth stations in the 1.5 GHz band and of GNSS receivers in the RNSS bands."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "etsi-en-301-489-52",
+    "title": "ElectroMagnetic Compatibility (EMC) standard for radio equipment and services; Part 52: Specific conditions for Cellular Communication User Equipment (UE) radio and ancillary equipment; Harmonised Standard for ElectroMagnetic Compatibility",
+    "domain": "electrical",
+    "designation": "ETSI EN 301 489-52 V1.3.1 (2024-11)",
+    "publisher": "ETSI",
+    "edition": "V1.3.1 (2024-11)",
+    "status": "current",
+    "jurisdiction": "EU",
+    "access": "free",
+    "url": "https://www.etsi.org/deliver/etsi_en/301400_301499/30148952/01.03.01_60/en_30148952v010301p.pdf",
+    "source_kind": "standard",
+    "source_ref": "ETSI deliver PDF (latest published _60 version in the ETSI deliver directory; cover page and clause 1 Scope), read 2026-12-19",
+    "clauses": [
+     {
+      "id": "1",
+      "title": "Scope",
+      "summary": "EMC test conditions and performance criteria for cellular user equipment (including CPE and set-top boxes with cellular modems) and ancillary equipment."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "etsi-en-303-413",
+    "title": "Satellite Earth Stations and Systems (SES); Global Navigation Satellite System (GNSS) receivers; Radio equipment operating in the 1 164 MHz to 1 300 MHz and 1 559 MHz to 1 610 MHz frequency bands; Harmonised Standard for access to radio spectrum",
+    "domain": "radio",
+    "designation": "ETSI EN 303 413 V1.2.1 (2021-04)",
+    "publisher": "ETSI",
+    "edition": "V1.2.1 (2021-04)",
+    "status": "current",
+    "jurisdiction": "EU",
+    "access": "free",
+    "url": "https://www.etsi.org/deliver/etsi_en/303400_303499/303413/01.02.01_60/en_303413v010201p.pdf",
+    "source_kind": "standard",
+    "source_ref": "ETSI deliver PDF (latest published _60 version in the ETSI deliver directory; cover page and clause 1 Scope), read 2026-12-19",
+    "clauses": [
+     {
+      "id": "1",
+      "title": "Scope",
+      "summary": "Technical characteristics and measurement methods for GNSS user equipment receiving in the RNSS bands 1 164-1 300 MHz and 1 559-1 610 MHz."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "etsi-en-301-908-1",
+    "title": "IMT cellular networks; Harmonised Standard for access to radio spectrum; Part 1: Introduction and common requirements; Release 15",
+    "domain": "radio",
+    "designation": "ETSI EN 301 908-1 V15.2.1 (2023-01)",
+    "publisher": "ETSI",
+    "edition": "V15.2.1 (2023-01)",
+    "status": "current",
+    "jurisdiction": "EU",
+    "access": "free",
+    "url": "https://www.etsi.org/deliver/etsi_en/301900_301999/30190801/15.02.01_60/en_30190801v150201p.pdf",
+    "source_kind": "standard",
+    "source_ref": "ETSI deliver PDF (latest published _60 version in the ETSI deliver directory; cover page and clause 1 Scope), read 2026-12-19",
+    "clauses": [
+     {
+      "id": "1",
+      "title": "Scope",
+      "summary": "Common requirements for IMT user equipment, repeaters and base stations covered by the other EN 301 908 parts, and their ancillary equipment (DECT excluded)."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "etsi-en-300-330",
+    "title": "Short Range Devices (SRD); Radio equipment in the frequency range 9 kHz to 25 MHz and inductive loop systems in the frequency range 9 kHz to 30 MHz; Harmonised Standard covering the essential requirements of article 3.2 of Directive 2014/53/EU",
+    "domain": "radio",
+    "designation": "ETSI EN 300 330 V2.1.1 (2017-02)",
+    "publisher": "ETSI",
+    "edition": "V2.1.1 (2017-02)",
+    "status": "current",
+    "jurisdiction": "EU",
+    "access": "free",
+    "url": "https://www.etsi.org/deliver/etsi_en/300300_300399/300330/02.01.01_60/en_300330v020101p.pdf",
+    "source_kind": "standard",
+    "source_ref": "ETSI deliver PDF (latest published _60 version in the ETSI deliver directory; cover page and clause 1 Scope), read 2026-12-19",
+    "clauses": [
+     {
+      "id": "1",
+      "title": "Scope",
+      "summary": "Covers generic SRDs from 9 kHz to 25 MHz and inductive loop systems from 9 kHz to 30 MHz, including RFID, NFC and EAS at LF/HF."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "etsi-en-303-417",
+    "title": "Wireless power transmission systems, using technologies other than radio frequency beam in the 19 - 21 kHz, 59 - 61 kHz, 79 - 90 kHz, 100 - 300 kHz, 6 765 - 6 795 kHz ranges; Harmonised Standard covering the essential requirements of article 3.2 of Directive 2014/53/EU",
+    "domain": "radio",
+    "designation": "ETSI EN 303 417 V1.1.1 (2017-09)",
+    "publisher": "ETSI",
+    "edition": "V1.1.1 (2017-09)",
+    "status": "current",
+    "jurisdiction": "EU",
+    "access": "free",
+    "url": "https://www.etsi.org/deliver/etsi_en/303400_303499/303417/01.01.01_60/en_303417v010101p.pdf",
+    "source_kind": "standard",
+    "source_ref": "ETSI deliver PDF (latest published _60 version in the ETSI deliver directory; cover page and clause 1 Scope), read 2026-12-19",
+    "clauses": [
+     {
+      "id": "1",
+      "title": "Scope",
+      "summary": "Technical characteristics and measurements for non-beam wireless power transfer systems in the listed bands that count as radio equipment because they communicate or sense over the WPT interface (relevant to Qi-style chargers)."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "etsi-en-302-065-1",
+    "title": "Short Range Devices (SRD) using Ultra Wide Band technology (UWB); Harmonised Standard covering the essential requirements of article 3.2 of the Directive 2014/53/EU; Part 1: Requirements for Generic UWB applications",
+    "domain": "radio",
+    "designation": "ETSI EN 302 065-1 V2.1.1 (2016-11)",
+    "publisher": "ETSI",
+    "edition": "V2.1.1 (2016-11)",
+    "status": "current",
+    "jurisdiction": "EU",
+    "access": "free",
+    "url": "https://www.etsi.org/deliver/etsi_en/302000_302099/30206501/02.01.01_60/en_30206501v020101p.pdf",
+    "source_kind": "standard",
+    "source_ref": "ETSI deliver PDF (latest published _60 version in the ETSI deliver directory; cover page and clause 1 Scope), read 2026-12-19",
+    "clauses": [
+     {
+      "id": "1",
+      "title": "Scope",
+      "summary": "Applies to UWB transceivers, transmitters and receivers for short range use (impulse and carrier-based), whether stand-alone, plug-in or embedded."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "etsi-en-303-645",
+    "title": "CYBER; Cyber Security for Consumer Internet of Things: Baseline Requirements",
+    "domain": "software",
+    "designation": "ETSI EN 303 645 V3.1.3 (2024-09)",
+    "publisher": "ETSI",
+    "edition": "V3.1.3 (2024-09)",
+    "status": "current",
+    "jurisdiction": "EU",
+    "access": "free",
+    "url": "https://www.etsi.org/deliver/etsi_en/303600_303699/303645/03.01.03_60/en_303645v030103p.pdf",
+    "source_kind": "standard",
+    "source_ref": "ETSI deliver PDF (latest published _60 version in the ETSI deliver directory; cover page and clause 1 Scope), read 2026-12-19",
+    "clauses": [
+     {
+      "id": "1",
+      "title": "Scope",
+      "summary": "High-level security and data-protection provisions for consumer IoT devices connected to network infrastructure and their associated services, e.g. connected toys, smart locks, cameras, gateways, wearables."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "etsi-ts-103-701",
+    "title": "Cyber Security (CYBER); Cyber Security for Consumer Internet of Things: Conformance Assessment of Baseline Requirements",
+    "domain": "software",
+    "designation": "ETSI TS 103 701 V2.1.1 (2025-05)",
+    "publisher": "ETSI",
+    "edition": "V2.1.1 (2025-05)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "free",
+    "url": "https://www.etsi.org/deliver/etsi_ts/103700_103799/103701/02.01.01_60/ts_103701v020101p.pdf",
+    "source_kind": "standard",
+    "source_ref": "ETSI deliver PDF (latest published _60 version in the ETSI deliver directory; cover page and clause 1 Scope), read 2026-12-19",
+    "clauses": [
+     {
+      "id": "1",
+      "title": "Scope",
+      "summary": "Test cases and assessment criteria for checking consumer IoT devices, associated services and processes against the provisions of ETSI TS 103 645 / EN 303 645."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "faa-14-cfr-part-48",
+    "title": "Registration and Marking Requirements for Small Unmanned Aircraft",
+    "domain": "regulation",
+    "designation": "14 CFR Part 48",
+    "publisher": "Federal Aviation Administration (FAA)",
+    "status": "current",
+    "jurisdiction": "US",
+    "access": "free",
+    "url": "https://www.ecfr.gov/current/title-14/part-48",
+    "source_kind": "standard",
+    "source_ref": "Full text via eCFR versioner API (current as of 2026-12-17), read 2026-12-19",
+    "clauses": [
+     {
+      "id": "48.15",
+      "title": "Requirement to register",
+      "summary": "A small unmanned aircraft eligible for registration may only be flown if it is registered and marked under this part, unless it is flown purely under the recreational exception (49 U.S.C. 44809) and weighs 0.55 lb or less at takeoff, or belongs to the US Armed Forces."
+     },
+     {
+      "id": "48.30",
+      "title": "Fees",
+      "summary": "Registration or renewal costs $5 per aircraft for non-recreational registrations (48.100) and $5 per certificate for recreational-only registrations (48.105), paid through the FAA web registration system."
+     },
+     {
+      "id": "Subpart C",
+      "title": "Aircraft marking",
+      "summary": "The aircraft must carry a unique identifier, which is the registration number or, where the Administrator authorises it, the aircraft serial number given in the application."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "faa-14-cfr-part-135",
+    "title": "Operating Requirements: Commuter and On Demand Operations and Rules Governing Persons on Board Such Aircraft",
+    "domain": "regulation",
+    "designation": "14 CFR Part 135",
+    "publisher": "Federal Aviation Administration (FAA)",
+    "status": "current",
+    "jurisdiction": "US",
+    "access": "free",
+    "url": "https://www.ecfr.gov/current/title-14/part-135",
+    "source_kind": "standard",
+    "source_ref": "eCFR versioner API structure listing for title 14 (current as of 2026-12-17), read 2026-12-19",
+    "notes": "Listed for drone package-delivery operators, who have been certificated under Part 135; contents not summarised here."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "fcc-47-cfr-part-2",
+    "title": "Frequency Allocations and Radio Treaty Matters; General Rules and Regulations",
+    "domain": "radio",
+    "designation": "47 CFR Part 2",
+    "publisher": "Federal Communications Commission (FCC)",
+    "status": "current",
+    "jurisdiction": "US",
+    "access": "free",
+    "url": "https://www.ecfr.gov/current/title-47/part-2",
+    "source_kind": "standard",
+    "source_ref": "Full text via eCFR versioner API (current as of 2026-12-17), read 2026-12-19 (sections 2.906, 2.907 and 2.1093 read)",
+    "clauses": [
+     {
+      "id": "2.906",
+      "title": "Supplier's Declaration of Conformity",
+      "summary": "SDoC lets the responsible party test (or otherwise show) that equipment meets the technical rules without filing with the FCC unless asked; the testing must not be done at a lab owned or controlled by a prohibited entity."
+     },
+     {
+      "id": "2.907",
+      "title": "Certification",
+      "summary": "Certification is an equipment authorisation granted by the FCC or a Telecommunication Certification Body from the applicant's test data; it covers all later units identical to the tested sample apart from permitted changes."
+     },
+     {
+      "id": "2.1093",
+      "title": "RF exposure evaluation: portable devices",
+      "summary": "A portable device is one used with its radiating structure within 20 cm of the user's body. Devices above the exemption thresholds (e.g. more than 1 mW available time-averaged power for a single source, or the listed ERP/formula limits) must be evaluated against the 1.1310 exposure limits."
+     }
+    ],
+    "notes": "Subpart J holds the equipment authorisation procedures. eCFR flags an amendment to 2.1093 published at 91 FR 74063 (2026-11-17)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "fcc-47-cfr-1-1310",
+    "title": "Radiofrequency radiation exposure limits",
+    "domain": "radio",
+    "designation": "47 CFR 1.1310",
+    "publisher": "Federal Communications Commission (FCC)",
+    "status": "current",
+    "jurisdiction": "US",
+    "access": "free",
+    "url": "https://www.ecfr.gov/current/title-47/section-1.1310",
+    "source_kind": "standard",
+    "source_ref": "Full text via eCFR versioner API (current as of 2026-12-17), read 2026-12-19",
+    "clauses": [
+     {
+      "id": "1.1310(a)-(c)",
+      "title": "SAR limits",
+      "summary": "SAR is used from 100 kHz to 6 GHz. General population/uncontrolled limits are 0.08 W/kg whole-body and 1.6 W/kg peak spatial average over any 1 g of tissue; occupational limits are 0.4 W/kg whole-body and 8 W/kg over 1 g, with higher extremity limits averaged over 10 g."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "fcc-47-cfr-part-18",
+    "title": "Industrial, Scientific, and Medical Equipment",
+    "domain": "radio",
+    "designation": "47 CFR Part 18",
+    "publisher": "Federal Communications Commission (FCC)",
+    "status": "current",
+    "jurisdiction": "US",
+    "access": "free",
+    "url": "https://www.ecfr.gov/current/title-47/part-18",
+    "source_kind": "standard",
+    "source_ref": "Full text via eCFR versioner API (current as of 2026-12-17), read 2026-12-19",
+    "notes": "Covers ISM equipment that generates RF energy for non-communication purposes; equipment authorisation, field-strength and conducted limits are in Subparts B and C."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "fcc-47-cfr-part-87",
+    "title": "Aviation Services",
+    "domain": "radio",
+    "designation": "47 CFR Part 87",
+    "publisher": "Federal Communications Commission (FCC)",
+    "status": "current",
+    "jurisdiction": "US",
+    "access": "free",
+    "url": "https://www.ecfr.gov/current/title-47/part-87",
+    "source_kind": "standard",
+    "source_ref": "eCFR versioner API structure listing for title 47 (current as of 2026-12-17), read 2026-12-19",
+    "notes": "Aviation radio services (aircraft stations, unicoms, radiodetermination, etc.). Part 88 states that Part 87 does not apply to UAS communications in 5030-5091 MHz except as Part 88 provides."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "fcc-47-cfr-part-88",
+    "title": "Uncrewed Aircraft System Services",
+    "domain": "radio",
+    "designation": "47 CFR Part 88",
+    "publisher": "Federal Communications Commission (FCC)",
+    "status": "current",
+    "jurisdiction": "US",
+    "access": "free",
+    "url": "https://www.ecfr.gov/current/title-47/part-88",
+    "source_kind": "standard",
+    "source_ref": "Full text via eCFR versioner API (current as of 2026-12-17), read 2026-12-19",
+    "clauses": [
+     {
+      "id": "88.1",
+      "title": "Scope",
+      "summary": "Governs use of the 5030-5091 MHz band by uncrewed aircraft systems."
+     },
+     {
+      "id": "88.29",
+      "title": "Frequencies",
+      "summary": "5040-5050 MHz is designated for non-networked access (NNA) users for control and non-payload communications (CNPC); before the first dynamic frequency management system (DFMS) operates, NNA users may use 5040-5060 MHz under the interim access mechanism."
+     },
+     {
+      "id": "88.111",
+      "title": "Certification required",
+      "summary": "Transmitters used or marketed for Part 88 must be FCC-certified under Part 2 Subpart J; eCFR notes this section's effective date was delayed indefinitely (90 FR 1395, 2025-01-08)."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "faa-ac-107-2a",
+    "title": "Small Unmanned Aircraft System (Small UAS)",
+    "domain": "aviation",
+    "designation": "FAA AC 107-2A",
+    "publisher": "Federal Aviation Administration (FAA)",
+    "edition": "2021-02-01 (editorial update 2022-05-26)",
+    "status": "current",
+    "jurisdiction": "US",
+    "access": "free",
+    "url": "https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentID/1038977",
+    "source_kind": "standard",
+    "source_ref": "FAA advisory circular document page (status Active, issued 2021-02-01, cancels AC 107-2, editorial update 2022-05-26), read 2026-12-19",
+    "notes": "Guidance on remote pilot certification, registration and marking, and operations under 14 CFR Part 107."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "faa-laanc",
+    "title": "UAS Data Exchange - Low Altitude Authorization and Notification Capability (LAANC)",
+    "domain": "aviation",
+    "designation": "FAA LAANC",
+    "publisher": "Federal Aviation Administration (FAA)",
+    "status": "current",
+    "jurisdiction": "US",
+    "access": "free",
+    "url": "https://www.faa.gov/uas/getting_started/laanc",
+    "source_kind": "standard",
+    "source_ref": "FAA UAS Data Exchange (LAANC) page, read 2026-12-19",
+    "clauses": [
+     {
+      "id": "What LAANC provides",
+      "title": "Airspace authorisation",
+      "summary": "Gives drone pilots near-real-time access to controlled airspace at or below 400 ft through FAA-approved UAS Service Suppliers, plus awareness of TFRs and special use airspace; it grants airspace authorisations only, so NOTAMs, weather and other restrictions still apply."
+     }
+    ],
+    "notes": "An FAA programme rather than a standard; included as a compliance pathway for Part 107 and recreational flights in controlled airspace."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "astm-f3322-24a",
+    "title": "Standard Specification for Small Unmanned Aircraft System (sUAS) Parachutes",
+    "domain": "aviation",
+    "designation": "ASTM F3322-24A",
+    "publisher": "ASTM International (Committee F38)",
+    "edition": "24a",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://store.astm.org/f3322-24a.html",
+    "source_kind": "standard",
+    "source_ref": "ASTM store catalogue page (listed 'Active', last updated 2025-02-07), read 2026-12-19; catalogue facts only - ASTM content is not summarised",
+    "notes": "Earlier versions F3322-18, -22 and -24 are listed as historical. FAA accepts F3322 parachutes as one route for Category 2/3 operations over people."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "astm-f3298-24",
+    "title": "Standard Specification for Design, Construction, and Verification of Lightweight Unmanned Aircraft Systems (UAS)",
+    "domain": "aviation",
+    "designation": "ASTM F3298-24",
+    "publisher": "ASTM International (Committee F38)",
+    "edition": "24",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://store.astm.org/f3298-24.html",
+    "source_kind": "standard",
+    "source_ref": "ASTM store catalogue page (listed 'Active', last updated 2024-08-14), read 2026-12-19; catalogue facts only - ASTM content is not summarised",
+    "notes": "Supersedes F3298-19 (and -18), listed as historical."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "astm-f3266-23",
+    "title": "Standard Guide for Training for Remote Pilot in Command of Unmanned Aircraft Systems (UAS) Endorsement",
+    "domain": "aviation",
+    "designation": "ASTM F3266-23",
+    "publisher": "ASTM International (Committee F38)",
+    "edition": "23",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://store.astm.org/f3266-23.html",
+    "source_kind": "standard",
+    "source_ref": "ASTM store catalogue page (listed 'Active', last updated 2023-07-11), read 2026-12-19; catalogue facts only - ASTM content is not summarised",
+    "notes": "Supersedes F3266-18, listed as historical."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "astm-f3586-22",
+    "title": "Standard Practice for Remote ID Means of Compliance to Federal Aviation Administration Regulation 14 CFR Part 89",
+    "domain": "aviation",
+    "designation": "ASTM F3586-22",
+    "publisher": "ASTM International (Committee F38)",
+    "edition": "22",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://store.astm.org/f3586-22.html",
+    "source_kind": "standard",
+    "source_ref": "ASTM store catalogue page (listed 'Active', last updated 2022-07-26), read 2026-12-19; catalogue facts only - ASTM content is not summarised"
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "astm-f3002-22",
+    "title": "Standard Specification for Design of the Command and Control System for Small Unmanned Aircraft Systems (sUAS)",
+    "domain": "aviation",
+    "designation": "ASTM F3002-22",
+    "publisher": "ASTM International (Committee F38)",
+    "edition": "22",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://store.astm.org/f3002-22.html",
+    "source_kind": "standard",
+    "source_ref": "ASTM store catalogue page (listed 'Active', last updated 2022-12-08), read 2026-12-19; catalogue facts only - ASTM content is not summarised",
+    "notes": "Supersedes F3002-14 and F3002-14a."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "astm-f3478-20",
+    "title": "Standard Practice for Development of a Durability and Reliability Flight Demonstration Program for Low-Risk Unmanned Aircraft Systems (UAS) under FAA Oversight",
+    "domain": "aviation",
+    "designation": "ASTM F3478-20",
+    "publisher": "ASTM International (Committee F38)",
+    "edition": "20",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://store.astm.org/f3478-20.html",
+    "source_kind": "standard",
+    "source_ref": "ASTM store catalogue page (listed 'Active', last updated 2020-11-09), read 2026-12-19; catalogue facts only - ASTM content is not summarised"
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "jarus-sora-2-5",
+    "title": "Specific Operations Risk Assessment (SORA) version 2.5 package",
+    "domain": "aviation",
+    "designation": "JARUS SORA 2.5",
+    "publisher": "Joint Authorities for Rulemaking on Unmanned Systems (JARUS)",
+    "edition": "2.5",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "free",
+    "url": "https://www.easa.europa.eu/en/document-library/agency-decisions/ed-decision-2025018r",
+    "source_kind": "standard",
+    "source_ref": "EASA ED Decision 2025/018/R page stating it introduces the latest version of the JARUS SORA 2.5 package into the AMC/GM to (EU) 2019/947, read 2026-12-19; jarus-rpas.org could not be read (TLS certificate error)",
+    "notes": "Used for operational authorisations in the EU 'specific' category and by many other authorities. Record points at EASA's adoption because the JARUS site refused automated reading."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "easa-ed-decision-2025-018-r",
+    "title": "AMC & GM to Commission Implementing Regulation (EU) 2019/947 - Issue 1, Amendment 4 (regular update, 'open' and 'specific' category)",
+    "domain": "aviation",
+    "designation": "EASA ED Decision 2025/018/R",
+    "publisher": "European Union Aviation Safety Agency (EASA)",
+    "edition": "Issue 1, Amendment 4 (2025-09-29)",
+    "status": "current",
+    "jurisdiction": "EU",
+    "access": "free",
+    "url": "https://www.easa.europa.eu/en/document-library/agency-decisions/ed-decision-2025018r",
+    "source_kind": "standard",
+    "source_ref": "EASA Agency Decision page (dated 29 Sep 2025), read 2026-12-19",
+    "clauses": [
+     {
+      "id": "Purpose",
+      "title": "SORA 2.5 in AMC/GM",
+      "summary": "Amends the acceptable means of compliance and guidance material to (EU) 2019/947 to bring in JARUS SORA 2.5, aiming to simplify 'specific' category risk assessment while keeping the safety level."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "easa-ear-uas",
+    "title": "Easy Access Rules for Unmanned Aircraft Systems (Regulation (EU) 2019/947 and Regulation (EU) 2019/945)",
+    "domain": "aviation",
+    "designation": "EASA Easy Access Rules for UAS",
+    "publisher": "European Union Aviation Safety Agency (EASA)",
+    "edition": "Revision from June 2026",
+    "status": "current",
+    "jurisdiction": "EU",
+    "access": "free",
+    "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-unmanned-aircraft-systems-regulations-eu",
+    "source_kind": "standard",
+    "source_ref": "EASA Easy Access Rules page (Revision from June 2026), read 2026-12-19",
+    "notes": "Consolidates 2019/947 with its AMC/GM (including ED Decision 2025/018/R) and 2019/945; EASA advises checking for rules adopted after 30 June 2026."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "easa-sc-light-uas",
+    "title": "Special Condition Light UAS (medium risk and high risk)",
+    "domain": "aviation",
+    "designation": "EASA SC Light-UAS",
+    "publisher": "European Union Aviation Safety Agency (EASA)",
+    "edition": "Issue 01 (medium risk published 2020-12-17; high risk published 2021-12-22)",
+    "status": "current",
+    "jurisdiction": "EU",
+    "access": "free",
+    "url": "https://www.easa.europa.eu/document-library/product-certification-consultations/special-condition-light-uas",
+    "source_kind": "standard",
+    "source_ref": "EASA document library page for Special Condition Light UAS, read 2026-12-19",
+    "notes": "Design verification basis for light UAS in the 'specific' category; the comment-response document is at Issue 03."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "canada-sor-2025-70",
+    "title": "Regulations Amending the Canadian Aviation Regulations (RPAS - Beyond Visual Line-of-Sight and Other Operations)",
+    "domain": "regulation",
+    "designation": "SOR/2025-70",
+    "publisher": "Transport Canada (Governor in Council)",
+    "edition": "2025-03-06",
+    "status": "current",
+    "jurisdiction": "Canada",
+    "access": "free",
+    "url": "https://gazette.gc.ca/rp-pr/p2/2025/2025-03-26/html/sor-dors70-eng.html",
+    "source_kind": "standard",
+    "source_ref": "Canada Gazette Part II, Vol. 159, No. 7 (registered 2025-03-06), read 2026-12-19; Justice Laws and Transport Canada pages refused automated reading",
+    "clauses": [
+     {
+      "id": "101.01",
+      "title": "Weight classes",
+      "summary": "A small RPA has an operating weight from 250 g to 25 kg; a medium RPA is over 25 kg up to 150 kg. A sparsely populated area has more than 5 and up to 25 people per square km."
+     },
+     {
+      "id": "Division VI",
+      "title": "Level 1 complex operations",
+      "summary": "Adds a pilot certificate for Level 1 complex operations covering certain BVLOS flights of small or medium RPAs, requiring age 18+, 20 hours of ground school, an exam and a flight review."
+     },
+     {
+      "id": "100",
+      "title": "Coming into force",
+      "summary": "Most provisions came into force 1 April 2025 (registration, declarations, new exams); the remaining listed provisions came into force 4 November 2025."
+     }
+    ],
+    "notes": "Amends Part IX (Remotely Piloted Aircraft Systems) of the Canadian Aviation Regulations, SOR/96-433."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "au-part-101-mos-2019",
+    "title": "Part 101 (Unmanned Aircraft and Rockets) Manual of Standards 2019",
+    "domain": "regulation",
+    "designation": "F2019L00593",
+    "publisher": "Civil Aviation Safety Authority (CASA)",
+    "edition": "Compilation No. 11 (effective 2026-10-09)",
+    "status": "current",
+    "jurisdiction": "Australia",
+    "access": "free",
+    "url": "https://legislation.gov.au/F2019L00593/latest/details",
+    "source_kind": "standard",
+    "source_ref": "Federal Register of Legislation details page (In force; latest compilation F2026C00984, C11, effective 2026-10-09), read 2026-12-19; casa.gov.au refused automated reading"
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "au-casr-1998",
+    "title": "Civil Aviation Safety Regulations 1998 (includes Part 101 - Unmanned aircraft and rockets)",
+    "domain": "regulation",
+    "designation": "SR 1998 No. 237 (F1998B00220)",
+    "publisher": "Australian Government (CASA)",
+    "edition": "Compilation No. 103 (effective 2026-09-29)",
+    "status": "current",
+    "jurisdiction": "Australia",
+    "access": "free",
+    "url": "https://legislation.gov.au/F1998B00220/latest/details",
+    "source_kind": "standard",
+    "source_ref": "Federal Register of Legislation details page (In force; latest compilation F2026C01047, C103, effective 2026-09-29), read 2026-12-19"
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "japan-mlit-uas-flight-rules",
+    "title": "Flight Rules for Unmanned Aircraft (Drones and Model Aircraft, etc.) under the Civil Aeronautics Act",
+    "domain": "regulation",
+    "designation": "Civil Aeronautics Act (UAS provisions)",
+    "publisher": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT), Japan",
+    "status": "current",
+    "jurisdiction": "Japan",
+    "access": "free",
+    "url": "https://www.mlit.go.jp/en/koku/uas.html",
+    "source_kind": "standard",
+    "source_ref": "MLIT Civil Aviation Bureau English page, read 2026-12-19",
+    "clauses": [
+     {
+      "id": "Registration",
+      "title": "Registration and Remote ID",
+      "summary": "Unmanned aircraft of 100 g or more must be registered under the Civil Aeronautics Act, show the registration ID and carry a remote ID function."
+     },
+     {
+      "id": "Certification",
+      "title": "Pilot and UAS certification",
+      "summary": "Japan runs a remote pilot certificate scheme and a UAS (type/airworthiness) certification scheme for higher-risk flights; flights in restricted airspace or by restricted methods need permission or approval."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "ised-rss-247",
+    "title": "Digital Transmission Systems (DTSs), Frequency Hopping Systems (FHSs) and Licence-Exempt Local Area Network (LE-LAN) Devices",
+    "domain": "radio",
+    "designation": "RSS-247",
+    "publisher": "Innovation, Science and Economic Development Canada (ISED)",
+    "edition": "Issue 4 (2025-07-24), Amendment 1 (2026-10-08)",
+    "status": "current",
+    "jurisdiction": "Canada",
+    "access": "free",
+    "url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/devices-and-equipment/radio-equipment-standards/radio-standards-specifications-rss/rss-247-digital-transmission-systems-dtss-frequency-hopping-systems-fhss-and-licence-exempt-local",
+    "source_kind": "standard",
+    "source_ref": "ISED RSS-247 page (Issue 4, July 24, 2025; Amendment 1, October 8, 2026), read 2026-12-19",
+    "clauses": [
+     {
+      "id": "1",
+      "title": "Scope",
+      "summary": "Certification requirements for frequency hopping, digital transmission and hybrid systems in 902-928 MHz and 2400-2483.5 MHz, and for LE-LAN devices in 5150-5350, 5470-5895 MHz bands."
+     },
+     {
+      "id": "7.3.1.1",
+      "title": "5150-5250 MHz indoor rule",
+      "summary": "LE-LAN devices in 5150-5250 MHz are limited to indoor use (including inside trains), with a carve-out for OEM devices installed in vehicles."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "ised-rss-gen",
+    "title": "General Requirements for Compliance of Radio Apparatus",
+    "domain": "radio",
+    "designation": "RSS-Gen",
+    "publisher": "Innovation, Science and Economic Development Canada (ISED)",
+    "edition": "Issue 6 (2026-07-30), Amendment 1 (2026-09-15)",
+    "status": "current",
+    "jurisdiction": "Canada",
+    "access": "free",
+    "url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/devices-and-equipment/radio-equipment-standards/radio-standards-specifications-rss/rss-gen-general-requirements-compliance-radio-apparatus",
+    "source_kind": "standard",
+    "source_ref": "ISED RSS-Gen page (Issue 6, July 30, 2026; Amendment 1, September 15, 2026), read 2026-12-19",
+    "clauses": [
+     {
+      "id": "1",
+      "title": "Scope",
+      "summary": "General requirements for licensed and licence-exempt radio apparatus, applied together with the RSS for the specific radio type."
+     },
+     {
+      "id": "Preface",
+      "title": "Supersession",
+      "summary": "Issue 6 replaces RSS-Gen Issue 5 (April 2018, amended 2019 onwards)."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "ised-rss-102",
+    "title": "Radio Frequency (RF) Exposure Compliance of Radiocommunication Apparatus (All Frequency Bands)",
+    "domain": "radio",
+    "designation": "RSS-102",
+    "publisher": "Innovation, Science and Economic Development Canada (ISED)",
+    "edition": "Issue 6 (2023-12-15)",
+    "status": "current",
+    "jurisdiction": "Canada",
+    "access": "free",
+    "url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/devices-and-equipment/radio-equipment-standards/radio-standards-specifications-rss/rss-102-radio-frequency-rf-exposure-compliance-radiocommunication-apparatus-all-frequency-bands",
+    "source_kind": "standard",
+    "source_ref": "ISED RSS-102 page (Issue 6, December 15, 2023), read 2026-12-19",
+    "clauses": [
+     {
+      "id": "1",
+      "title": "Scope",
+      "summary": "Requirements and measurement/simulation methods for evaluating RF exposure compliance of Category I and II radio apparatus; evaluation of nerve stimulation, SAR, APD, IPD and field reference levels may combine measurement and simulation."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "eu-red-2014-53",
+    "title": "Directive 2014/53/EU on the harmonisation of the laws of the Member States relating to the making available on the market of radio equipment (Radio Equipment Directive)",
+    "domain": "regulation",
+    "designation": "Directive 2014/53/EU",
+    "publisher": "European Commission",
+    "status": "current",
+    "jurisdiction": "EU",
+    "access": "free",
+    "url": "https://single-market-economy.ec.europa.eu/sectors/electrical-and-electronic-engineering-industries-eei/radio-equipment-directive-red_en",
+    "source_kind": "standard",
+    "source_ref": "European Commission Radio Equipment Directive page, read 2026-12-19; EUR-Lex refused automated reading so the legal text itself was not read",
+    "clauses": [
+     {
+      "id": "Art. 3",
+      "title": "Essential requirements",
+      "summary": "Radio equipment must meet essential requirements for health and safety, electromagnetic compatibility and efficient use of radio spectrum; further requirements in Art. 3(3) apply only to categories activated by delegated acts."
+     },
+     {
+      "id": "Art. 10(10)",
+      "title": "Restriction pictogram",
+      "summary": "Implementing Regulation (EU) 2017/1354 sets how to present information on restrictions of putting into service."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "eu-2022-30-red-cybersecurity",
+    "title": "Commission Delegated Regulation (EU) 2022/30 supplementing Directive 2014/53/EU with regard to the application of the essential requirements referred to in Article 3(3), points (d), (e) and (f)",
+    "domain": "regulation",
+    "designation": "Delegated Regulation (EU) 2022/30",
+    "publisher": "European Commission",
+    "edition": "29 October 2021",
+    "status": "current",
+    "jurisdiction": "EU",
+    "access": "free",
+    "url": "https://single-market-economy.ec.europa.eu/sectors/electrical-and-electronic-engineering-industries-eei/radio-equipment-directive-red_en",
+    "source_kind": "standard",
+    "source_ref": "European Commission Radio Equipment Directive page (cybersecurity update section), read 2026-12-19; EUR-Lex refused automated reading so the legal text itself was not read",
+    "clauses": [
+     {
+      "id": "Application",
+      "title": "Cybersecurity of radio equipment",
+      "summary": "Activates RED Art. 3(3)(d) network protection, (e) personal data and privacy, and (f) fraud protection for certain radio equipment categories; it entered into application in August 2025. EN 18031-1/-2/-3 support it."
+     },
+     {
+      "id": "Repeal",
+      "title": "Repeal by (EU) 2026/339",
+      "summary": "Delegated Regulation (EU) 2026/339 (published in the OJ 29 April 2026) repeals 2022/30 with effect from 11 December 2027, when the Cyber Resilience Act obligations apply."
+     }
+    ],
+    "notes": "Status 'current' until the repeal takes effect on 2027-12-11."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "eu-2022-2380-common-charger",
+    "title": "Directive (EU) 2022/2380 amending Directive 2014/53/EU (common charging solution)",
+    "domain": "regulation",
+    "designation": "Directive (EU) 2022/2380",
+    "publisher": "European Commission",
+    "status": "current",
+    "jurisdiction": "EU",
+    "access": "free",
+    "url": "https://single-market-economy.ec.europa.eu/sectors/electrical-and-electronic-engineering-industries-eei/radio-equipment-directive-red/one-common-charging-solution-all_en",
+    "source_kind": "standard",
+    "source_ref": "European Commission 'The EU common charger' page, read 2026-12-19; EUR-Lex refused automated reading so the legal text itself was not read",
+    "clauses": [
+     {
+      "id": "Port",
+      "title": "USB-C common port",
+      "summary": "USB-C is the common charging port for covered radio equipment; Delegated Regulation (EU) 2023/1717 updates the wired-charging technical references."
+     },
+     {
+      "id": "Dates",
+      "title": "Application",
+      "summary": "Applies to phones, tablets, cameras, headphones, keyboards, mice, earbuds and similar devices from 28 December 2024, and to laptops from 28 April 2026."
+     },
+     {
+      "id": "Annex Ia",
+      "title": "Labels and pictograms",
+      "summary": "Products must show whether a charger is included and a label describing charging capabilities."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "eu-emc-2014-30",
+    "title": "Directive 2014/30/EU on the harmonisation of the laws of the Member States relating to electromagnetic compatibility (EMC Directive)",
+    "domain": "regulation",
+    "designation": "Directive 2014/30/EU",
+    "publisher": "European Commission",
+    "status": "current",
+    "jurisdiction": "EU",
+    "access": "free",
+    "url": "https://single-market-economy.ec.europa.eu/sectors/electrical-and-electronic-engineering-industries-eei/electromagnetic-compatibility-emc-directive_en",
+    "source_kind": "standard",
+    "source_ref": "European Commission EMC Directive page, read 2026-12-19; EUR-Lex refused automated reading so the legal text itself was not read",
+    "clauses": [
+     {
+      "id": "Scope",
+      "title": "Emissions and immunity",
+      "summary": "Limits electromagnetic emissions so equipment does not disturb radio, telecom and other equipment, and sets immunity so equipment works as intended; repealed Directive 2004/108/EC from 20 April 2016."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "eu-lvd-2014-35",
+    "title": "Directive 2014/35/EU on the harmonisation of the laws of the Member States relating to the making available on the market of electrical equipment designed for use within certain voltage limits (Low Voltage Directive)",
+    "domain": "regulation",
+    "designation": "Directive 2014/35/EU",
+    "publisher": "European Commission",
+    "status": "current",
+    "jurisdiction": "EU",
+    "access": "free",
+    "url": "https://single-market-economy.ec.europa.eu/sectors/electrical-and-electronic-engineering-industries-eei/low-voltage-directive-lvd_en",
+    "source_kind": "standard",
+    "source_ref": "European Commission Low Voltage Directive page, read 2026-12-19; EUR-Lex refused automated reading so the legal text itself was not read",
+    "clauses": [
+     {
+      "id": "Scope",
+      "title": "Voltage range",
+      "summary": "Covers electrical equipment with input or output between 50 and 1000 V AC or 75 and 1500 V DC; applicable since 20 April 2016."
+     },
+     {
+      "id": "Standards",
+      "title": "Presumption of conformity",
+      "summary": "Only harmonised standards whose references are published in the OJEU give presumption of conformity; no notified body is required."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "eu-machinery-regulation-2023-1230",
+    "title": "Regulation (EU) 2023/1230 on machinery (Machinery Regulation)",
+    "domain": "regulation",
+    "designation": "Regulation (EU) 2023/1230",
+    "publisher": "European Commission",
+    "edition": "Adopted 14 June 2023 (with corrigendum on application dates)",
+    "status": "current",
+    "jurisdiction": "EU",
+    "access": "free",
+    "url": "https://single-market-economy.ec.europa.eu/sectors/mechanical-engineering/machinery_en",
+    "source_kind": "standard",
+    "source_ref": "European Commission Machinery page, read 2026-12-19; EUR-Lex refused automated reading so the legal text itself was not read",
+    "clauses": [
+     {
+      "id": "Application",
+      "title": "Applies from 20 January 2027",
+      "summary": "Replaces Machinery Directive 2006/42/EC from 20 January 2027 for machinery first placed on the market, or substantially modified so it becomes de facto new machinery."
+     },
+     {
+      "id": "Standards",
+      "title": "Harmonised standards",
+      "summary": "The Commission adopted a master list of around 800 harmonised standards in support of the Regulation."
+     }
+    ],
+    "notes": "In force but not yet applicable on 2026-12-19; until 2027-01-20 machinery must comply with 2006/42/EC."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "eu-machinery-directive-2006-42",
+    "title": "Directive 2006/42/EC on machinery (Machinery Directive)",
+    "domain": "regulation",
+    "designation": "Directive 2006/42/EC",
+    "publisher": "European Commission",
+    "status": "current",
+    "jurisdiction": "EU",
+    "access": "free",
+    "url": "https://single-market-economy.ec.europa.eu/sectors/mechanical-engineering/machinery_en",
+    "source_kind": "standard",
+    "source_ref": "European Commission Machinery page, read 2026-12-19; EUR-Lex refused automated reading so the legal text itself was not read",
+    "notes": "Applies to machinery placed on the EU market before 20 January 2027, after which Regulation (EU) 2023/1230 replaces it. Application guide edition 2.3 is published by the Commission."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "eu-cra-2024-2847",
+    "title": "Regulation (EU) 2024/2847 on horizontal cybersecurity requirements for products with digital elements (Cyber Resilience Act)",
+    "domain": "regulation",
+    "designation": "Regulation (EU) 2024/2847",
+    "publisher": "European Commission",
+    "status": "current",
+    "jurisdiction": "EU",
+    "access": "free",
+    "url": "https://digital-strategy.ec.europa.eu/en/policies/cyber-resilience-act",
+    "source_kind": "standard",
+    "source_ref": "European Commission Cyber Resilience Act policy page (last update 23 November 2026), read 2026-12-19; EUR-Lex refused automated reading so the legal text itself was not read",
+    "clauses": [
+     {
+      "id": "Dates",
+      "title": "Entry into force and application",
+      "summary": "Entered into force 10 December 2024; reporting obligations apply from 11 September 2026 and the main obligations from 11 December 2027."
+     },
+     {
+      "id": "Reporting",
+      "title": "Vulnerability reporting",
+      "summary": "From 11 September 2026 manufacturers must report actively exploited vulnerabilities (the Commission page lists further reporting duties)."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "eu-battery-regulation-2023-1542",
+    "title": "Regulation (EU) 2023/1542 concerning batteries and waste batteries",
+    "domain": "regulation",
+    "designation": "Regulation (EU) 2023/1542",
+    "publisher": "European Commission",
+    "status": "current",
+    "jurisdiction": "EU",
+    "access": "free",
+    "url": "https://environment.ec.europa.eu/topics/waste-and-recycling/batteries_en",
+    "source_kind": "standard",
+    "source_ref": "European Commission Batteries page, read 2026-12-19; EUR-Lex refused automated reading so the legal text itself was not read",
+    "clauses": [
+     {
+      "id": "Status",
+      "title": "In force and application",
+      "summary": "In force since 17 August 2023 and applicable from 18 February 2024; covers all batteries placed on the EU market, whether sold alone or built into products, across five categories."
+     },
+     {
+      "id": "Art. 11",
+      "title": "Removability and replaceability",
+      "summary": "Sets removability/replaceability requirements for portable batteries in products, with derogations under Art. 11(2) (see Delegated Regulation (EU) 2026/1770 and Commission guidelines)."
+     },
+     {
+      "id": "Scope",
+      "title": "Lifecycle obligations",
+      "summary": "Binding requirements on sustainability, safety, labelling, supply-chain due diligence and end-of-life management."
+     }
+    ],
+    "notes": "Replaces the Batteries Directive 2006/66/EC."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "eu-rohs-2011-65",
+    "title": "Directive 2011/65/EU on the restriction of the use of certain hazardous substances in electrical and electronic equipment (RoHS 2)",
+    "domain": "environmental",
+    "designation": "Directive 2011/65/EU",
+    "publisher": "European Commission",
+    "status": "current",
+    "jurisdiction": "EU",
+    "access": "free",
+    "url": "https://environment.ec.europa.eu/topics/waste-and-recycling/rohs-directive_en",
+    "source_kind": "standard",
+    "source_ref": "European Commission RoHS Directive page, read 2026-12-19; EUR-Lex refused automated reading so the legal text itself was not read",
+    "clauses": [
+     {
+      "id": "Annex II",
+      "title": "Restricted substances",
+      "summary": "Ten substances are restricted: lead, cadmium, mercury, hexavalent chromium, PBB, PBDE, DEHP, BBP, DBP and DIBP (the four phthalates added by Delegated Directive (EU) 2015/863)."
+     },
+     {
+      "id": "Annex III/IV",
+      "title": "Exemptions",
+      "summary": "Time-limited exemptions are granted and renewed by delegated directives."
+     }
+    ],
+    "notes": "Entered into force 21 July 2011; a targeted amendment was proposed after the review finalised 7 December 2023."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "eu-rohs-2015-863",
+    "title": "Commission Delegated Directive (EU) 2015/863 amending Annex II to Directive 2011/65/EU as regards the list of restricted substances",
+    "domain": "environmental",
+    "designation": "Delegated Directive (EU) 2015/863",
+    "publisher": "European Commission",
+    "edition": "31 March 2015",
+    "status": "current",
+    "jurisdiction": "EU",
+    "access": "free",
+    "url": "https://environment.ec.europa.eu/topics/waste-and-recycling/rohs-directive_en",
+    "source_kind": "standard",
+    "source_ref": "European Commission RoHS Directive page (Annex II section), read 2026-12-19; EUR-Lex refused automated reading so the legal text itself was not read",
+    "notes": "Adds the phthalates DEHP, BBP, DBP and DIBP to RoHS Annex II."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "eu-reach-1907-2006",
+    "title": "Regulation (EC) No 1907/2006 concerning the Registration, Evaluation, Authorisation and Restriction of Chemicals (REACH)",
+    "domain": "environmental",
+    "designation": "Regulation (EC) No 1907/2006",
+    "publisher": "European Commission",
+    "status": "current",
+    "jurisdiction": "EU",
+    "access": "free",
+    "url": "https://environment.ec.europa.eu/topics/chemicals/reach-regulation_en",
+    "source_kind": "standard",
+    "source_ref": "European Commission REACH Regulation page, read 2026-12-19; EUR-Lex refused automated reading so the legal text itself was not read; ECHA refused automated reading",
+    "clauses": [
+     {
+      "id": "Registration",
+      "title": "1 tonne threshold",
+      "summary": "Substances above 1 tonne per year per company must be registered with ECHA, identifying risks and how they are managed."
+     },
+     {
+      "id": "Authorisation",
+      "title": "SVHCs",
+      "summary": "Substances of very high concern are to be progressively replaced where viable alternatives exist."
+     },
+     {
+      "id": "Status",
+      "title": "Revision",
+      "summary": "Entered into force in 2007; the Commission is currently revising it."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "eu-weee-2012-19",
+    "title": "Directive 2012/19/EU on waste electrical and electronic equipment (WEEE)",
+    "domain": "environmental",
+    "designation": "Directive 2012/19/EU",
+    "publisher": "European Commission",
+    "status": "current",
+    "jurisdiction": "EU",
+    "access": "free",
+    "url": "https://environment.ec.europa.eu/topics/waste-and-recycling/waste-electrical-and-electronic-equipment-weee_en",
+    "source_kind": "standard",
+    "source_ref": "European Commission WEEE page, read 2026-12-19; EUR-Lex refused automated reading so the legal text itself was not read",
+    "notes": "The Commission has published a staff working document evaluating the Directive."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "uk-psti-act-2022",
+    "title": "Product Security and Telecommunications Infrastructure Act 2022",
+    "domain": "regulation",
+    "designation": "2022 c. 46",
+    "publisher": "UK Parliament",
+    "status": "current",
+    "jurisdiction": "UK",
+    "access": "free",
+    "url": "https://www.legislation.gov.uk/ukpga/2022/46/contents",
+    "source_kind": "standard",
+    "source_ref": "legislation.gov.uk contents page, read 2026-12-19",
+    "clauses": [
+     {
+      "id": "Part 1",
+      "title": "Product security",
+      "summary": "Lets ministers set security requirements for 'relevant connectable products' made available to UK consumers, places duties on manufacturers, importers and distributors, and provides enforcement by compliance, stop and recall notices."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "uk-psti-regs-2023",
+    "title": "The Product Security and Telecommunications Infrastructure (Security Requirements for Relevant Connectable Products) Regulations 2023",
+    "domain": "regulation",
+    "designation": "SI 2023/1007",
+    "publisher": "UK Government (DSIT)",
+    "status": "current",
+    "jurisdiction": "UK",
+    "access": "free",
+    "url": "https://www.legislation.gov.uk/uksi/2023/1007/contents/made",
+    "source_kind": "standard",
+    "source_ref": "legislation.gov.uk (as made; regulation 1 and Schedule 1 read), read 2026-12-19",
+    "clauses": [
+     {
+      "id": "Reg. 1",
+      "title": "Commencement",
+      "summary": "In force from 29 April 2024 across the UK."
+     },
+     {
+      "id": "Sch. 1 para 1",
+      "title": "Passwords",
+      "summary": "Passwords outside the factory default state must be unique per product or user-defined, and unique passwords must not be incremental, derived from public information or identifiers (unless via accepted keyed hashing/encryption), or otherwise guessable."
+     },
+     {
+      "id": "Sch. 1 para 2",
+      "title": "Reporting security issues",
+      "summary": "Manufacturers must publish how to report security issues, free of charge and without requiring personal information."
+     },
+     {
+      "id": "Sch. 1 para 3",
+      "title": "Security update period",
+      "summary": "Manufacturers must publish the minimum period for which the product will receive security updates."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "uk-radio-equipment-regs-2017",
+    "title": "The Radio Equipment Regulations 2017",
+    "domain": "regulation",
+    "designation": "SI 2017/1206",
+    "publisher": "UK Government",
+    "status": "current",
+    "jurisdiction": "UK",
+    "access": "free",
+    "url": "https://www.legislation.gov.uk/uksi/2017/1206/contents/made",
+    "source_kind": "standard",
+    "source_ref": "legislation.gov.uk contents page (as made), read 2026-12-19",
+    "notes": "GB implementation of the radio equipment regime (UKCA); later amendments not reviewed."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "uk-emc-regs-2016",
+    "title": "The Electromagnetic Compatibility Regulations 2016",
+    "domain": "regulation",
+    "designation": "SI 2016/1091",
+    "publisher": "UK Government",
+    "status": "current",
+    "jurisdiction": "UK",
+    "access": "free",
+    "url": "https://www.legislation.gov.uk/uksi/2016/1091/contents/made",
+    "source_kind": "standard",
+    "source_ref": "legislation.gov.uk contents page (as made), read 2026-12-19"
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "uk-electrical-equipment-safety-regs-2016",
+    "title": "The Electrical Equipment (Safety) Regulations 2016",
+    "domain": "regulation",
+    "designation": "SI 2016/1101",
+    "publisher": "UK Government",
+    "status": "current",
+    "jurisdiction": "UK",
+    "access": "free",
+    "url": "https://www.legislation.gov.uk/uksi/2016/1101/contents/made",
+    "source_kind": "standard",
+    "source_ref": "legislation.gov.uk contents page (as made), read 2026-12-19"
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "uk-supply-of-machinery-regs-2008",
+    "title": "The Supply of Machinery (Safety) Regulations 2008",
+    "domain": "regulation",
+    "designation": "SI 2008/1597",
+    "publisher": "UK Government",
+    "status": "current",
+    "jurisdiction": "UK",
+    "access": "free",
+    "url": "https://www.legislation.gov.uk/uksi/2008/1597/contents/made",
+    "source_kind": "standard",
+    "source_ref": "legislation.gov.uk contents page (as made), read 2026-12-19"
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "uk-rohs-regs-2012",
+    "title": "The Restriction of the Use of Certain Hazardous Substances in Electrical and Electronic Equipment Regulations 2012",
+    "domain": "environmental",
+    "designation": "SI 2012/3032",
+    "publisher": "UK Government",
+    "status": "current",
+    "jurisdiction": "UK",
+    "access": "free",
+    "url": "https://www.legislation.gov.uk/uksi/2012/3032/contents/made",
+    "source_kind": "standard",
+    "source_ref": "legislation.gov.uk contents page (as made), read 2026-12-19"
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "uk-weee-regs-2013",
+    "title": "The Waste Electrical and Electronic Equipment Regulations 2013",
+    "domain": "environmental",
+    "designation": "SI 2013/3113",
+    "publisher": "UK Government",
+    "status": "current",
+    "jurisdiction": "UK",
+    "access": "free",
+    "url": "https://www.legislation.gov.uk/uksi/2013/3113/contents/made",
+    "source_kind": "standard",
+    "source_ref": "legislation.gov.uk contents page (as made), read 2026-12-19"
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "ul-2054",
+    "title": "Household and Commercial Batteries",
+    "domain": "safety",
+    "designation": "UL 2054",
+    "publisher": "UL Standards & Engagement",
+    "edition": "Edition 3 (2021-11-17)",
+    "status": "current",
+    "jurisdiction": "US",
+    "access": "paid",
+    "url": "https://www.shopulstandards.com/",
+    "source_kind": "standard",
+    "source_ref": "UL Standards shop product page for UL 2054 (productId UL2054; Edition 3 listed Active, published 2021-11-17; last revision 2022-03-10), read 2026-12-19; catalogue facts only",
+    "notes": "The product page URL needs a query string (productId), so the shop root is given; see source_ref for the product id."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "ul-1642",
+    "title": "Lithium Batteries",
+    "domain": "safety",
+    "designation": "UL 1642",
+    "publisher": "UL Standards & Engagement",
+    "edition": "Edition 6 (2020-09-29)",
+    "status": "current",
+    "jurisdiction": "US",
+    "access": "paid",
+    "url": "https://www.shopulstandards.com/",
+    "source_kind": "standard",
+    "source_ref": "UL Standards shop product page for UL 1642 (productId UL1642; Edition 6 listed Active, published 2020-09-29; last revision 2022-10-12), read 2026-12-19; catalogue facts only",
+    "notes": "The product page URL needs a query string (productId), so the shop root is given; see source_ref for the product id."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "ul-62368-1",
+    "title": "Audio/Video, Information and Communication Technology Equipment - Part 1: Safety Requirements",
+    "domain": "safety",
+    "designation": "UL 62368-1",
+    "publisher": "UL Standards & Engagement",
+    "edition": "Edition 4 (2025-07-31)",
+    "status": "current",
+    "jurisdiction": "US",
+    "access": "paid",
+    "url": "https://www.shopulstandards.com/",
+    "source_kind": "standard",
+    "source_ref": "UL Standards shop product page for UL 62368-1 (productId UL62368-1; Edition 4 listed Active, published 2025-07-31; ANSI approved 2025-07-31), read 2026-12-19; catalogue facts only",
+    "notes": "The product page URL needs a query string (productId), so the shop root is given; see source_ref for the product id."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "ul-61010-1",
+    "title": "Standard for Safety Requirements for Electrical Equipment for Measurement, Control, and Laboratory Use; Part 1: General Requirements",
+    "domain": "safety",
+    "designation": "UL 61010-1",
+    "publisher": "UL Standards & Engagement",
+    "edition": "Edition 3 (2012-05-11)",
+    "status": "current",
+    "jurisdiction": "US",
+    "access": "paid",
+    "url": "https://www.shopulstandards.com/",
+    "source_kind": "standard",
+    "source_ref": "UL Standards shop product page for UL 61010-1 (productId UL61010-1; Edition 3 listed Active, published 2012-05-11; last revision 2024-11-15), read 2026-12-19; catalogue facts only",
+    "notes": "The product page URL needs a query string (productId), so the shop root is given; see source_ref for the product id."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "ul-3030",
+    "title": "Unmanned Aircraft Systems",
+    "domain": "aviation",
+    "designation": "UL 3030",
+    "publisher": "UL Standards & Engagement",
+    "edition": "Edition 1 (2018-09-18)",
+    "status": "current",
+    "jurisdiction": "US",
+    "access": "paid",
+    "url": "https://www.shopulstandards.com/",
+    "source_kind": "standard",
+    "source_ref": "UL Standards shop product page for UL 3030 (productId UL3030; Edition 1 listed Active, published 2018-09-18; last revision 2024-08-30, ANSI and SCC approved 2024-08-30), read 2026-12-19; catalogue facts only",
+    "notes": "The product page URL needs a query string (productId), so the shop root is given; see source_ref for the product id."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "ul-4600",
+    "title": "Standard for Evaluation of Autonomous Products",
+    "domain": "safety",
+    "designation": "UL 4600",
+    "publisher": "UL Standards & Engagement",
+    "edition": "Edition 3 (2023-03-17)",
+    "status": "current",
+    "jurisdiction": "US",
+    "access": "paid",
+    "url": "https://www.shopulstandards.com/",
+    "source_kind": "standard",
+    "source_ref": "UL Standards shop product page for UL 4600 (productId UL4600; Edition 3 listed Active, published 2023-03-17; Edition 2-1 also listed Active), read 2026-12-19; catalogue facts only",
+    "notes": "The product page URL needs a query string (productId), so the shop root is given; see source_ref for the product id."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "ul-94",
+    "title": "Tests for Flammability of Plastic Materials for Parts in Devices and Appliances",
+    "domain": "safety",
+    "designation": "UL 94",
+    "publisher": "UL Standards & Engagement",
+    "edition": "Edition 7 (2023-02-28)",
+    "status": "current",
+    "jurisdiction": "US",
+    "access": "paid",
+    "url": "https://www.shopulstandards.com/",
+    "source_kind": "standard",
+    "source_ref": "UL Standards shop product page for UL 94 (productId UL94; Edition 7 listed Active, published 2023-02-28; last revision 2026-07-02), read 2026-12-19; catalogue facts only",
+    "notes": "The product page URL needs a query string (productId), so the shop root is given; see source_ref for the product id."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "ul-2271",
+    "title": "Batteries for Use In Light Electric Vehicle (LEV) Applications",
+    "domain": "safety",
+    "designation": "UL 2271",
+    "publisher": "UL Standards & Engagement",
+    "edition": "Edition 3 (2023-09-14)",
+    "status": "current",
+    "jurisdiction": "US",
+    "access": "paid",
+    "url": "https://www.shopulstandards.com/",
+    "source_kind": "standard",
+    "source_ref": "UL Standards shop product page for UL 2271 (productId UL2271; Edition 3 listed Active, published 2023-09-14), read 2026-12-19; catalogue facts only",
+    "notes": "The product page URL needs a query string (productId), so the shop root is given; see source_ref for the product id."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "mil-std-461h",
+    "title": "Requirements for the Control of Electromagnetic Interference Characteristics of Subsystems and Equipment",
+    "domain": "electrical",
+    "designation": "MIL-STD-461H",
+    "publisher": "US Department of Defense",
+    "edition": "Revision H (2026-04-17)",
+    "status": "current",
+    "jurisdiction": "US",
+    "access": "free",
+    "url": "https://quicksearch.dla.mil/",
+    "source_kind": "standard",
+    "source_ref": "DoD ASSIST QuickSearch document details (qsDocDetails, ident_number 35789: status Active, Revision H dated 17-APR-2026, Distribution Statement A, next review 16-APR-2031), read 2026-12-19",
+    "notes": "Supersedes MIL-STD-461G (11 December 2015). Distribution Statement A (public release)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "ipc-7351b",
+    "title": "Generic Requirements for Surface Mount Design and Land Pattern Standard",
+    "domain": "manufacturing",
+    "designation": "IPC-7351B",
+    "publisher": "Global Electronics Association (IPC)",
+    "edition": "Revision B (06/2010)",
+    "status": "withdrawn",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://www.electronics.org/ipc-document-revision-table",
+    "source_kind": "standard",
+    "source_ref": "Global Electronics Association 'IPC Standards Revision Table' page, read 2026-12-19; catalogue facts only - the publisher prohibits AI/text-mining use of its standards content",
+    "notes": "IPC's revision table marks IPC-7351 'No Longer Maintained' (recorded here as withdrawn); no revision C is listed."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "ipc-a-600m",
+    "title": "Acceptability of Printed Boards",
+    "domain": "manufacturing",
+    "designation": "IPC-A-600M",
+    "publisher": "Global Electronics Association (IPC)",
+    "edition": "Revision M (05/2025)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://www.electronics.org/ipc-document-revision-table",
+    "source_kind": "standard",
+    "source_ref": "Global Electronics Association 'IPC Standards Revision Table' page, read 2026-12-19; catalogue facts only - the publisher prohibits AI/text-mining use of its standards content",
+    "notes": "Previous revision K (07/2020)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "ipc-6012f",
+    "title": "Qualification and Performance Specification for Rigid Printed Boards",
+    "domain": "manufacturing",
+    "designation": "IPC-6012F",
+    "publisher": "Global Electronics Association (IPC)",
+    "edition": "Revision F (09/2023)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://www.electronics.org/ipc-document-revision-table",
+    "source_kind": "standard",
+    "source_ref": "Global Electronics Association 'IPC Standards Revision Table' page, read 2026-12-19; catalogue facts only - the publisher prohibits AI/text-mining use of its standards content",
+    "notes": "Supersedes IPC-6012E (02/2020, Amend 1 04/2022)."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "j-std-001j",
+    "title": "Requirements for Soldered Electrical and Electronic Assemblies",
+    "domain": "manufacturing",
+    "designation": "IPC J-STD-001J",
+    "publisher": "Global Electronics Association (IPC)",
+    "edition": "Revision J (04/2024)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://www.electronics.org/ipc-document-revision-table",
+    "source_kind": "standard",
+    "source_ref": "Global Electronics Association 'IPC Standards Revision Table' page, read 2026-12-19; catalogue facts only - the publisher prohibits AI/text-mining use of its standards content",
+    "notes": "Supersedes J-STD-001H (09/2020); automotive addendum JA (09/2025) and space addendum exist."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "j-std-020f",
+    "title": "Moisture/Reflow Sensitivity Classification of Plastic Surface Mount Devices",
+    "domain": "manufacturing",
+    "designation": "IPC/JEDEC J-STD-020F",
+    "publisher": "Global Electronics Association (IPC)",
+    "edition": "Revision F (11/2022)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://www.electronics.org/ipc-document-revision-table",
+    "source_kind": "standard",
+    "source_ref": "Global Electronics Association 'IPC Standards Revision Table' page, read 2026-12-19; catalogue facts only - the publisher prohibits AI/text-mining use of its standards content"
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "j-std-033d",
+    "title": "Handling, Packing, Shipping and Use of Moisture, Reflow, and Process Sensitive Devices",
+    "domain": "manufacturing",
+    "designation": "IPC/JEDEC J-STD-033D",
+    "publisher": "Global Electronics Association (IPC)",
+    "edition": "Revision D (05/2018)",
+    "status": "withdrawn",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://www.electronics.org/ipc-document-revision-table",
+    "source_kind": "standard",
+    "source_ref": "Global Electronics Association 'IPC Standards Revision Table' page, read 2026-12-19; catalogue facts only - the publisher prohibits AI/text-mining use of its standards content",
+    "notes": "IPC's revision table marks J-STD-033 'No Longer Maintained' (recorded here as withdrawn); JEDEC is co-publisher."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "ipc-2581c",
+    "title": "Generic Requirements for Printed Board Assembly Products Manufacturing Description Data and Transfer Methodology",
+    "domain": "manufacturing",
+    "designation": "IPC-2581C",
+    "publisher": "Global Electronics Association (IPC)",
+    "edition": "Revision C (11/2020)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://www.electronics.org/ipc-document-revision-table",
+    "source_kind": "standard",
+    "source_ref": "Global Electronics Association 'IPC Standards Revision Table' page, read 2026-12-19; catalogue facts only - the publisher prohibits AI/text-mining use of its standards content"
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "ipc-7711-7721d",
+    "title": "Rework, Modification and Repair of Electronic Assemblies",
+    "domain": "manufacturing",
+    "designation": "IPC-7711/21D",
+    "publisher": "Global Electronics Association (IPC)",
+    "edition": "Revision D (01/2024)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://www.electronics.org/ipc-document-revision-table",
+    "source_kind": "standard",
+    "source_ref": "Global Electronics Association 'IPC Standards Revision Table' page, read 2026-12-19; catalogue facts only - the publisher prohibits AI/text-mining use of its standards content"
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "ipc-1752b",
+    "title": "Materials Declaration Management",
+    "domain": "environmental",
+    "designation": "IPC-1752B",
+    "publisher": "Global Electronics Association (IPC)",
+    "edition": "Revision B (07/2020)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://www.electronics.org/ipc-document-revision-table",
+    "source_kind": "standard",
+    "source_ref": "Global Electronics Association 'IPC Standards Revision Table' page, read 2026-12-19; catalogue facts only - the publisher prohibits AI/text-mining use of its standards content"
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "asme-y14-5-2018",
+    "title": "Dimensioning and Tolerancing",
+    "domain": "drawing",
+    "designation": "ASME Y14.5-2018 (R2024)",
+    "publisher": "ASME",
+    "edition": "2018, reaffirmed 2024",
+    "status": "current",
+    "jurisdiction": "US",
+    "access": "paid",
+    "url": "https://www.asme.org/codes-standards/find-codes-standards/y14-5-dimensioning-tolerancing",
+    "source_kind": "standard",
+    "source_ref": "ASME catalogue page (Y14.5-2018, reaffirmed 2024; replaces Y14.5-2009), read 2026-12-19; catalogue facts only"
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "iatf-16949-2016",
+    "title": "IATF 16949:2016 - Quality management system requirements for automotive production and relevant service parts organizations",
+    "domain": "quality",
+    "designation": "IATF 16949:2016",
+    "publisher": "International Automotive Task Force (IATF)",
+    "edition": "1st edition (2016)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://www.iatfglobaloversight.org/iatf-169492016/about/",
+    "source_kind": "standard",
+    "source_ref": "IATF 'About IATF 16949:2016' page, read 2026-12-19",
+    "notes": "Cancels and replaces ISO/TS 16949:2009; aligned with ISO 9001. Catalogue facts only. The page does not mention a revision for ISO 9001:2026."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "usb-2-0-specification",
+    "title": "Universal Serial Bus Specification Revision 2.0 (with errata and ECNs)",
+    "domain": "electrical",
+    "designation": "USB 2.0 Specification",
+    "publisher": "USB Implementers Forum (USB-IF)",
+    "edition": "Original release 2000-04-27; package dated 2025-06-03",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "free",
+    "url": "https://www.usb.org/document-library/usb-20-specification",
+    "source_kind": "standard",
+    "source_ref": "USB-IF document library page, read 2026-12-19; specification licence limits use to evaluating implementation, so no summaries"
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "usb-type-c-2-5",
+    "title": "USB Type-C Cable and Connector Specification Release 2.5",
+    "domain": "electrical",
+    "designation": "USB Type-C Cable and Connector Specification Release 2.5",
+    "publisher": "USB Implementers Forum (USB-IF)",
+    "edition": "Release 2.5 (2026-04-08)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "free",
+    "url": "https://www.usb.org/document-library/usb-type-cr-cable-and-connector-specification-release-25",
+    "source_kind": "standard",
+    "source_ref": "USB-IF document library page, read 2026-12-19; specification licence limits use to evaluating implementation, so no summaries"
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "usb-pd-r3-3",
+    "title": "USB Power Delivery Specification Revision 3.3, Version 1.0",
+    "domain": "electrical",
+    "designation": "USB PD Rev 3.3 V1.0",
+    "publisher": "USB Implementers Forum (USB-IF)",
+    "edition": "Revision 3.3 Version 1.0 (2026-11-05)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "free",
+    "url": "https://www.usb.org/document-library/usb-power-delivery",
+    "source_kind": "standard",
+    "source_ref": "USB-IF document library page, read 2026-12-19; specification licence limits use to evaluating implementation, so no summaries"
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "usb4-v2-0",
+    "title": "USB4 Specification Version 2.0",
+    "domain": "electrical",
+    "designation": "USB4 Specification v2.0",
+    "publisher": "USB Implementers Forum (USB-IF)",
+    "edition": "v2.0 (library date 2026-04-02)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "free",
+    "url": "https://www.usb.org/document-library/usb4r-specification-v20",
+    "source_kind": "standard",
+    "source_ref": "USB-IF document library page, read 2026-12-19; specification licence limits use to evaluating implementation, so no summaries"
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "usb-hid-usage-tables-1-7",
+    "title": "HID Usage Tables 1.7",
+    "domain": "electrical",
+    "designation": "HID Usage Tables 1.7",
+    "publisher": "USB Implementers Forum (USB-IF)",
+    "edition": "1.7 (2026-01-27)",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "free",
+    "url": "https://www.usb.org/document-library/hid-usage-tables-17",
+    "source_kind": "standard",
+    "source_ref": "USB-IF document library page (Device Class Specification, 2026-01-27), read 2026-12-19",
+    "notes": "Defines usage codes for keyboards, mice and other HID devices."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "bluetooth-core-7-0",
+    "title": "Bluetooth Core Specification 7.0",
+    "domain": "radio",
+    "designation": "Bluetooth Core Specification 7.0",
+    "publisher": "Bluetooth SIG",
+    "edition": "7.0",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "free",
+    "url": "https://www.bluetooth.com/specifications/specs/core-specification-7-0/",
+    "source_kind": "standard",
+    "source_ref": "Bluetooth SIG specification page (status Adopted; specs index lists 7.0 as newest adopted core), read 2026-12-19",
+    "notes": "Specification Update 29774 is mandatory when claiming compliance. Core 6.0-6.3 remain adopted."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "wpc-qi-v2-3",
+    "title": "Qi Specification v2.3",
+    "domain": "electrical",
+    "designation": "Qi v2.3",
+    "publisher": "Wireless Power Consortium (WPC)",
+    "edition": "v2.3",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "members",
+    "url": "https://www.wirelesspowerconsortium.com/knowledge-base/specifications/",
+    "source_kind": "standard",
+    "source_ref": "WPC Qi Specifications page ('latest Qi Specification version v2.3 is available for WPC Members'), read 2026-12-19",
+    "notes": "History per WPC: v1.0 2010, v1.1 2012, v1.2 2015, v1.3 2021, v2.0 2023."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "ieee-802-15-4-2024",
+    "title": "IEEE Standard for Low-Rate Wireless Networks",
+    "domain": "radio",
+    "designation": "IEEE 802.15.4-2024",
+    "publisher": "IEEE Standards Association",
+    "edition": "2024",
+    "status": "current",
+    "jurisdiction": "International",
+    "access": "paid",
+    "url": "https://standards.ieee.org/ieee/802.15.4/11041/",
+    "source_kind": "standard",
+    "source_ref": "IEEE SA standard page (Active Standard, board approved 2024-09-26, published 2024-12-12, supersedes 802.15.4-2020), read 2026-12-19",
+    "notes": "Amendments 802.15.4ac-2026 and 802.15.4ae-2026 listed. PHY/MAC basis for Zigbee, Thread and similar. Catalogue facts only."
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "nist-ir-8259a",
+    "title": "IoT Device Cybersecurity Capability Core Baseline",
+    "domain": "software",
+    "designation": "NIST IR 8259A",
+    "publisher": "National Institute of Standards and Technology (NIST)",
+    "edition": "May 2020",
+    "status": "current",
+    "jurisdiction": "US",
+    "access": "free",
+    "url": "https://csrc.nist.gov/pubs/ir/8259/a/final",
+    "source_kind": "standard",
+    "source_ref": "NIST CSRC publication page (final, published May 2020), read 2026-12-19"
+   }
+  },
+  {
+   "kind": "standard",
+   "body": {
+    "name": "nist-ir-8259-r1",
+    "title": "Foundational Cybersecurity Activities for IoT Product Manufacturers",
+    "domain": "software",
+    "designation": "NIST IR 8259 Rev. 1",
+    "publisher": "National Institute of Standards and Technology (NIST)",
+    "edition": "Rev. 1 (April 2026)",
+    "status": "current",
+    "jurisdiction": "US",
+    "access": "free",
+    "url": "https://csrc.nist.gov/pubs/ir/8259/r1/final",
+    "source_kind": "standard",
+    "source_ref": "NIST CSRC publication page (final, published April 2026, supersedes IR 8259 of 2020-05-29), read 2026-12-19"
+   }
+  }
+ ]
+}
