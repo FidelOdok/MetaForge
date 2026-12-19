@@ -16,7 +16,11 @@ const FIRST: Record<ReferenceKind, string[]> = {
   stock: ['material', 'manufacturer', 'supplier', 'mpn', 'product_url'],
   standard: ['designation', 'publisher', 'edition', 'status', 'access', 'jurisdiction', 'url'],
   software: [
+    'summary',
     'licence',
+    'licence_note',
+    'status',
+    'last_activity',
     'maintainer',
     'latest_release',
     'release_date',

@@ -173,17 +173,30 @@ REFERENCE_FAMILIES: dict[str, list[str]] = {
     ],
     "software": [
         "flight_stack",
-        "rc_firmware",
         "esc_firmware",
+        "rc_firmware",
         "video_firmware",
         "gnss_firmware",
-        "companion",
-        "ground_station",
-        "driver",
-        "protocol_library",
-        "simulator",
         "rtos",
         "bootloader",
+        "configurator",
+        "ground_station",
+        "companion",
+        "protocol_library",
+        "driver",
+        "simulator",
+        "design_tool",
+        "payload",
+        "mapping",
+        "airspace",
+        "fleet_cloud",
+        "swarm",
+        "log_analysis",
+        "test_bench",
+        "security",
+        "education",
+        "dataset",
+        "open_hardware",
         "other",
     ],
     "tool": [
@@ -227,9 +240,12 @@ _REFERENCE: dict[str, tuple[str, str, str]] = {
         "software",
         "Add software or firmware a design runs: name (identifier, e.g. px4_autopilot), "
         "title, category, maintainer, licence (an SPDX identifier read from the "
-        "repository, e.g. BSD-3-Clause, GPL-3.0-only), repository_url, homepage, "
-        "latest_release, release_date (YYYY-MM-DD), languages, supported_hardware and "
-        "protocols (library protocol names it speaks, e.g. mavlink2, crsf, dshot).",
+        "repository, e.g. BSD-3-Clause, GPL-3.0-only; NONE when there is none, NOASSERTION "
+        "when it is custom or unclear), licence_note (the licence as read), summary, "
+        "repository_url, homepage, status (active, maintained-slow, dormant, archived, "
+        "unverified), last_activity and release_date (YYYY, YYYY-MM or YYYY-MM-DD), "
+        "latest_release, languages, supported_hardware and protocols (library protocol "
+        "names it speaks, e.g. mavlink-2, crsf-receiver-to-fc-rc-link).",
     ),
     "tool": (
         "category",
@@ -972,9 +988,10 @@ def register_catalog_tools(register: Register, service: CatalogService) -> None:
                     "standard": "title, domain, designation, publisher, edition, status, "
                     "jurisdiction, access, url, clauses (replaced), source_kind, source_ref "
                     "or notes.",
-                    "software": "title, category, maintainer, licence, repository_url, "
-                    "homepage, latest_release, release_date, languages, supported_hardware, "
-                    "protocols (lists replaced), source_kind, source_ref or notes.",
+                    "software": "title, category, maintainer, licence, licence_note, summary, "
+                    "repository_url, homepage, status, last_activity, latest_release, "
+                    "release_date, languages, supported_hardware, protocols (lists replaced), "
+                    "source_kind, source_ref or notes.",
                     "tool": "title, category, manufacturer, mpn, product_url, works_with "
                     "(replaced), specs (merged by name), source_kind, source_ref or notes.",
                     "organisation": "title, roles, aliases (replaced), status and "

@@ -9,9 +9,12 @@ by :data:`KIND_SCHEMAS`:
 - **standard**: a standard or regulation, with its designation, publisher, status, how it
   can be read (free, paid, members) and clause-level entries in our own words, usable as
   requirement templates. Paid text is never copied: a clause carries a summary.
-- **software**: software or firmware a design runs: a flight stack, radio or ESC firmware,
-  a driver, a protocol library. Its licence (an SPDX identifier) is required, because a
-  GPL flight stack and a BSD one are different design decisions.
+- **software**: software or firmware a design runs or is built with: a flight stack, radio
+  or ESC firmware, a configurator, a ground station, a simulator. Its licence (an SPDX
+  identifier) is required, because a GPL flight stack and a BSD one are different design
+  decisions; ``NONE`` (no licence found: all rights reserved) and ``NOASSERTION`` (custom,
+  proprietary or unclear) are SPDX's own words for the rest, with the wording read in
+  ``licence_note``.
 - **tool**: a tool or fixture a build or test needs: a crimp tool, a thrust stand, a
   continuity tester, a jig, with what it works with and its sourced limits.
   A wire range is two AWG numbers as the maker prints them: ``wire_min_awg`` is the
@@ -82,6 +85,44 @@ class KindSchema:
     #: Standards only: clause-level entries.
     clauses: bool = False
 
+
+#: What a piece of software is; the drone software survey's categories.
+SOFTWARE_CATEGORIES: tuple[str, ...] = (
+    "flight_stack",
+    "esc_firmware",
+    "rc_firmware",
+    "video_firmware",
+    "gnss_firmware",
+    "rtos",
+    "bootloader",
+    "configurator",
+    "ground_station",
+    "companion",
+    "protocol_library",
+    "driver",
+    "simulator",
+    "design_tool",
+    "payload",
+    "mapping",
+    "airspace",
+    "fleet_cloud",
+    "swarm",
+    "log_analysis",
+    "test_bench",
+    "security",
+    "education",
+    "dataset",
+    "open_hardware",
+    "other",
+)
+#: How alive a project is, read from its repository's activity.
+SOFTWARE_STATUSES: tuple[str, ...] = (
+    "active",
+    "maintained-slow",
+    "dormant",
+    "archived",
+    "unverified",
+)
 
 KIND_SCHEMAS: dict[str, KindSchema] = {
     "stock": KindSchema(
@@ -158,25 +199,18 @@ KIND_SCHEMAS: dict[str, KindSchema] = {
         prefix="sw",
         plural="software",
         family_key="category",
-        families=(
-            "flight_stack",
-            "rc_firmware",
-            "esc_firmware",
-            "video_firmware",
-            "gnss_firmware",
-            "companion",
-            "ground_station",
-            "driver",
-            "protocol_library",
-            "simulator",
-            "rtos",
-            "bootloader",
-            "other",
-        ),
-        text={"maintainer": True, "licence": True, "latest_release": False},
+        families=SOFTWARE_CATEGORIES,
+        text={
+            "maintainer": True,
+            "licence": True,
+            "licence_note": False,
+            "summary": False,
+            "latest_release": False,
+        },
         urls={"repository_url": True, "homepage": False},
         lists={"languages": False, "supported_hardware": False, "protocols": True},
-        dates={"release_date": False},
+        choices={"status": (SOFTWARE_STATUSES, False)},
+        dates={"release_date": False, "last_activity": False},
     ),
     "tool": KindSchema(
         prefix="tl",

@@ -930,11 +930,17 @@ row in one table rather than its own parser:
   public https page and clause-level entries `{id, title, summary}`, usable
   as requirement templates. A summary is in our own words: a paid standard's
   text is never copied.
-- **software**: software or firmware a design runs (flight stacks, RC and
-  ESC firmware, ground stations, drivers, protocol libraries). Its licence is
-  a required SPDX identifier, because a GPL flight stack and a BSD one are
-  different design decisions; `protocols` names the library protocols it
-  speaks.
+- **software**: software or firmware a design runs or is built with
+  (flight stacks, ESC and RC firmware, configurators, ground stations,
+  companion and autonomy stacks, simulators, mapping, Remote ID and UTM,
+  swarms, log analysis, open hardware designs and more; `family` is one of 26
+  categories). Its licence is a required SPDX identifier, because a GPL
+  flight stack and a BSD one are different design decisions; `NONE` (no
+  licence found, so all rights reserved) and `NOASSERTION` (custom,
+  proprietary or unclear) are SPDX's own words for the rest, with the wording
+  read kept in `licence_note`. `status` (active, maintained-slow, dormant,
+  archived, unverified) and `last_activity` record how alive it is;
+  `protocols` names the library protocols it speaks.
 - **tool**: a tool or fixture a build or test needs (crimp tools, thrust
   stands, test equipment, debug probes, jigs), with `works_with` (contact
   families, connector series, MPNs) and sourced limits (wire range in AWG or
@@ -946,10 +952,12 @@ rest of the library, searched by `library.search`, and served at
 `/v1/library/stock`, `/standards`, `/software` and `/tools` with the
 `library.list_*`, `get_*`, `register_*` and `update_*` tools. A seed in
 `twin_core/library/data/reference/` (`reference_seed.py`) adds what the
-library lacks by kind and name and never overwrites. It holds 90 entries,
-each read from its maker's, publisher's or regulator's own page on the day
-recorded: 11 pieces of drone software with the licence and latest release
-each repository reports; 35 stock forms (carbon fibre tubes and plates,
+library lacks by kind and name and never overwrites. It holds 938 entries,
+each read from its maker's, publisher's, regulator's or repository's own page
+on the day recorded: 859 drone software projects from the MetaForge drone
+software survey (licence, last commit and activity read from each
+repository; 125 with no licence file and 40 with a custom or unclear one,
+recorded as such); 35 stock forms (carbon fibre tubes and plates,
 6082 aluminium plate and tube, 1.75 mm filaments); 22 tools (JST's crimp
 tools and applicators by contact, hobby crimpers, thrust stands, soldering
 irons, a multimeter, a debug probe); and 22 standards and regulations (FAA
