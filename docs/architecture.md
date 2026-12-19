@@ -959,13 +959,16 @@ rest of the library, searched by `library.search`, and served at
 with the
 `library.list_*`, `get_*`, `register_*` and `update_*` tools. A seed in
 `twin_core/library/data/reference/` (`reference_seed.py`) adds what the
-library lacks by kind and name and never overwrites. It holds 938 entries,
+library lacks by kind and name and never overwrites. It holds 1,287 entries,
 each read from its maker's, publisher's, regulator's or repository's own page
 on the day recorded: 859 drone software projects from the MetaForge drone
 software survey (licence, last commit and activity read from each
 repository; 125 with no licence file and 40 with a custom or unclear one,
-recorded as such); 35 stock forms (carbon fibre tubes and plates,
-6082 aluminium plate and tube, 1.75 mm filaments); 22 tools (JST's crimp
+recorded as such); 384 stock forms (carbon fibre tube, rod and plate
+from four makers, G10/FR4, 6061, 6082 and 7075 aluminium, stainless,
+brass and titanium, hardened shaft, PTFE and silicone wire by AWG, heat
+shrink and braided sleeving, PORON foam, polycarbonate and acrylic sheet,
+graphite sheet, and 1.75 mm filaments from four makers); 22 tools (JST's crimp
 tools and applicators by contact, hobby crimpers, thrust stands, soldering
 irons, a multimeter, a debug probe); and 22 standards and regulations (FAA
 Parts 107, 89 and the proposed 108, ASTM F3411 and F3548, EU 2019/945 and

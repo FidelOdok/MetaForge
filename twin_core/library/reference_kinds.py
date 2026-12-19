@@ -170,6 +170,7 @@ KIND_SCHEMAS: dict[str, KindSchema] = {
             "thickness_mm",
             "diameter_mm",
             "outer_diameter_mm",
+            "inner_diameter_mm",
             "width_mm",
             "height_mm",
         ),
