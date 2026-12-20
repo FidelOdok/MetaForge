@@ -368,6 +368,15 @@ differently:
 |---------|-------------------|------------------------------|
 | `gateway` | uvicorn's reloader supervises it (`--reload`) | picked up within seconds |
 | `mcp-http` | calls `uvicorn.Server.serve()` in the bootstrap's own event loop, so uvicorn's reloader cannot supervise it; in development `--reload` restarts the whole process instead | picked up on the next restart under `--reload` (the dev override turns it on); otherwise **ignored** until the container restarts |
+| tool adapters (`*-adapter`) and `occt-converter` | the dev override mounts the checkout's `mcp_core`, `observability`, `tool_registry` and each adapter's `entrypoint.py` over the copies the image holds (the converter: its scripts) | picked up when the container restarts, for example `docker compose restart kicad-adapter`; no image build |
+
+An adapter image is pulled from the registry, so without these mounts a local
+adapter runs whatever code its image was built from, however old, and a merge
+to `main` never reaches it. With them, only a new package, a new tool version
+(KiCad, FreeCAD, Blender, OpenFOAM) or a Dockerfile change needs
+`docker compose build <adapter>`. Outside development (`docker compose -f
+docker-compose.yml up`, an image-only host, CI) adapters run their image's
+code, as they should.
 
 ### Live code changes in development
 

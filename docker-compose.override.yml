@@ -33,6 +33,8 @@ services:
     environment:
       - WATCHFILES_FORCE_POLLING=true
     volumes:
+      # The checkout's commit, so health.check can say which code is running (FORGE-951).
+      - ./.git:/app/.git:ro
       - ./api_gateway:/app/api_gateway
       - ./orchestrator:/app/orchestrator
       - ./twin_core:/app/twin_core
@@ -82,6 +84,8 @@ services:
       # and want a reload in seconds.
       - METAFORGE_MCP_SKIP_KNOWLEDGE=${METAFORGE_MCP_SKIP_KNOWLEDGE:-0}
     volumes:
+      # The checkout's commit, so health.check can say which code is running (FORGE-951).
+      - ./.git:/app/.git:ro
       - ./api_gateway:/app/api_gateway
       - ./orchestrator:/app/orchestrator
       - ./twin_core:/app/twin_core
@@ -132,6 +136,8 @@ services:
   # you can.
   design-flow-worker:
     volumes:
+      # Same source as the gateway, its .git included (FORGE-951).
+      - ./.git:/app/.git:ro
       - ./api_gateway:/app/api_gateway
       - ./orchestrator:/app/orchestrator
       - ./twin_core:/app/twin_core
@@ -163,3 +169,89 @@ services:
       - ./domain_agents:/app/domain_agents
       - ./observability:/app/observability
       - ./pyproject.toml:/app/pyproject.toml:ro
+
+  # ---------------------------------------------------------------------
+  # Adapters run the checkout's code (local dev only). Each image copies
+  # mcp_core, observability and tool_registry into /app, and most copy their
+  # own entrypoint.py to /app/entrypoint.py; these mounts replace exactly
+  # those copies. A code change needs `docker compose restart <adapter>`,
+  # never an image build. A new package, tool version or Dockerfile change
+  # still needs a build: that is what the image is for.
+  # ---------------------------------------------------------------------
+  spice-adapter:
+    volumes:
+      - ./mcp_core:/app/mcp_core:ro
+      - ./observability:/app/observability:ro
+      - ./tool_registry:/app/tool_registry:ro
+      - ./tool_registry/tools/spice/entrypoint.py:/app/entrypoint.py:ro
+
+  slicer-adapter:
+    volumes:
+      - ./mcp_core:/app/mcp_core:ro
+      - ./observability:/app/observability:ro
+      - ./tool_registry:/app/tool_registry:ro
+      - ./tool_registry/tools/slicer/entrypoint.py:/app/entrypoint.py:ro
+
+  render-adapter:
+    volumes:
+      - ./mcp_core:/app/mcp_core:ro
+      - ./observability:/app/observability:ro
+      - ./tool_registry:/app/tool_registry:ro
+      - ./tool_registry/tools/render/entrypoint.py:/app/entrypoint.py:ro
+
+  blender-adapter:
+    volumes:
+      - ./mcp_core:/app/mcp_core:ro
+      - ./observability:/app/observability:ro
+      - ./tool_registry:/app/tool_registry:ro
+
+  openfoam-adapter:
+    volumes:
+      - ./mcp_core:/app/mcp_core:ro
+      - ./observability:/app/observability:ro
+      - ./tool_registry:/app/tool_registry:ro
+      - ./tool_registry/tools/openfoam/entrypoint.py:/app/entrypoint.py:ro
+
+  firmware-adapter:
+    volumes:
+      - ./mcp_core:/app/mcp_core:ro
+      - ./observability:/app/observability:ro
+      - ./tool_registry:/app/tool_registry:ro
+      - ./tool_registry/tools/firmware/entrypoint.py:/app/entrypoint.py:ro
+
+  kicad-adapter:
+    volumes:
+      - ./mcp_core:/app/mcp_core:ro
+      - ./observability:/app/observability:ro
+      - ./tool_registry:/app/tool_registry:ro
+      - ./tool_registry/tools/kicad/entrypoint.py:/app/entrypoint.py:ro
+
+  calculix-adapter:
+    volumes:
+      - ./mcp_core:/app/mcp_core:ro
+      - ./observability:/app/observability:ro
+      - ./tool_registry:/app/tool_registry:ro
+
+  cadquery-adapter:
+    volumes:
+      - ./mcp_core:/app/mcp_core:ro
+      - ./observability:/app/observability:ro
+      - ./tool_registry:/app/tool_registry:ro
+      - ./tool_registry/tools/cadquery/entrypoint.py:/app/entrypoint.py:ro
+      - ./tool_registry/tools/cadquery/start.sh:/usr/local/bin/cadquery-start:ro
+
+  freecad-adapter:
+    volumes:
+      - ./mcp_core:/app/mcp_core:ro
+      - ./observability:/app/observability:ro
+      - ./tool_registry:/app/tool_registry:ro
+      - ./tool_registry/tools/freecad/entrypoint.py:/app/entrypoint.py:ro
+
+  # The OCCT converter runs the checkout's scripts (local dev only).
+  occt-converter:
+    volumes:
+      - ./tools/occt-converter/server.py:/app/server.py:ro
+      - ./tools/occt-converter/convert.py:/app/convert.py:ro
+      - ./tools/occt-converter/faces.py:/app/faces.py:ro
+      - ./tools/occt-converter/colorize.py:/app/colorize.py:ro
+      - ./tools/occt-converter/component_ids.py:/app/component_ids.py:ro
