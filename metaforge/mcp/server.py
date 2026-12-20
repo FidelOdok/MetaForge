@@ -4430,6 +4430,11 @@ class UnifiedMcpServer:
         report: dict[str, Any] = {
             "service": "metaforge-mcp",
             "version": self._version,
+            # FORGE-951: the version is always the installed image's. A process
+            # that hot-reloads a mounted checkout runs that instead, and
+            # code.running_sha says which commit, or unknown.
+            "version_of": "image",
+            "runs": "mounted checkout (code.running_sha)" if self._reloads else "image",
             "code": code,
             # A stale process is not "healthy": it answers every request
             # correctly for code nobody is looking at.

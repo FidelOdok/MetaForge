@@ -24,6 +24,14 @@ Two SHAs, because the sidecar is the case where they differ:
 
 When they disagree, the process is running something other than the code
 sitting next to it. For the sidecar that is the definition of the bug.
+
+``running_sha`` (FORGE-951) is the one that answers "what is this process
+running": the mounted checkout's commit for a process that hot-reloads it, the
+image's for one that does not. A hot-reloading process whose checkout has no
+readable ``.git`` cannot say which commit it runs, so it reports ``unknown``
+rather than ``current``: the image's version and build SHA describe the image
+underneath, not the code in use, and reading them as the running code made a
+live, current local stack look weeks old.
 """
 
 from __future__ import annotations
@@ -84,14 +92,24 @@ class CodeVersion:
         """
         if self.stale:
             return "stale"
-        if not self.build_sha or not self.source_sha:
-            return "unknown" if not self.reloads else "current"
-        return "current"
+        if not self.source_sha:
+            # Whether or not it reloads, nothing here can name the code in use.
+            return "unknown"
+        if self.reloads:
+            # The reloader runs the mounted checkout, whose commit is known.
+            return "current"
+        return "current" if self.build_sha else "unknown"
+
+    @property
+    def running_sha(self) -> str | None:
+        """The commit this process executes, when that can be known."""
+        return self.source_sha if self.reloads else self.build_sha
 
     def report(self) -> dict[str, object]:
         out: dict[str, object] = {
             "build_sha": (self.build_sha or "unknown")[:_SHORT],
             "source_sha": (self.source_sha or "unknown")[:_SHORT],
+            "running_sha": (self.running_sha or "unknown")[:_SHORT],
             "stale": self.stale,
             "result": self.result,
             # Said explicitly rather than left to be inferred from a
@@ -106,6 +124,14 @@ class CodeVersion:
                 "(or a rebuild, if dependencies moved) is needed before the mounted "
                 "code takes effect. Symptoms look like a smaller deployment: an "
                 "older protocol version and missing tools."
+            )
+        elif self.reloads and not self.source_sha:
+            out["detail"] = (
+                "This process hot-reloads the mounted checkout, but the checkout's "
+                "commit cannot be read (no .git at the source root), so which code is "
+                "running is unknown. build_sha and the service version describe the "
+                "image underneath, not the code in use. Mount the checkout's .git "
+                "read-only at the source root to report it."
             )
         elif not self.build_sha:
             # Said plainly rather than left as a silent pass: without a build
