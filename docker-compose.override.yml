@@ -136,6 +136,8 @@ services:
   # you can.
   design-flow-worker:
     volumes:
+      # Same source as the gateway, its .git included (FORGE-951).
+      - ./.git:/app/.git:ro
       - ./api_gateway:/app/api_gateway
       - ./orchestrator:/app/orchestrator
       - ./twin_core:/app/twin_core
