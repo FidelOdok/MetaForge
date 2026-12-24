@@ -114,6 +114,24 @@ MetaForge supports two operational modes:
 
 **Never publish artifacts to `https://claude.ai/code/artifact/`.** When you build an artifact-style deliverable (architecture briefings, visual reports, standalone HTML/Markdown pages), do **not** use the hosted Artifact/publish tool. Instead write the file into the repo's gitignored **`.artifacts/`** directory as a temporary local file and share that local path. These are scratch outputs: they are ignored by `.gitignore` and **must never be committed** or land in git history.
 
+### How every artifact page is built
+
+When the user asks for a page (a claude.ai artifact or a local HTML report), follow
+`.artifacts/CLAUDE.md`, which holds the full rules, and build from the shared files in
+`.artifacts/house/` (`house.css`, `diagram.js`). The core of it:
+
+- **Interactive diagrams first.** Ideas are held in diagrams; selecting a node shows its
+  explainer beside the diagram. Prose comes after, as the explainer, and never repeats the figure.
+- **Full width.** Content uses the whole window inside fixed gutters; only paragraphs keep a
+  reading measure. Tables show every column at desktop width and stack on phones.
+- **One navigation pattern.** A plain header (title, a lede that states the conclusion, a
+  source line), then one sticky row of section links. No sidebars, no coloured bands.
+- **One look.** Light only; Inter Tight and Inter; type 44/28/18/16.5/14/13; spacing
+  4–64px; one accent blue, with green, amber and red only for status.
+- **Diagrams through the kit,** drawn at the container's real width, on an 8px grid, with
+  labelled right-angle arrows and loop-backs that name their exit condition.
+- **Check the running page in a browser** before calling it done.
+
 ## Build & Development Commands
 
 ```bash
