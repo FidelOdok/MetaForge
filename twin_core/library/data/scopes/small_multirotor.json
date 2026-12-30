@@ -1,0 +1,343 @@
+{
+  "scope": "small_multirotor",
+  "version": 1,
+  "title": "Small multirotors: 50 g to 1 kg, 2 to 5 inch props, 1S to 6S",
+  "why": "The classes MetaForge designs in this pass, with one class either side of the first project (a 180 g, 3.5 inch, 3S indoor quad) so a sweep can find a better answer up or down.",
+  "envelope": {
+    "all_up_mass_g": [
+      50,
+      1000
+    ],
+    "prop_diameter_in": [
+      2,
+      5
+    ],
+    "cells_series": [
+      1,
+      6
+    ],
+    "rotor_count": [
+      4,
+      6
+    ],
+    "use": "indoor and light outdoor multirotors"
+  },
+  "inclusion": {
+    "in_range": "Every range given for the family holds. A spec the part does not state is not a reason to include it: the part is listed as incomplete instead.",
+    "sold_now": "The maker still lists the part, or a current retailer offer exists. A part whose lifecycle says end of life is kept for reference and excluded from candidate pools.",
+    "has_tool_data": "The fields the design tools need are present (required below). A motor without a bench table cannot be sized and is counted as a gap, not a candidate.",
+    "sourced": "Every value comes from the maker's page or datasheet, with its link and the date read. Prices are never part of the scope; they are read on demand.",
+    "product_page": "A part is a product only with a maker or seller page (its datasheet link). Entries without one, such as firmware build targets for flight controllers and ESCs, are counted as reference only: useful for compatibility, never a design candidate and never a gap to fill."
+  },
+  "families": {
+    "motor": {
+      "match": {
+        "family": "motor",
+        "title_class": [
+          "motor"
+        ]
+      },
+      "derived_from": "Thrust per motor of about 25 to 500 g at twice the hover share for the envelope's masses, on 2 to 5 inch props: brushless outrunners from about 1103 to 2306.",
+      "ranges": {
+        "outer_diameter_mm": [
+          12,
+          32
+        ],
+        "kv_rpm_per_v": [
+          1300,
+          12000
+        ],
+        "mass_kg": [
+          0.003,
+          0.04
+        ]
+      },
+      "stator_from_title": {
+        "pattern": "\\b(\\d{2})(\\d{2})(?:\\.\\d)?\\b(?!\\s*kv)",
+        "width_mm": [
+          11,
+          23
+        ],
+        "height_mm": [
+          2,
+          12
+        ],
+        "why": "A brushless motor's four-digit code is stator width then height in mm (1303: 13 x 3 mm). The pattern reads any such code, not followed by KV, and the range decides."
+      },
+      "required": {
+        "specs": [
+          "mass_kg",
+          "kv_rpm_per_v",
+          "outer_diameter_mm"
+        ],
+        "performance": [
+          "motor_bench"
+        ]
+      },
+      "makers": [
+        "EMAX",
+        "T-Motor",
+        "BrotherHobby",
+        "iFlight",
+        "RCinPower",
+        "Flywoo",
+        "BETAFPV",
+        "Happymodel",
+        "AxisFlying"
+      ],
+      "plausibility": {
+        "mass_kg_per_outer_diameter_mm_cubed": [
+          2e-07,
+          8e-06
+        ],
+        "why": "A motor's mass grows with its bell diameter cubed. 8e-6 kg/mm^3 is about six times the densest motor in the envelope (EMAX E3 1303 is 1.3e-6) and well under solid steel (6.2e-6 for a cylinder of that diameter and height); a value outside the band is a reading error, such as a pack of motors or the wrong unit."
+      }
+    },
+    "propeller": {
+      "match": {
+        "family": "other",
+        "title_class": [
+          "propeller"
+        ]
+      },
+      "derived_from": "The envelope's prop sizes.",
+      "ranges": {
+        "outer_diameter_mm": [
+          50,
+          128
+        ],
+        "blade_count": [
+          2,
+          5
+        ]
+      },
+      "required": {
+        "specs": [
+          "outer_diameter_mm",
+          "blade_count",
+          "pitch_mm",
+          "mass_kg"
+        ]
+      },
+      "makers": [
+        "Gemfan",
+        "HQProp",
+        "DALPROP",
+        "iFlight",
+        "Azure Power"
+      ],
+      "plausibility": {
+        "mass_kg_per_outer_diameter_mm_cubed": [
+          5e-10,
+          2e-08
+        ],
+        "why": "Props are thin mouldings, so their ratio is far lower than a motor's: real 2 to 5 inch props in the library sit between about 1.5e-9 and 7.5e-9 (a 5 inch Ethix at 3.6 g is 1.8e-9). A ratio far above the band is usually a pack of several or a wrong unit."
+      }
+    },
+    "battery": {
+      "match": {
+        "family": "battery",
+        "title_class": [
+          "battery"
+        ]
+      },
+      "derived_from": "Hover power for the envelope's masses times 3 to 20 minutes, at 1S to 6S.",
+      "ranges": {
+        "nominal_voltage_v": [
+          3.6,
+          22.8
+        ],
+        "capacity_mah": [
+          300,
+          3000
+        ],
+        "mass_kg": [
+          0.008,
+          0.45
+        ]
+      },
+      "required": {
+        "specs": [
+          "mass_kg",
+          "capacity_mah",
+          "nominal_voltage_v",
+          "max_continuous_discharge_a",
+          "length_mm",
+          "width_mm",
+          "height_mm"
+        ]
+      },
+      "makers": [
+        "Tattu",
+        "CNHL",
+        "GNB (Gaoneng)",
+        "Auline",
+        "BETAFPV",
+        "Molicel",
+        "Samsung SDI"
+      ]
+    },
+    "esc": {
+      "match": {
+        "family": "module",
+        "title_class": [
+          "esc"
+        ]
+      },
+      "derived_from": "Peak current of the motor range on 1S to 6S, in the stack sizes those frames use (16x16 to 30.5x30.5 mm holes).",
+      "ranges": {
+        "rated_current_a": [
+          5,
+          65
+        ],
+        "input_voltage_max_v": [
+          4.2,
+          30
+        ],
+        "length_mm": [
+          18,
+          45
+        ],
+        "width_mm": [
+          18,
+          45
+        ]
+      },
+      "required": {
+        "specs": [
+          "mass_kg",
+          "rated_current_a",
+          "input_voltage_min_v",
+          "input_voltage_max_v",
+          "length_mm",
+          "width_mm"
+        ]
+      },
+      "makers": [
+        "Holybro",
+        "SpeedyBee",
+        "T-Motor",
+        "Diatone",
+        "iFlight",
+        "Aikon",
+        "Flywoo",
+        "BETAFPV"
+      ]
+    },
+    "flight_controller": {
+      "match": {
+        "family": "module",
+        "title_class": [
+          "flight controller"
+        ]
+      },
+      "derived_from": "The same stack sizes, inside the envelope's mass budget.",
+      "ranges": {
+        "mass_kg": [
+          0.001,
+          0.03
+        ],
+        "length_mm": [
+          18,
+          45
+        ],
+        "width_mm": [
+          18,
+          45
+        ]
+      },
+      "required": {
+        "specs": [
+          "mass_kg",
+          "length_mm",
+          "width_mm",
+          "input_voltage_min_v",
+          "input_voltage_max_v"
+        ]
+      },
+      "makers": [
+        "Holybro",
+        "Matek",
+        "SpeedyBee",
+        "iFlight",
+        "Diatone",
+        "Flywoo",
+        "BETAFPV",
+        "ModalAI"
+      ]
+    },
+    "companion_computer": {
+      "match": {
+        "family": "module",
+        "title_class": [
+          "companion computer"
+        ]
+      },
+      "derived_from": "Onboard compute that fits the envelope's mass and power budget.",
+      "ranges": {
+        "mass_kg": [
+          0.003,
+          0.06
+        ],
+        "power_w": [
+          0.3,
+          15
+        ]
+      },
+      "required": {
+        "specs": [
+          "mass_kg",
+          "length_mm",
+          "width_mm",
+          "power_w"
+        ]
+      },
+      "makers": [
+        "ModalAI",
+        "NVIDIA",
+        "Raspberry Pi",
+        "Luxonis",
+        "Radxa"
+      ]
+    },
+    "frame": {
+      "match": {
+        "family": "other",
+        "title_class": [
+          "frame"
+        ]
+      },
+      "derived_from": "Frames for the envelope's prop sizes, inside its mass budget.",
+      "ranges": {
+        "mass_kg": [
+          0.005,
+          0.15
+        ]
+      },
+      "prop_from_title": {
+        "pattern": "(\\d(?:\\.\\d)?)\\s*(?:in\\b|inch|\")",
+        "inches": [
+          2,
+          5
+        ]
+      },
+      "required": {
+        "specs": [
+          "mass_kg",
+          "length_mm",
+          "width_mm"
+        ]
+      },
+      "makers": [
+        "iFlight",
+        "GEPRC",
+        "Flywoo",
+        "Diatone",
+        "TBS",
+        "ImpulseRC",
+        "Armattan",
+        "BETAFPV"
+      ]
+    }
+  }
+}
