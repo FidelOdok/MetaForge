@@ -222,6 +222,8 @@ _RUNTIME_INJECTED_ADAPTER_IDS = frozenset(
     | {"packaging"}
     # FORGE-670: fixed-wing aircraft arithmetic, in-process.
     | {"aircraft"}
+    # FORGE-963: multirotor sizing arithmetic, in-process.
+    | {"multirotor"}
     # FORGE-899: component.find / component.adopt, borrowing the library and distributors.
     | {"component_finder"}
 )
@@ -1659,6 +1661,23 @@ async def bootstrap_tool_registry(
                 failed.append("aircraft")
         else:
             skipped.append("aircraft")
+
+        # ----- Multirotor MCP adapter (FORGE-963) -----
+        # Mass, hover, endurance and thrust margin from bench data, like
+        # aircraft: registers wherever it is asked for.
+        if _is_adapter_enabled("multirotor") and (not adapter_ids or "multirotor" in adapter_ids):
+            try:
+                from tool_registry.tools.multirotor.adapter import MultirotorServer
+
+                await registry.register_adapter(MultirotorServer())
+                registered.append("multirotor")
+                logger.info("multirotor_mcp_adapter_registered")
+            except Exception as exc:
+                logger.error("multirotor_mcp_adapter_failed", error=str(exc))
+                span.record_exception(exc)
+                failed.append("multirotor")
+        else:
+            skipped.append("multirotor")
 
         # ----- Vendor connector MCP adapter (FORGE-427) -----
         if vendor_service is not None and _is_adapter_enabled("vendor"):

@@ -343,7 +343,7 @@ Every registered tool has a tenancy in `TOOL_RULES`:
 | `account_create` | `project.create` (1) | the new project is passed to `project_created()`; if that fails the project is deleted again and the call fails |
 | `shared_read` | the library's reads, `component.search_*`, `kicad.search_library`, `flow.list`, `health.check` ... (25) | reference data; library reads see shared entries plus the account's own |
 | `tenant_library` | `library.register_*`, `library.update_*` (12) | allowed when the scope names a `tenant`; changes to shared entries are refused by the store |
-| `stateless` | `aircraft.*`, `power.*`, `cadquery.validate_shape`, distributor searches, `web.*` ... (49) | computed from the arguments or asked of an outside service; no project data |
+| `stateless` | `aircraft.*`, `multirotor.size`, `power.*`, `cadquery.validate_shape`, distributor searches, `web.*` ... (50) | computed from the arguments or asked of an outside service; no project data |
 | `adapter_workspace` | `freecad.*`, most `cadquery.*`, `calculix.run_*`, `kicad.*` exports, `tripo.*` ... (118) | work in a tool adapter's own work directory; allowed (see the limits below) |
 | `blocked` | see below (26) | refused, naming the tool and why |
 
