@@ -317,6 +317,34 @@ or everywhere; a part sold only by blocked sellers is left out of the estimate w
 saying why. Code:
 `twin_core/library/organisations.py`, `twin_core/library/organisation_migration.py`.
 
+## Design scopes: how much of the market the library holds
+
+The library is filled for the products being designed, not for the whole
+market. A **scope** file in `twin_core/library/data/scopes/` bounds a part
+catalogue:
+
+- an **envelope**: the products in this pass (for `small_multirotor`: 50 g to
+  1 kg all-up, 2 to 5 inch props, 1S to 6S, four to six rotors);
+- **per-family ranges** derived from it with physics (motors from about 1103 to
+  2306, read from the stator code in the title; packs of 300 to 3000 mAh; ESCs
+  of 5 to 65 A);
+- **inclusion rules**: in range, still sold, carrying the fields the design
+  tools need, and sourced;
+- **required fields** per family (a motor needs a `motor_bench` table, or
+  `multirotor.size` cannot use it);
+- **plausibility bands** that catch reading errors, such as a motor's mass
+  against its bell diameter cubed.
+
+Prices and stock are never part of a scope; they change weekly and are read
+when a part is being considered.
+
+`python scripts/library_scope_coverage.py small_multirotor` reads a gateway's
+components against a scope and prints, per family, how many parts match, are
+in range, are complete enough for the tools, and which fields are missing. It
+also lists suspect values and makers with no parts yet. A spec a part does not
+state never puts it out of range: the part counts as in scope and incomplete,
+so a gap shows as a gap. The report reads the library and never edits it.
+
 ## Finding a component: the library first, then the distributors
 
 `component.find` takes a need in a few words (a part's job and key limits, or a part
