@@ -26,6 +26,7 @@ def motor(title: str, **specs: float) -> dict[str, object]:
         "title": f"{title} (motor)",
         "family": "motor",
         "manufacturer": "EMAX",
+        "datasheet": {"url": "https://example.com/motor"},
         "specs": {k: s(v) for k, v in specs.items()},
         "performance": [],
     }
@@ -92,6 +93,7 @@ def test_implausible_values_are_flagged_not_counted_complete() -> None:
     bad = {
         "id": "p1",
         "title": "Gemfan 3525 (propeller)",
+        "datasheet": {"url": "https://example.com/part"},
         "family": "other",
         "specs": {
             "outer_diameter_mm": s(89.5),
@@ -103,6 +105,7 @@ def test_implausible_values_are_flagged_not_counted_complete() -> None:
     good = {
         "id": "p2",
         "title": "Ethix S3 5x3.1x3 (propeller)",
+        "datasheet": {"url": "https://example.com/part"},
         "family": "other",
         "specs": {
             "outer_diameter_mm": s(127),
@@ -124,6 +127,7 @@ def test_title_ranges_for_stator_and_frame_size() -> None:
     frame7 = {
         "id": "f",
         "title": "Some 7in long range frame (frame)",
+        "datasheet": {"url": "https://example.com/part"},
         "family": "other",
         "specs": {"mass_kg": s(0.14)},
     }
@@ -138,4 +142,16 @@ def test_missing_makers_and_markdown() -> None:
     assert "EMAX" not in report["families"]["motor"]["makers_missing"]
     assert "T-Motor" in report["families"]["motor"]["makers_missing"]
     text = render_markdown(report)
-    assert "| motor | 1 | 1 |" in text and "no parts yet from" in text
+    assert "| motor | 1 | 0 | 1 |" in text and "no parts yet from" in text
+
+
+def test_entries_without_a_product_page_are_reference_only() -> None:
+    scope = load_scope("small_multirotor")
+    target = {
+        "id": "t",
+        "title": "OMNIBUSF4NANOV7 (flight controller)",
+        "family": "module",
+        "specs": {},
+    }
+    rep = coverage(scope, [target])["families"]["flight_controller"]
+    assert rep["reference_only"] == 1 and rep["in_scope"] == 0 and not rep["missing"]

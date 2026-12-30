@@ -26,7 +26,8 @@
     "in_range": "Every range given for the family holds. A spec the part does not state is not a reason to include it: the part is listed as incomplete instead.",
     "sold_now": "The maker still lists the part, or a current retailer offer exists. A part whose lifecycle says end of life is kept for reference and excluded from candidate pools.",
     "has_tool_data": "The fields the design tools need are present (required below). A motor without a bench table cannot be sized and is counted as a gap, not a candidate.",
-    "sourced": "Every value comes from the maker's page or datasheet, with its link and the date read. Prices are never part of the scope; they are read on demand."
+    "sourced": "Every value comes from the maker's page or datasheet, with its link and the date read. Prices are never part of the scope; they are read on demand.",
+    "product_page": "A part is a product only with a maker or seller page (its datasheet link). Entries without one, such as firmware build targets for flight controllers and ESCs, are counted as reference only: useful for compatibility, never a design candidate and never a gap to fill."
   },
   "families": {
     "motor": {

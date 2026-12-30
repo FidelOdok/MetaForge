@@ -329,7 +329,9 @@ catalogue:
   2306, read from the stator code in the title; packs of 300 to 3000 mAh; ESCs
   of 5 to 65 A);
 - **inclusion rules**: in range, still sold, carrying the fields the design
-  tools need, and sourced;
+  tools need, sourced, and a product with its own page (an entry without one,
+  such as a firmware build target, is counted as reference only: useful for
+  compatibility, never a candidate and never a gap to fill);
 - **required fields** per family (a motor needs a `motor_bench` table, or
   `multirotor.size` cannot use it);
 - **plausibility bands** that catch reading errors, such as a motor's mass

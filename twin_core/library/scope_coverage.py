@@ -128,6 +128,12 @@ def _missing(spec: dict[str, Any], entry: dict[str, Any]) -> list[str]:
     return missing
 
 
+def _has_product_page(entry: dict[str, Any]) -> bool:
+    raw = entry.get("datasheet")
+    url = raw.get("url") if isinstance(raw, dict) else raw
+    return bool(str(url or "").strip())
+
+
 def _lifecycle(entry: dict[str, Any]) -> str:
     raw = entry.get("lifecycle")
     status = raw.get("status") if isinstance(raw, dict) else raw
@@ -145,6 +151,7 @@ def coverage(scope: dict[str, Any], entries: list[dict[str, Any]]) -> dict[str, 
         families: dict[str, dict[str, Any]] = {
             fam: {
                 "matched": 0,
+                "reference_only": 0,
                 "in_range": 0,
                 "range_unknown": 0,
                 "out_of_range": 0,
@@ -164,6 +171,9 @@ def coverage(scope: dict[str, Any], entries: list[dict[str, Any]]) -> dict[str, 
                 continue
             spec, row = scope["families"][fam], families[fam]
             row["matched"] += 1
+            if "product_page" in scope["inclusion"] and not _has_product_page(entry):
+                row["reference_only"] += 1
+                continue
             state, out = _range_state(spec, entry)
             if state == "out":
                 row["out_of_range"] += 1
@@ -195,6 +205,7 @@ def coverage(scope: dict[str, Any], entries: list[dict[str, Any]]) -> dict[str, 
             have = {m.lower() for m in row["makers"]}
             report["families"][fam] = {
                 "matched": row["matched"],
+                "reference_only": row["reference_only"],
                 "in_scope": in_scope,
                 "in_range": row["in_range"],
                 "range_unknown": row["range_unknown"],
@@ -223,14 +234,15 @@ def render_markdown(report: dict[str, Any]) -> str:
     lines = [
         f"# Library coverage: {report['scope']} (scope v{report['version']})",
         "",
-        "| Family | Matched | In scope | Out of range | Complete | Share | Top missing fields "
-        "| Suspect | Lifecycle unknown |",
-        "|---|---|---|---|---|---|---|---|---|",
+        "| Family | Matched | Reference only | In scope | Out of range | Complete | Share "
+        "| Top missing fields | Suspect | Lifecycle unknown |",
+        "|---|---|---|---|---|---|---|---|---|---|",
     ]
     for fam, r in report["families"].items():
         top = ", ".join(f"{k} ({v})" for k, v in list(r["missing"].items())[:4]) or "none"
         lines.append(
-            f"| {fam} | {r['matched']} | {r['in_scope']} | {r['out_of_range']} | {r['complete']} | "
+            f"| {fam} | {r['matched']} | {r['reference_only']} | {r['in_scope']} "
+            f"| {r['out_of_range']} | {r['complete']} | "
             f"{r['complete_share']:.0%} | {top} | {len(r['suspect'])} "
             f"| {r['lifecycle'].get('unknown', 0)} |"
         )
