@@ -338,7 +338,13 @@ catalogue:
   against its bell diameter cubed.
 
 Prices and stock are never part of a scope; they change weekly and are read
-when a part is being considered.
+when a part is being considered. Being able to buy a part is still a hard
+requirement: `market.read_offer` reads one seller page's published offer into
+the part's `suppliers` as a dated offer (with an `availability` such as
+`in_stock` when the page gives no count), and the coverage report counts a part
+as **buyable** only with an offer read within the scope's
+`buyable_within_days` (30) that can be ordered now. Its "complete and buyable"
+column is the real candidate pool for a design.
 
 `python scripts/library_scope_coverage.py small_multirotor` reads a gateway's
 components against a scope and prints, per family, how many parts match, are

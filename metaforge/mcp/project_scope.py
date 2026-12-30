@@ -459,6 +459,7 @@ TOOL_RULES: dict[str, ToolRule] = {
         "web.extract",
         "web.fetch",
         "web.search",
+        "market.read_offer",
         "simready.search",
         "simready.inspect",
         "tripo.get_balance",

@@ -222,6 +222,8 @@ _RUNTIME_INJECTED_ADAPTER_IDS = frozenset(
     | {"packaging"}
     # FORGE-670: fixed-wing aircraft arithmetic, in-process.
     | {"aircraft"}
+    # FORGE-972: dated offers from one seller page, in-process.
+    | {"market"}
     # FORGE-899: component.find / component.adopt, borrowing the library and distributors.
     | {"component_finder"}
 )
@@ -1659,6 +1661,23 @@ async def bootstrap_tool_registry(
                 failed.append("aircraft")
         else:
             skipped.append("aircraft")
+
+        # ----- Market MCP adapter (FORGE-972) -----
+        # One seller page per call, same public-host checks as web.fetch:
+        # registers wherever it is asked for, like web.
+        if _is_adapter_enabled("market") and (not adapter_ids or "market" in adapter_ids):
+            try:
+                from tool_registry.tools.market.adapter import MarketServer
+
+                await registry.register_adapter(MarketServer())
+                registered.append("market")
+                logger.info("market_mcp_adapter_registered")
+            except Exception as exc:
+                logger.error("market_mcp_adapter_failed", error=str(exc))
+                span.record_exception(exc)
+                failed.append("market")
+        else:
+            skipped.append("market")
 
         # ----- Vendor connector MCP adapter (FORGE-427) -----
         if vendor_service is not None and _is_adapter_enabled("vendor"):

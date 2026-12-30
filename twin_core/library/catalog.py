@@ -913,6 +913,18 @@ def parse_link(where: str, raw: Any) -> str:
 
 _ISO_DAY = re.compile(r"\d{4}-\d{2}-\d{2}")
 _CURRENCY = re.compile(r"[A-Z]{3}")
+#: FORGE-972: what a seller's page says about stock when it gives no quantity (the
+#: schema.org ItemAvailability values most shops publish), so "in stock, count not
+#: shown" is recorded as that rather than as an unknown or a made-up number.
+OFFER_AVAILABILITY: tuple[str, ...] = (
+    "in_stock",
+    "limited",
+    "preorder",
+    "backorder",
+    "out_of_stock",
+    "discontinued",
+    "unknown",
+)
 MAX_PRICE_BREAKS = 20
 
 
@@ -994,6 +1006,13 @@ def parse_offer(where: str, raw: Any) -> dict[str, Any]:
     for key in ("stock", "lead_time_days"):
         if raw.get(key) is not None:
             out[key] = _whole(f"{where}.offer.{key}", raw.get(key), low=0)
+    if raw.get("availability") is not None:
+        availability = str(raw.get("availability") or "").strip().lower()
+        if availability not in OFFER_AVAILABILITY:
+            raise CatalogError(
+                f"{where}.offer.availability must be one of {', '.join(OFFER_AVAILABILITY)}"
+            )
+        out["availability"] = availability
     if raw.get("pack") is not None:
         out["pack"] = parse_pack(f"{where}.offer.pack", raw.get("pack"))
     out["confirmed"] = raw.get("confirmed", True) is not False
