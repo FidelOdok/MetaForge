@@ -191,6 +191,8 @@ READ_ONLY: frozenset[str] = frozenset(
         "aircraft.cruise_performance",
         "aircraft.trim_stability",
         "aircraft.electric_endurance",
+        # FORGE-963: multirotor sizing over the caller's figures.
+        "multirotor.size",
         # FORGE-451: machine library reads.
         "library.list_machines",
         "library.get_machine",

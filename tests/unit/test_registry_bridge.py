@@ -74,7 +74,8 @@ class TestRegistryMcpBridge:
         # +1: image.fetch is registered without a key too (FORGE-923).
         # +1: geometry.build_from_estimate (FORGE-928).
         # +1: files.fetch_url.
-        assert len(tools) == 135
+        # +1: multirotor.size (FORGE-963).
+        assert len(tools) == 136
 
     async def test_list_tools_filter_capability(self):
         """List tools filtered by capability."""

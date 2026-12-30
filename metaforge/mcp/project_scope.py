@@ -433,6 +433,7 @@ TOOL_RULES: dict[str, ToolRule] = {
         "aircraft.electric_endurance",
         "aircraft.trim_stability",
         "aircraft.wing_sizing",
+        "multirotor.size",
         "packaging.box_compression",
         "packaging.rsc_dieline",
         "robot.diff_drive_kinematics",
