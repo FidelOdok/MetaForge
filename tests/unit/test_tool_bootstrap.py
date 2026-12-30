@@ -105,7 +105,8 @@ class TestBootstrapToolRegistry:
         assert isinstance(registry, ToolRegistry)
         adapters = registry.list_adapters()
         # +1: web registers without a search key now (web.fetch needs none).
-        assert len(adapters) == 23
+        # +1: FORGE-972 the market offer reader.
+        assert len(adapters) == 24
         adapter_ids = {a.adapter_id for a in adapters}
         assert adapter_ids == {
             "cadquery",
@@ -126,6 +127,7 @@ class TestBootstrapToolRegistry:
             "robot",
             "packaging",
             "aircraft",
+            "market",
             "firmware",
             "simready",
             "slicer",
@@ -139,7 +141,7 @@ class TestBootstrapToolRegistry:
         registry = ToolRegistry()
         result = await bootstrap_tool_registry(registry=registry)
         assert result is registry
-        assert len(registry.list_adapters()) == 23
+        assert len(registry.list_adapters()) == 24
 
     async def test_bootstrap_specific_adapters(self):
         """Bootstrap only registers specified adapter IDs."""
@@ -274,7 +276,8 @@ class TestBootstrapToolRegistry:
         # +1: image.fetch is registered without a key (FORGE-923).
         # +1: geometry.build_from_estimate (FORGE-928).
         # +1: files.fetch_url.
-        assert len(tools) == 135
+        # +1: market.read_offer (FORGE-972).
+        assert len(tools) == 136
 
     async def test_bootstrap_capability_discovery(self):
         """Bootstrapped tools can be discovered by capability."""

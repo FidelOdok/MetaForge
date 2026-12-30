@@ -338,7 +338,23 @@ catalogue:
   against its bell diameter cubed.
 
 Prices and stock are never part of a scope; they change weekly and are read
-when a part is being considered.
+when a part is being considered. Being able to buy a part is still a hard
+requirement: `market.read_offer` reads one seller page's published offer into
+the part's `suppliers` as a dated offer (with an `availability` such as
+`in_stock` when the page gives no count), and the coverage report counts a part
+as **buyable** only with an offer read within the scope's
+`buyable_within_days` (30) that can be ordered now. Its "complete and buyable"
+column is the real candidate pool for a design.
+
+Whether buying the parts is a hard gate is the project's choice.
+`library.check_buyability` takes BOM lines (`{ref, qty}`) and returns each
+line's buyable status, its cheapest orderable offer, the BOM cost per currency
+and `unbuyable_bom_lines`. Record a `bom_buyable` requirement on the project
+(metric `unbuyable_bom_lines`, `<= 0`) and record the check as evidence:
+severity `error` makes an unbuyable line fail the gate, `warning` reports it
+without failing, and no requirement leaves it unchecked. The tool's own
+`policy` (`hard`, `warn`, `off`) gives the same answer for a quick check
+outside a gate.
 
 `python scripts/library_scope_coverage.py small_multirotor` reads a gateway's
 components against a scope and prints, per family, how many parts match, are

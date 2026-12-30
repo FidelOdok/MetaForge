@@ -141,6 +141,8 @@ READ_ONLY: frozenset[str] = frozenset(
         "web.extract",
         "web.fetch",
         "web.search",
+        # FORGE-972: reads one seller page; nothing written.
+        "market.read_offer",
         # Status of a Meshy job: a GET against Meshy, nothing spent or written.
         "meshy.get_task",
         # Measures an uploaded copy on Zoo's servers; nothing stored or written.
@@ -230,6 +232,7 @@ READ_ONLY: frozenset[str] = frozenset(
         "library.derived_properties",
         # FORGE-895: one search across every library kind.
         "library.search",
+        "library.check_buyability",
         # FORGE-899: the library first, then the distributors; reads only.
         "component.find_similar",
         "component.find",
@@ -861,6 +864,8 @@ OPEN_WORLD: frozenset[str] = frozenset(
         "web.extract",
         "web.fetch",
         "web.search",
+        # FORGE-972: a seller's live page.
+        "market.read_offer",
         # FORGE-711: the SimReady catalogue and packages live on GitHub and
         # Hugging Face, and change without us.
         "simready.search",

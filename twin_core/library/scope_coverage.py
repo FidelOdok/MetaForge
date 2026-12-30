@@ -16,6 +16,7 @@ from __future__ import annotations
 import json
 import re
 from collections import Counter
+from datetime import UTC, date, datetime
 from pathlib import Path
 from typing import Any
 
@@ -23,7 +24,7 @@ import structlog
 
 from observability.tracing import get_tracer
 
-__all__ = ["SCOPES_DIR", "classify", "coverage", "load_scope", "render_markdown"]
+__all__ = ["SCOPES_DIR", "buyable", "classify", "coverage", "load_scope", "render_markdown"]
 
 logger = structlog.get_logger(__name__)
 tracer = get_tracer("twin_core.library.scope_coverage")
@@ -140,18 +141,46 @@ def _lifecycle(entry: dict[str, Any]) -> str:
     return str(status) if status else "unknown"
 
 
+#: Offer states that mean the part can be ordered now.
+_ORDERABLE = {"in_stock", "limited", "preorder", "backorder"}
+
+
+def buyable(entry: dict[str, Any], *, today: date, within_days: int) -> bool:
+    """A supplier offer read within ``within_days`` that can be ordered now."""
+    for row in entry.get("suppliers") or []:
+        offer = row.get("offer") if isinstance(row, dict) else None
+        if not isinstance(offer, dict):
+            continue
+        try:
+            read = date.fromisoformat(str(offer.get("read_on", "")))
+        except ValueError:
+            continue
+        if (today - read).days > within_days or read > today:
+            continue
+        stock = offer.get("stock")
+        if offer.get("availability") in _ORDERABLE or (isinstance(stock, int) and stock > 0):
+            return True
+    return False
+
+
 def _maker(entry: dict[str, Any]) -> str:
     return str(entry.get("manufacturer") or "").strip()
 
 
-def coverage(scope: dict[str, Any], entries: list[dict[str, Any]]) -> dict[str, Any]:
+def coverage(
+    scope: dict[str, Any], entries: list[dict[str, Any]], *, today: date | None = None
+) -> dict[str, Any]:
     """Per-family coverage of ``entries`` against ``scope``."""
+    day = today or datetime.now(UTC).date()
+    within = int(scope.get("buyable_within_days", 30))
     with tracer.start_as_current_span("library.scope_coverage") as span:
         span.set_attribute("library.scope", scope["scope"])
         families: dict[str, dict[str, Any]] = {
             fam: {
                 "matched": 0,
                 "reference_only": 0,
+                "buyable": 0,
+                "complete_and_buyable": 0,
                 "in_range": 0,
                 "range_unknown": 0,
                 "out_of_range": 0,
@@ -191,9 +220,12 @@ def coverage(scope: dict[str, Any], entries: list[dict[str, Any]]) -> dict[str, 
             row["lifecycle"][_lifecycle(entry)] += 1
             if _maker(entry):
                 row["makers"][_maker(entry)] += 1
+            can_buy = buyable(entry, today=day, within_days=within)
+            row["buyable"] += can_buy
             if not missing:
                 row["complete"] += 1
                 row["complete_ids"].append(entry.get("id"))
+                row["complete_and_buyable"] += can_buy
         report: dict[str, Any] = {
             "scope": scope["scope"],
             "version": scope["version"],
@@ -211,6 +243,8 @@ def coverage(scope: dict[str, Any], entries: list[dict[str, Any]]) -> dict[str, 
                 "range_unknown": row["range_unknown"],
                 "out_of_range": row["out_of_range"],
                 "complete": row["complete"],
+                "buyable": row["buyable"],
+                "complete_and_buyable": row["complete_and_buyable"],
                 "complete_share": round(row["complete"] / in_scope, 3) if in_scope else 0.0,
                 "missing": dict(row["missing"].most_common()),
                 "out_fields": dict(row["out_fields"].most_common()),
@@ -235,15 +269,16 @@ def render_markdown(report: dict[str, Any]) -> str:
         f"# Library coverage: {report['scope']} (scope v{report['version']})",
         "",
         "| Family | Matched | Reference only | In scope | Out of range | Complete | Share "
-        "| Top missing fields | Suspect | Lifecycle unknown |",
-        "|---|---|---|---|---|---|---|---|---|---|",
+        "| Buyable | Complete and buyable | Top missing fields | Suspect | Lifecycle unknown |",
+        "|---|---|---|---|---|---|---|---|---|---|---|---|",
     ]
     for fam, r in report["families"].items():
         top = ", ".join(f"{k} ({v})" for k, v in list(r["missing"].items())[:4]) or "none"
         lines.append(
             f"| {fam} | {r['matched']} | {r['reference_only']} | {r['in_scope']} "
             f"| {r['out_of_range']} | {r['complete']} | "
-            f"{r['complete_share']:.0%} | {top} | {len(r['suspect'])} "
+            f"{r['complete_share']:.0%} | {r['buyable']} | {r['complete_and_buyable']} "
+            f"| {top} | {len(r['suspect'])} "
             f"| {r['lifecycle'].get('unknown', 0)} |"
         )
     lines.append("")
