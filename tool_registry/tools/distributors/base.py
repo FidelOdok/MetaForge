@@ -115,6 +115,10 @@ class AvailabilityInfo(BaseModel):
     minimum_order_qty: int = Field(default=1, ge=1, description="Minimum order quantity")
     factory_stock: int | None = Field(default=None, description="Stock at factory (if reported)")
     on_order_qty: int | None = Field(default=None, description="Quantity on order (if reported)")
+    on_order_first_due: str | None = Field(
+        default=None,
+        description="Earliest date an on-order quantity is due, YYYY-MM-DD (if reported)",
+    )
 
 
 class DistributorAdapter(ABC):
