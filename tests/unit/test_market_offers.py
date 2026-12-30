@@ -334,3 +334,16 @@ def test_stock_count_must_cover_the_quantity() -> None:
     entries = {"a": comp("A", off(availability="unknown", stock=3))}
     assert check([BomLine(ref="a", qty=3)], entries, today=TODAY).verdict == "pass"
     assert check([BomLine(ref="a", qty=4)], entries, today=TODAY).verdict == "fail"
+
+
+def test_a_failed_lookup_is_not_established_never_absent() -> None:
+    entries = {"a": comp("A", off())}
+    res = check(
+        [BomLine(ref="a"), BomLine(ref="b")],
+        entries,
+        today=TODAY,
+        policy="hard",
+        lookup_errors={"b": "gateway could not be reached"},
+    )
+    assert res.verdict == "not_established" and res.unbuyable_bom_lines == 0
+    assert res.lines[1].reason.startswith("lookup failed")

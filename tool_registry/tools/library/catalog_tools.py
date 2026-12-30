@@ -604,18 +604,26 @@ def register_catalog_tools(register: Register, service: CatalogService) -> None:
         if not lines:
             raise ValueError("lines must list at least one {ref, qty}")
         entries: dict[str, dict[str, Any] | None] = {}
+        errors: dict[str, str] = {}
         for line in lines:
             try:
                 got = await service.get_entry("component", line.ref)
                 entries[line.ref] = got.get("entry", got) if isinstance(got, dict) else None
-            except Exception:  # an unknown ref is a result ("not in the library"), not a crash
-                entries[line.ref] = None
+            except Exception as exc:
+                # Only a real "not found" means not in the library; anything else (the
+                # library unreachable) is reported as a failed lookup, never as absent.
+                text = str(exc)
+                if "no component" in text.lower() or "not found" in text.lower() or "404" in text:
+                    entries[line.ref] = None
+                else:
+                    errors[line.ref] = text[:200]
         result = check(
             lines,
             entries,
             today=datetime.now(UTC).date(),
             within_days=int(args.get("within_days") or 30),
             policy=args.get("policy") or "hard",
+            lookup_errors=errors,
         )
         logger.info(
             "library_buyability_checked",

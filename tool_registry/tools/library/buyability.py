@@ -37,7 +37,7 @@ class LineResult(BaseModel):
 
 class BuyabilityResult(BaseModel):
     policy: Policy
-    verdict: Literal["pass", "fail", "warn", "not_checked"]
+    verdict: Literal["pass", "fail", "warn", "not_checked", "not_established"]
     lines: list[LineResult]
     unbuyable_bom_lines: int = Field(description="The metric a bom_buyable requirement binds to")
     buyable_lines: int
@@ -70,12 +70,31 @@ def check(
     today: date,
     within_days: int = 30,
     policy: Policy = "hard",
+    lookup_errors: dict[str, str] | None = None,
 ) -> BuyabilityResult:
-    """``entries`` maps each line's ref to its library entry (``None`` when not found)."""
+    """``entries`` maps each line's ref to its library entry (``None`` when not found).
+
+    ``lookup_errors`` names refs whose lookup failed for another reason (the library could not
+    be reached): those lines are neither buyable nor unbuyable, and the verdict is
+    ``not_established`` rather than a pass or fail that the check did not earn.
+    """
+    errors = lookup_errors or {}
     cutoff = date.fromordinal(today.toordinal() - within_days)
     results: list[LineResult] = []
     cost: dict[str, float] = {}
+    failed = 0
     for line in lines:
+        if line.ref in errors:
+            failed += 1
+            results.append(
+                LineResult(
+                    ref=line.ref,
+                    qty=line.qty,
+                    buyable=False,
+                    reason=f"lookup failed: {errors[line.ref]}",
+                )
+            )
+            continue
         entry = entries.get(line.ref)
         if entry is None:
             results.append(
@@ -148,9 +167,11 @@ def check(
                 best=best,
             )
         )
-    unbuyable = sum(not r.buyable for r in results)
+    unbuyable = sum(not r.buyable for r in results) - failed
     if policy == "off":
-        verdict: Literal["pass", "fail", "warn", "not_checked"] = "not_checked"
+        verdict: Literal["pass", "fail", "warn", "not_checked", "not_established"] = "not_checked"
+    elif failed:
+        verdict = "not_established"
     elif unbuyable == 0:
         verdict = "pass"
     else:
