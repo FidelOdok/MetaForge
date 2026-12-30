@@ -440,6 +440,7 @@ def catalog_tool_ids() -> set[str]:
         "library.standard_part",
         "library.resolve_component_model",
         "library.search",
+        "library.check_buyability",
         "twin.confirm_estimate",
     }
     for kind, plural in (
@@ -592,6 +593,72 @@ def register_catalog_tools(register: Register, service: CatalogService) -> None:
         "properties": {"ref": {"type": "string", "description": "Entry id or name."}},
         "required": ["ref"],
     }
+
+    async def check_buyability(args: dict[str, Any]) -> dict[str, Any]:
+        """FORGE-972: every BOM line's buyable status from its dated offers, under a policy."""
+        from datetime import UTC, datetime
+
+        from tool_registry.tools.library.buyability import BomLine, check
+
+        lines = [BomLine.model_validate(x) for x in args.get("lines") or []]
+        if not lines:
+            raise ValueError("lines must list at least one {ref, qty}")
+        entries: dict[str, dict[str, Any] | None] = {}
+        for line in lines:
+            try:
+                got = await service.get_entry("component", line.ref)
+                entries[line.ref] = got.get("entry", got) if isinstance(got, dict) else None
+            except Exception:  # an unknown ref is a result ("not in the library"), not a crash
+                entries[line.ref] = None
+        result = check(
+            lines,
+            entries,
+            today=datetime.now(UTC).date(),
+            within_days=int(args.get("within_days") or 30),
+            policy=args.get("policy") or "hard",
+        )
+        logger.info(
+            "library_buyability_checked",
+            policy=result.policy,
+            verdict=result.verdict,
+            lines=len(result.lines),
+            unbuyable=result.unbuyable_bom_lines,
+        )
+        return result.model_dump(mode="json")
+
+    tool(
+        "library.check_buyability",
+        "Check a BOM Can Be Bought",
+        "Whether each BOM line can be bought now, from the dated supplier offers on its library "
+        "component (read them first with market.read_offer or a distributor tool). A line is "
+        "buyable with an offer read within within_days (default 30) that is in stock, limited, "
+        "pre-order or backorder, or whose stock covers the quantity. policy decides how much it "
+        "matters: hard (default) fails on any unbuyable line, warn reports without failing, off "
+        "does not check. Returns each line's best offer, the BOM cost per currency, and "
+        "unbuyable_bom_lines: the metric a project's bom_buyable requirement binds to (severity "
+        "error makes buying the parts a hard gate, warning makes it advisory). Reads only.",
+        {
+            "type": "object",
+            "properties": {
+                "lines": {
+                    "type": "array",
+                    "minItems": 1,
+                    "items": {
+                        "type": "object",
+                        "properties": {
+                            "ref": {"type": "string", "description": "Component id or name."},
+                            "qty": {"type": "integer", "minimum": 1, "default": 1},
+                        },
+                        "required": ["ref"],
+                    },
+                },
+                "within_days": {"type": "integer", "minimum": 1, "default": 30},
+                "policy": {"type": "string", "enum": ["hard", "warn", "off"], "default": "hard"},
+            },
+            "required": ["lines"],
+        },
+        check_buyability,
+    )
 
     for kind, plural, families in (
         ("process", "processes", PROCESS_FAMILIES),

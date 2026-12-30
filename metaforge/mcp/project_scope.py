@@ -260,6 +260,7 @@ TOOL_RULES: dict[str, ToolRule] = {
         "library.machine_limits",
         "library.process_limits",
         "library.search",
+        "library.check_buyability",
         "component.find",
         "component.find_similar",
         "library.standard_part",

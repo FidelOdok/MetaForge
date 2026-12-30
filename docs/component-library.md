@@ -346,6 +346,16 @@ as **buyable** only with an offer read within the scope's
 `buyable_within_days` (30) that can be ordered now. Its "complete and buyable"
 column is the real candidate pool for a design.
 
+Whether buying the parts is a hard gate is the project's choice.
+`library.check_buyability` takes BOM lines (`{ref, qty}`) and returns each
+line's buyable status, its cheapest orderable offer, the BOM cost per currency
+and `unbuyable_bom_lines`. Record a `bom_buyable` requirement on the project
+(metric `unbuyable_bom_lines`, `<= 0`) and record the check as evidence:
+severity `error` makes an unbuyable line fail the gate, `warning` reports it
+without failing, and no requirement leaves it unchecked. The tool's own
+`policy` (`hard`, `warn`, `off`) gives the same answer for a quick check
+outside a gate.
+
 `python scripts/library_scope_coverage.py small_multirotor` reads a gateway's
 components against a scope and prints, per family, how many parts match, are
 in range, are complete enough for the tools, and which fields are missing. It

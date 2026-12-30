@@ -270,3 +270,67 @@ async def test_read_offer_asks_to_choose_a_variant() -> None:
 
 def test_adapter_serves_the_tool() -> None:
     assert "market.read_offer" in market.MarketServer().tool_ids
+
+
+# -- library.check_buyability: the BOM-level check and its policy -------------------------------
+
+from tool_registry.tools.library.buyability import BomLine, check  # noqa: E402
+
+
+def comp(title: str, *offers: dict[str, object]) -> dict[str, object]:
+    return {
+        "title": title,
+        "suppliers": [
+            {"supplier": f"s{i}", "sku": f"k{i}", "offer": o} for i, o in enumerate(offers)
+        ],
+    }
+
+
+def off(
+    read_on: str = "2026-12-29",
+    availability: str = "in_stock",
+    price: float | None = 2.0,
+    stock: int | None = None,
+) -> dict[str, object]:
+    o: dict[str, object] = {"read_on": read_on, "via": "x", "availability": availability}
+    if price is not None:
+        o |= {"currency": "GBP", "breaks": [{"qty": 1, "unit_price": price}]}
+    if stock is not None:
+        o["stock"] = stock
+    return o
+
+
+TODAY = date(2026, 12, 30)
+
+
+def test_bom_check_hard_fails_and_explains_each_line() -> None:
+    entries = {
+        "a": comp("A", off(price=3.0), off(price=2.5)),
+        "b": comp("B", off("2026-10-01")),
+        "c": comp("C", off(availability="out_of_stock")),
+        "d": comp("D"),
+        "e": None,
+    }
+    lines = [BomLine(ref=r, qty=2) for r in "abcde"]
+    res = check(lines, entries, today=TODAY, policy="hard")
+    assert res.verdict == "fail" and res.unbuyable_bom_lines == 4 and res.buyable_lines == 1
+    by = {r.ref: r for r in res.lines}
+    assert by["a"].best["unit_price"] == 2.5  # type: ignore[index]  # the cheapest orderable offer
+    assert "older than 30 days" in by["b"].reason
+    assert "not orderable" in by["c"].reason
+    assert by["d"].reason == "no supplier offer recorded" and by["e"].reason == "not in the library"
+    assert res.cost_by_currency == {"GBP": 5.0}
+
+
+def test_bom_check_policies() -> None:
+    entries = {"a": comp("A", off()), "b": comp("B")}
+    lines = [BomLine(ref="a"), BomLine(ref="b")]
+    assert check(lines, entries, today=TODAY, policy="warn").verdict == "warn"
+    assert check(lines, entries, today=TODAY, policy="off").verdict == "not_checked"
+    assert check([BomLine(ref="a")], entries, today=TODAY, policy="hard").verdict == "pass"
+
+
+def test_stock_count_must_cover_the_quantity() -> None:
+    entries = {"a": comp("A", off(availability="unknown", stock=3))}
+    assert check([BomLine(ref="a", qty=3)], entries, today=TODAY).verdict == "pass"
+    assert check([BomLine(ref="a", qty=4)], entries, today=TODAY).verdict == "fail"

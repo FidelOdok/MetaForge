@@ -232,6 +232,7 @@ READ_ONLY: frozenset[str] = frozenset(
         "library.derived_properties",
         # FORGE-895: one search across every library kind.
         "library.search",
+        "library.check_buyability",
         # FORGE-899: the library first, then the distributors; reads only.
         "component.find_similar",
         "component.find",
