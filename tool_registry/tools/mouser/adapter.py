@@ -160,7 +160,7 @@ class MouserAdapter(DistributorAdapter):
                     description=part.get("Description", ""),
                     distributor="Mouser",
                     distributor_pn=part.get("MouserPartNumber", ""),
-                    stock_qty=_parse_stock(part.get("Availability", "")),
+                    stock_qty=_stock(part),
                     lead_time_days=_parse_lead_time(part.get("LeadTime", "")),
                     lifecycle_status=_map_lifecycle(part.get("LifecycleStatus", "")),
                     datasheet_url=part.get("DataSheetUrl"),
@@ -185,7 +185,7 @@ class MouserAdapter(DistributorAdapter):
             description=part.get("Description", ""),
             distributor="Mouser",
             distributor_pn=part.get("MouserPartNumber", ""),
-            stock_qty=_parse_stock(part.get("Availability", "")),
+            stock_qty=_stock(part),
             lead_time_days=_parse_lead_time(part.get("LeadTime", "")),
             lifecycle_status=_map_lifecycle(part.get("LifecycleStatus", "")),
             datasheet_url=part.get("DataSheetUrl"),
@@ -229,12 +229,41 @@ class MouserAdapter(DistributorAdapter):
             return None
         part = parts[0]
         return AvailabilityInfo(
-            stock_qty=_parse_stock(part.get("Availability", "")),
+            stock_qty=_stock(part),
             lead_time_days=_parse_lead_time(part.get("LeadTime", "")),
             minimum_order_qty=part.get("Min", 1) or 1,
             factory_stock=None,
-            on_order_qty=None,
+            on_order_qty=_on_order(part)[0],
+            on_order_first_due=_on_order(part)[1],
         )
+
+
+def _stock(part: dict[str, Any]) -> int:
+    """In-stock quantity: Mouser's numeric AvailabilityInStock first, then the
+    "1,500 In Stock" text. FORGE-973: a response can carry the number without the
+    text, and reading only the text turned an in-stock part into 0."""
+    raw = part.get("AvailabilityInStock")
+    if raw not in (None, ""):
+        try:
+            return max(0, int(str(raw).replace(",", "").strip()))
+        except ValueError:
+            logger.warning("mouser_stock_unreadable", value=str(raw)[:40])
+    return _parse_stock(part.get("Availability") or "")
+
+
+def _on_order(part: dict[str, Any]) -> tuple[int | None, str | None]:
+    """Total quantity on order and the earliest due date (FORGE-973), or (None, None)."""
+    rows = [r for r in part.get("AvailabilityOnOrder") or [] if isinstance(r, dict)]
+    if not rows:
+        return None, None
+    qty = 0
+    for r in rows:
+        try:
+            qty += int(r.get("Quantity") or 0)
+        except (TypeError, ValueError):
+            continue
+    dates = sorted(str(r.get("Date") or "")[:10] for r in rows if r.get("Date"))
+    return qty, (dates[0] if dates else None)
 
 
 def _parse_stock(availability: str) -> int:

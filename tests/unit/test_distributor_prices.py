@@ -105,3 +105,62 @@ def test_nexar_keeps_currencies_apart_and_skips_missing_prices() -> None:
         ("GBP", 1, 1.5),
         ("USD", 1, 1.8),
     ]
+
+
+# FORGE-973: Mouser stock from the numeric field, and on-order quantities kept.
+
+
+def test_mouser_reads_numeric_stock_when_the_text_is_missing() -> None:
+    from tool_registry.tools.mouser.adapter import MouserAdapter
+
+    data = {
+        "SearchResults": {
+            "Parts": [
+                {
+                    "ManufacturerPartNumber": "ESP32-S3-WROOM-1-N16R8",
+                    "Availability": None,
+                    "AvailabilityInStock": "24211",
+                    "AvailabilityOnOrder": [],
+                    "LeadTime": "42 Days",
+                }
+            ]
+        }
+    }
+    info = MouserAdapter(api_key="k")._map_availability(data)
+    assert info is not None and info.stock_qty == 24211 and info.on_order_qty is None
+
+
+def test_mouser_keeps_on_order_quantity_and_first_due_date() -> None:
+    from tool_registry.tools.mouser.adapter import MouserAdapter
+
+    data = {
+        "SearchResults": {
+            "Parts": [
+                {
+                    "ManufacturerPartNumber": "ESP32-S3-WROOM-1-N8R8",
+                    "Availability": None,
+                    "AvailabilityInStock": "0",
+                    "AvailabilityOnOrder": [
+                        {"Quantity": 11050, "Date": "2027-03-15T00:00:00"},
+                        {"Quantity": 6382, "Date": "2027-01-19T00:00:00"},
+                    ],
+                    "LeadTime": "91 Days",
+                }
+            ]
+        }
+    }
+    info = MouserAdapter(api_key="k")._map_availability(data)
+    assert info is not None
+    assert (info.stock_qty, info.on_order_qty, info.on_order_first_due) == (0, 17432, "2027-01-19")
+
+
+def test_mouser_text_stock_still_works() -> None:
+    from tool_registry.tools.mouser.adapter import MouserAdapter
+
+    data = {
+        "SearchResults": {
+            "Parts": [{"ManufacturerPartNumber": "X", "Availability": "1,500 In Stock"}]
+        }
+    }
+    info = MouserAdapter(api_key="k")._map_availability(data)
+    assert info is not None and info.stock_qty == 1500
