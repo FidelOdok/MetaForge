@@ -125,7 +125,12 @@ def _read_step_named(path: str) -> list[tuple]:
 
 
 def _read_step_coloured(path: str) -> list[tuple]:
-    """Read a STEP through XDE: [(placed shape, part name, colour), ...], one per leaf part.
+    """[(placed shape, part name, colour), ...]: the face-aware reader, without face colours."""
+    return [(s, n, c) for s, n, c, _faces in _read_step_coloured_faces(path)]
+
+
+def _read_step_coloured_faces(path: str) -> list[tuple]:
+    """Read a STEP through XDE: [(placed shape, name, colour, face colours), ...], one per leaf.
 
     ``read_step_file_with_names_colors`` only finds a colour set on the shape's own
     label, so two common layouts came out grey: a colour on an assembly instance or
@@ -138,6 +143,13 @@ def _read_step_coloured(path: str) -> list[tuple]:
     Each leaf is named after its part: the top-level component it sits under (the
     assembly's own part names), else its own label. Returns [] on any failure so
     the caller falls back to the previous reader.
+
+    ``face colours`` (FORGE-975) is a list with one entry per face of the part, in
+    ``_face_index`` order: the colour the STEP gives that face, or the colour of the
+    shell or solid it belongs to, else ``None``. It is ``None`` for a part whose
+    coloured faces all share one colour, which the part colour already shows. A KiCad
+    model is one part coloured face by face (a module's grey shield, black board and
+    gold pads); the dominant colour alone painted the whole module grey.
     """
     try:
         from OCC.Core.BRepGProp import brepgprop
@@ -146,6 +158,8 @@ def _read_step_coloured(path: str) -> list[tuple]:
         from OCC.Core.STEPCAFControl import STEPCAFControl_Reader
         from OCC.Core.TDF import TDF_Label, TDF_LabelSequence
         from OCC.Core.TDocStd import TDocStd_Document
+        from OCC.Core.TopAbs import TopAbs_FACE
+        from OCC.Core.TopExp import TopExp_Explorer
         from OCC.Core.TopLoc import TopLoc_Location
         from OCC.Core.XCAFDoc import (
             XCAFDoc_ColorGen,
@@ -206,6 +220,35 @@ def _read_step_coloured(path: str) -> list[tuple]:
                 area[colour] = area.get(colour, 0.0) + props.Mass()
             return max(area, key=area.get) if area else None
 
+        def face_colours(label, shape, base) -> list | None:
+            """One colour per face of ``shape`` (``_face_index`` order), or None if all one colour.
+
+            A face takes its own colour, else its shell's or solid's, else ``base`` (the
+            part's own colour, which a face colour overrides as STEP intends).
+            """
+            index = _face_index(shape)
+            coloured: list = [base] * index.Size()
+            subs = TDF_LabelSequence()
+            shapes.GetSubShapes(label, subs)
+            # A colour on a solid or shell first, then on single faces, so the face wins.
+            entries = []
+            for i in range(subs.Length()):
+                sub = subs.Value(i + 1)
+                colour = label_colour(sub)
+                if colour is None:
+                    continue
+                sub_shape = shapes.GetShape(sub)
+                entries.append((sub_shape.ShapeType() == TopAbs_FACE, sub_shape, colour))
+            for _is_face, sub_shape, colour in sorted(entries, key=lambda e: e[0]):
+                explorer = TopExp_Explorer(sub_shape, TopAbs_FACE)
+                while explorer.More():
+                    at = index.FindIndex(explorer.Current())
+                    if at:
+                        coloured[at - 1] = colour
+                    explorer.Next()
+            distinct = {c for c in coloured if c is not None}
+            return coloured if len(distinct) > 1 else None
+
         def name_of(label) -> str:
             try:
                 return str(label.GetLabelName() or "").strip()
@@ -235,19 +278,32 @@ def _read_step_coloured(path: str) -> list[tuple]:
             shape = shapes.GetShape(label)
             if shape is None or shape.IsNull():
                 return
-            colour = label_colour(label) or face_colour(label) or colour
+            own = label_colour(label)
+            faces = face_colours(label, shape, own)
+            colour = own or face_colour(label) or colour
             name = part_name or name_of(label)
-            out.append((shape.Moved(loc), name, colour))
+            out.append((shape.Moved(loc), name, colour, faces))
 
         roots = TDF_LabelSequence()
         shapes.GetFreeShapes(roots)
         for i in range(roots.Length()):
             root = roots.Value(i + 1)
             walk(root, TopLoc_Location(), label_colour(root), "", 0)
-        return [(s, n, c) for s, n, c in out if n]
+        return [(s, n, c, f) for s, n, c, f in out if n]
     except Exception as exc:  # noqa: BLE001 - fall back to the previous reader
         logger.warning("XDE colour read failed (%s)", exc)
         return []
+
+
+def _face_index(shape):
+    """The shape's faces, each once, in a fixed order: the order ``face colours`` uses."""
+    from OCC.Core.TopAbs import TopAbs_FACE
+    from OCC.Core.TopExp import topexp
+    from OCC.Core.TopTools import TopTools_IndexedMapOfShape
+
+    index = TopTools_IndexedMapOfShape()
+    topexp.MapShapes(shape, TopAbs_FACE, index)
+    return index
 
 
 def _get_sub_shapes(shape):
@@ -261,6 +317,57 @@ def _get_sub_shapes(shape):
         solids.append(explorer.Current())
         explorer.Next()
     return solids
+
+
+def _tessellate_by_face(shape, deflection: float):
+    """Tessellate a shape face by face, in ``_face_index`` order.
+
+    Returns (vertices, triangles, vertex_face) where ``vertex_face[i]`` is the face
+    index (0-based) that vertex ``i`` belongs to. Faces share no vertices here, so a
+    per-vertex colour never bleeds across a face edge.
+    """
+    from OCC.Core.BRep import BRep_Tool
+    from OCC.Core.BRepMesh import BRepMesh_IncrementalMesh
+    from OCC.Core.TopLoc import TopLoc_Location
+    from OCC.Core.TopoDS import topods
+
+    BRepMesh_IncrementalMesh(shape, deflection, False, 0.5, True)
+    index = _face_index(shape)
+    vertices: list = []
+    triangles: list = []
+    vertex_face: list = []
+    for f in range(1, index.Size() + 1):
+        loc = TopLoc_Location()
+        triangulation = BRep_Tool.Triangulation(topods.Face(index.FindKey(f)), loc)
+        if triangulation is None:
+            continue
+        offset = len(vertices)
+        for i in range(1, triangulation.NbNodes() + 1):
+            pnt = triangulation.Node(i)
+            if not loc.IsIdentity():
+                pnt = pnt.Transformed(loc.Transformation())
+            vertices.append([pnt.X(), pnt.Y(), pnt.Z()])
+            vertex_face.append(f - 1)
+        for i in range(1, triangulation.NbTriangles() + 1):
+            n1, n2, n3 = triangulation.Triangle(i).Get()
+            triangles.append([n1 - 1 + offset, n2 - 1 + offset, n3 - 1 + offset])
+    if not vertices:
+        return None, None, None
+    return (
+        np.array(vertices, dtype=np.float32),
+        np.array(triangles, dtype=np.int32),
+        np.array(vertex_face, dtype=np.int32),
+    )
+
+
+def _face_vertex_colours(vertex_face, face_colours, part_colour) -> np.ndarray:
+    """RGBA bytes per vertex: its face's STEP colour, else the part's own colour."""
+    fallback = part_colour or (1.0, 1.0, 1.0)
+    rgb = np.array([face_colours[f] or fallback for f in vertex_face], dtype=np.float64)
+    out = np.empty((len(vertex_face), 4), dtype=np.uint8)
+    out[:, :3] = np.round(np.clip(rgb, 0.0, 1.0) * 255).astype(np.uint8)
+    out[:, 3] = 255
+    return out
 
 
 def _tessellate(shape, deflection: float):
@@ -346,14 +453,18 @@ def convert(input_path: str, quality: str, output_dir: str) -> dict:
     # Prefer named parts from the STEP product structure; fall back to
     # anonymous solid enumeration (IGES, unnamed STEP, or XDE failure).
     is_step = Path(input_path).suffix.lower() in (".step", ".stp")
-    named = (_read_step_coloured(input_path) or _read_step_named(input_path)) if is_step else []
+    named = (
+        _read_step_coloured_faces(input_path) or [(*n, None) for n in _read_step_named(input_path)]
+        if is_step
+        else []
+    )
     if named:
         enumerated = named
         logger.info("Recovered %d named parts from STEP product structure", len(named))
     else:
         root_shape = _read_cad_file(input_path)
         sub_shapes = _get_sub_shapes(root_shape) or [root_shape]
-        enumerated = [(shape, f"Part_{i + 1}", None) for i, shape in enumerate(sub_shapes)]
+        enumerated = [(shape, f"Part_{i + 1}", None, None) for i, shape in enumerate(sub_shapes)]
         logger.info("Using %d anonymous solid(s)", len(enumerated))
 
     from trimesh.visual.material import PBRMaterial
@@ -365,8 +476,12 @@ def convert(input_path: str, quality: str, output_dir: str) -> dict:
     used_names: dict[str, int] = {}
     node_extras: dict[str, dict] = {}
 
-    for idx, (shape, product_name, src_color) in enumerate(enumerated):
-        vertices, faces = _tessellate(shape, deflection)
+    for idx, (shape, product_name, src_color, face_colours) in enumerate(enumerated):
+        vertex_face = None
+        if face_colours:
+            vertices, faces, vertex_face = _tessellate_by_face(shape, deflection)
+        else:
+            vertices, faces = _tessellate(shape, deflection)
         if vertices is None or faces is None:
             logger.warning("Skipping empty shape: %s", product_name)
             continue
@@ -383,7 +498,9 @@ def convert(input_path: str, quality: str, output_dir: str) -> dict:
         else:
             used_names[part_name] = 0
 
-        mesh = trimesh.Trimesh(vertices=vertices, faces=faces)
+        # A face-coloured part keeps its faces' vertices apart (process=False), so
+        # merging cannot blend two faces' colours along their shared edge.
+        mesh = trimesh.Trimesh(vertices=vertices, faces=faces, process=vertex_face is None)
         mesh.fix_normals()
 
         # Per-part shading: STEP colours are the source of truth. Apply the
@@ -391,7 +508,25 @@ def convert(input_path: str, quality: str, output_dir: str) -> dict:
         # (no colour is fabricated). The R3F viewer renders the GLB's own
         # materials, so authored colours surface directly.
         rgba: list[int] | None = None
-        if src_color is not None:
+        face_colour_count = 0
+        if vertex_face is not None:
+            # FORGE-975: the STEP colours this part face by face. Each vertex takes its
+            # face's colour (COLOR_0, linear like baseColorFactor), so the module's
+            # shield, board and pads keep their own colours in one mesh.
+            vertex_colours = _face_vertex_colours(vertex_face, face_colours, src_color)
+            mesh.visual = trimesh.visual.ColorVisuals(mesh=mesh, vertex_colors=vertex_colours)
+            # The part's listed colour is the face colour covering the most area, so the
+            # metadata names a colour the viewer actually shows.
+            area: dict[tuple, float] = {}
+            for tri, tri_area in zip(faces, mesh.area_faces, strict=True):
+                key = tuple(int(v) for v in vertex_colours[tri[0]])
+                area[key] = area.get(key, 0.0) + float(tri_area)
+            rgba = list(max(area, key=area.get))
+            face_colour_count = len({c for c in face_colours if c is not None})
+            materials.append(
+                {"part": node_name, "baseColorFactor": rgba, "faceColours": face_colour_count}
+            )
+        elif src_color is not None:
             r, g, b = src_color
             rgba = [int(round(r * 255)), int(round(g * 255)), int(round(b * 255)), 255]
             mesh.visual = trimesh.visual.TextureVisuals(
@@ -416,7 +551,12 @@ def convert(input_path: str, quality: str, output_dir: str) -> dict:
                 "children": [],
                 "boundingBox": _bounding_box(vertices),
                 "color": rgba,
-                "colorSource": "step" if src_color is not None else "none",
+                "colorSource": (
+                    "step-faces"
+                    if face_colour_count
+                    else ("step" if src_color is not None else "none")
+                ),
+                "faceColorCount": face_colour_count,
             }
         )
 

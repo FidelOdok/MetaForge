@@ -874,7 +874,13 @@ converter that turns a STEP into the viewer's GLB reads each leaf part through
 XDE: the colour on its assembly instance, on the part it refers to, or on a
 coloured assembly above it, and failing those the area-weighted dominant
 colour of its coloured faces (how KiCad's board export stores every
-component). A part with no colour in the STEP is reported `colorSource: none`
+component). A part whose faces carry more than one colour, as every KiCad 3D
+model does (a module's shield, board and pads), keeps them: each
+face takes its own colour, else its shell's or solid's, else the part's, and
+the part is written as one mesh with per-vertex colours, its faces kept apart
+so no colour blends across an edge. Such a part is reported
+`colorSource: step-faces` with its `faceColorCount`, and its listed colour is
+the face colour covering the most area. A part with no colour in the STEP is reported `colorSource: none`
 and drawn in the viewer's default; the converter no longer passes off
 pythonocc's fallback grey as the model's own colour. An assembly built with
 `twin.build_assembly` keeps each part's colours: a part is added from its

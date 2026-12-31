@@ -319,3 +319,88 @@ class TestStepColours:
         assert set(found) == {"case", "part"}
         assert all(colour is not None for colour in found.values())
         assert tuple(round(c, 2) for c in found["part"]) == (0.1, 0.6, 0.2)
+
+
+class TestFaceColours:
+    """FORGE-975: a part coloured face by face keeps each face's colour (needs pythonocc).
+
+    A KiCad model is one part whose faces carry the colours (a module's shield, board
+    and pads). The converter used to paint the whole part its dominant colour.
+    """
+
+    @staticmethod
+    def _write_face_coloured_box(path: Path) -> None:
+        """A 10 mm box: solid coloured grey, then two faces red and blue (face colours win)."""
+        from OCC.Core.BRepPrimAPI import BRepPrimAPI_MakeBox
+        from OCC.Core.Quantity import Quantity_Color, Quantity_TOC_RGB
+        from OCC.Core.STEPCAFControl import STEPCAFControl_Writer
+        from OCC.Core.STEPControl import STEPControl_AsIs
+        from OCC.Core.TDocStd import TDocStd_Document
+        from OCC.Core.TopAbs import TopAbs_FACE
+        from OCC.Core.TopExp import TopExp_Explorer
+        from OCC.Core.XCAFDoc import XCAFDoc_ColorSurf, XCAFDoc_DocumentTool
+
+        doc = TDocStd_Document("pythonocc-doc")
+        shapes = XCAFDoc_DocumentTool.ShapeTool(doc.Main())
+        colours = XCAFDoc_DocumentTool.ColorTool(doc.Main())
+        box = BRepPrimAPI_MakeBox(10.0, 10.0, 10.0).Shape()
+        label = shapes.AddShape(box, False)  # XCAF labels it "SOLID", which the reader keeps
+        colours.SetColor(label, Quantity_Color(0.5, 0.5, 0.5, Quantity_TOC_RGB), XCAFDoc_ColorSurf)
+        explorer = TopExp_Explorer(box, TopAbs_FACE)
+        for rgb in ((1.0, 0.0, 0.0), (0.0, 0.0, 1.0)):
+            face_label = shapes.AddSubShape(label, explorer.Current())
+            colours.SetColor(face_label, Quantity_Color(*rgb, Quantity_TOC_RGB), XCAFDoc_ColorSurf)
+            explorer.Next()
+        writer = STEPCAFControl_Writer()
+        writer.SetColorMode(True)
+        writer.SetNameMode(True)
+        writer.Transfer(doc, STEPControl_AsIs)
+        writer.Write(str(path))
+
+    def test_reader_returns_a_colour_per_face(self, tmp_path: Path) -> None:
+        pytest.importorskip("OCC.Core.STEPCAFControl")
+        sys.path.insert(0, str(CONVERTER.parent))
+        from convert import _read_step_coloured_faces
+
+        path = tmp_path / "faces.step"
+        self._write_face_coloured_box(path)
+        parts = _read_step_coloured_faces(str(path))
+        assert len(parts) == 1
+        _shape, _name, _colour, faces = parts[0]
+        assert faces is not None and len(faces) == 6
+        distinct = {tuple(round(c, 2) for c in f) for f in faces if f is not None}
+        assert len(distinct) == 3  # the two face colours and the solid's, on the other four faces
+
+    def test_converted_mesh_keeps_each_face_colour(self, tmp_path: Path) -> None:
+        pytest.importorskip("OCC.Core.STEPCAFControl")
+        trimesh = pytest.importorskip("trimesh")
+        np = pytest.importorskip("numpy")
+        sys.path.insert(0, str(CONVERTER.parent))
+        from convert import convert
+
+        path = tmp_path / "faces.step"
+        self._write_face_coloured_box(path)
+        meta = convert(str(path), "standard", str(tmp_path / "out"))
+        part = meta["parts"][0]
+        assert part["colorSource"] == "step-faces"
+        assert part["faceColorCount"] == 3
+        mesh = next(iter(trimesh.load(str(tmp_path / "out" / "model.glb")).geometry.values()))
+        assert mesh.visual.kind == "vertex"
+        colours = {tuple(c[:3]) for c in np.unique(mesh.visual.vertex_colors, axis=0)}
+        assert len(colours) == 3
+        # pure red and blue survive (linear 1.0 and 0.0 are the same in sRGB)
+        assert (255, 0, 0) in colours and (0, 0, 255) in colours
+        # four faces keep the solid's colour, so it covers the most area and is the part's colour
+        assert tuple(part["color"][:3]) not in {(255, 0, 0), (0, 0, 255)}
+
+    def test_single_colour_part_keeps_its_material(self, tmp_path: Path) -> None:
+        """A part with one colour still gets a plain material, not vertex colours."""
+        pytest.importorskip("OCC")
+        trimesh = pytest.importorskip("trimesh")
+        from convert import convert
+
+        sample = Path(__file__).parent / "samples" / "birch_box.step"
+        meta = convert(str(sample), "standard", str(tmp_path))
+        assert meta["parts"][0]["faceColorCount"] == 0
+        mesh = next(iter(trimesh.load(str(tmp_path / "model.glb")).geometry.values()))
+        assert mesh.visual.kind != "vertex"
