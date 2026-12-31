@@ -875,7 +875,7 @@ XDE: the colour on its assembly instance, on the part it refers to, or on a
 coloured assembly above it, and failing those the area-weighted dominant
 colour of its coloured faces (how KiCad's board export stores every
 component). A part whose faces carry more than one colour, as every KiCad 3D
-model does (a module's shield, board and pads), keeps them (FORGE-975): each
+model does (a module's shield, board and pads), keeps them: each
 face takes its own colour, else its shell's or solid's, else the part's, and
 the part is written as one mesh with per-vertex colours, its faces kept apart
 so no colour blends across an edge. Such a part is reported
